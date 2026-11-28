@@ -408,6 +408,23 @@
           "end": 10186.0
         }
       ]
+    },
+    {
+      "id": "d466f44049957ab5c113",
+      "date": "2026-11-28T23:02:18Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "9e6f1d4bdf499f562ff7",
+      "date": "2026-11-28T23:02:56Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded GTA V or roleplay footage rather than official GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2942448177",
+          "start": 24154.5,
+          "end": 24174.0
+        }
+      ]
     }
   ]
 }
