@@ -1,24 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T14:44:21Z",
+  "generated_at": "2026-11-28T23:01:51Z",
   "scanned": {
-    "11b30cb83112f4b81468": "2026-11-18T15:13:31Z",
-    "7fe153019fb3f001fe77": "2026-11-18T15:14:33Z",
-    "3f9963268f73d6dd1612": "2026-11-18T15:18:33Z",
-    "fe888526818fcb645030": "2026-11-18T15:19:09Z",
-    "74d77dbf09998b2e211a": "2026-11-18T15:19:24Z",
-    "f76549f8abe92e164f33": "2026-11-18T19:46:23Z",
-    "d076ebd69cef9d295b7e": "2026-11-18T19:46:41Z",
-    "48bc3c4ccaa55173531b": "2026-11-18T19:46:55Z",
-    "fb456c815b6fa78c05f1": "2026-11-18T19:48:38Z",
-    "e687d0e79270f21c0239": "2026-11-18T19:48:55Z",
-    "18f9256b97cea072a4a0": "2026-11-18T19:49:23Z",
-    "3bb19cf14ef7e8715636": "2026-11-18T19:50:50Z",
-    "1abbb4f522ca232c223d": "2026-11-18T19:51:36Z",
-    "bbf69aea0ed07d1a649c": "2026-11-18T19:52:30Z",
-    "6431904c4ae2c68aa8fc": "2026-11-18T19:54:20Z",
-    "1512d4da489607104443": "2026-11-18T19:55:30Z",
-    "44ee5ab5fd89073a6464": "2026-11-18T19:56:11Z",
     "8b57ff5bec4c92d2d388": "2026-11-19T06:51:40Z",
     "4ca75557d903d6e20047": "2026-11-19T06:51:49Z",
     "d93311b15cb75d467908": "2026-11-19T06:52:05Z",
@@ -579,7 +562,51 @@
     "bbccc1b6a3b055216ac4": "2026-11-28T14:35:34Z",
     "1a4153c1d6ad2cd57913": "2026-11-28T14:36:12Z",
     "cc5092ae925008644423": "2026-11-28T14:36:50Z",
-    "dc49d1a8cabef491855e": "2026-11-28T14:37:30Z"
+    "dc49d1a8cabef491855e": "2026-11-28T14:37:30Z",
+    "393323230860858935fb": "2026-11-28T22:53:05Z",
+    "427587ffc57269f706ef": "2026-11-28T22:53:05Z",
+    "e061e0eb0e4d93c441b6": "2026-11-28T22:53:05Z",
+    "d9fb18aeb2d73234e719": "2026-11-28T22:53:24Z",
+    "2ad522f50b895199eafd": "2026-11-28T22:53:24Z",
+    "d30edadbcb326b271368": "2026-11-28T22:53:24Z",
+    "75af984988c0716e518f": "2026-11-28T22:54:00Z",
+    "a2232c1819545327ba27": "2026-11-28T22:54:23Z",
+    "ff9ad8b611fe4b3a9161": "2026-11-28T22:54:23Z",
+    "4f01e551660da7a1f9eb": "2026-11-28T22:54:23Z",
+    "83b7cca683225080e6e0": "2026-11-28T22:54:45Z",
+    "324483326ba32559932f": "2026-11-28T22:54:45Z",
+    "76ac8323981fbb8d0063": "2026-11-28T22:54:45Z",
+    "6972d8d8935e27d57109": "2026-11-28T22:55:15Z",
+    "230ad9b2112c629cd331": "2026-11-28T22:55:38Z",
+    "c1fd2bae9fa081bb5816": "2026-11-28T22:55:38Z",
+    "5c351511482149f800be": "2026-11-28T22:55:38Z",
+    "8189f91b06bae0e0d7d9": "2026-11-28T22:55:56Z",
+    "cad44bda337529813f1d": "2026-11-28T22:55:56Z",
+    "805b4d983f4048ebd991": "2026-11-28T22:55:56Z",
+    "44fad7b468c54398545f": "2026-11-28T22:56:26Z",
+    "4273a8f9cff5564f89b5": "2026-11-28T22:56:46Z",
+    "69238c4d7305668e9f79": "2026-11-28T22:56:46Z",
+    "2a9b806b03e1b71c1115": "2026-11-28T22:56:46Z",
+    "1445aedfc7245558f3f6": "2026-11-28T22:57:05Z",
+    "f73b8ac3716f5698223f": "2026-11-28T22:57:05Z",
+    "4441e4b8dda2571cb70e": "2026-11-28T22:57:05Z",
+    "45416c40076406f3e34c": "2026-11-28T22:57:30Z",
+    "cbad25be659b79f03a9e": "2026-11-28T22:57:54Z",
+    "8314e8b9f2bf2572f2f5": "2026-11-28T22:57:54Z",
+    "2487965141196a23d467": "2026-11-28T22:57:54Z",
+    "d071d699723297f8409e": "2026-11-28T22:58:19Z",
+    "fa2834b27fb110d95b8b": "2026-11-28T22:58:19Z",
+    "ad77e3b1e9b09c96c431": "2026-11-28T22:58:19Z",
+    "054a2f3d97b6ddba9d0a": "2026-11-28T22:59:00Z",
+    "55050dd11e882d6ecc72": "2026-11-28T22:59:22Z",
+    "9da1a58cf5a99745404e": "2026-11-28T22:59:22Z",
+    "eaa952d07a4ef877b5fb": "2026-11-28T22:59:22Z",
+    "91ed94337715e4a8ea55": "2026-11-28T22:59:43Z",
+    "9dd293a6a0f9a0b1e6f7": "2026-11-28T22:59:43Z",
+    "62e383f8fb6442f67232": "2026-11-28T22:59:43Z",
+    "87fac8e6d372101b50bd": "2026-11-28T23:00:08Z",
+    "786dd4a9e78a79936b25": "2026-11-28T23:00:16Z",
+    "a2e1d98dee78d73b2d75": "2026-11-28T23:00:42Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -597,6 +624,22 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S": {
+      "key": "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
+      "url": "https://clips.twitch.tv/HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
+      "platform": "twitch-clip",
+      "title": "but first",
+      "creator": "Stormfall33",
+      "duration": 36.0,
+      "views": 1417,
+      "published": "2026-11-28T00:38:33Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2942526200",
+      "parent_offset": 16911.0,
+      "recording": false,
+      "recorded": "2026-11-28T00:37:52Z"
     },
     "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl": {
       "key": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
@@ -778,38 +821,39 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2941947309": {
-      "key": "twitch-vod:2941947309",
-      "url": "https://www.twitch.tv/videos/2941947309",
+    "twitch-vod:2942448177": {
+      "key": "twitch-vod:2942448177",
+      "url": "https://www.twitch.tv/videos/2942448177",
       "platform": "twitch-vod",
-      "title": "🌴DROPS🌴 60 FPS GTA 6! (GTA 6 PS5 PRO) AUTHORING MY FIRST BOOK !book !discord",
-      "creator": "JoblessGarrett",
-      "duration": 44781.0,
-      "views": 32869,
-      "published": "2026-11-27T03:40:48Z",
+      "title": "FREAKY FRIDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉CENKSGIVING!!!!🚉BLACK FRIDAY🗽CHIRLA AND NILC🗽 !donate",
+      "creator": "HasanAbi",
+      "duration": 28033.0,
+      "views": 461152,
+      "published": "2026-11-27T18:35:28Z",
       "rights": "unspecified",
       "anchors": [
-        44271.0
+        24158.0,
+        23070.0,
+        27477.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2942196441": {
-      "key": "twitch-vod:2942196441",
-      "url": "https://www.twitch.tv/videos/2942196441",
+    "twitch-vod:2942526200": {
+      "key": "twitch-vod:2942526200",
+      "url": "https://www.twitch.tv/videos/2942526200",
       "platform": "twitch-vod",
-      "title": "[HAPPY THANKSGIVING!] GTA 6! - New games MONDAY! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
-      "creator": "CohhCarnage",
-      "duration": 17653.0,
-      "views": 143233,
-      "published": "2026-11-27T13:01:11Z",
+      "title": "watchin Silksong Showcase ➡ more GTA 6 ➡ Arkheron @7pm CT",
+      "creator": "Stormfall33",
+      "duration": 29490.0,
+      "views": 113753,
+      "published": "2026-11-27T19:56:01Z",
       "rights": "unspecified",
       "anchors": [
-        10190.0,
-        14740.0,
-        10014.0
+        16911.0,
+        18025.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1267,23 +1311,6 @@
   },
   "moments": [
     {
-      "id": "b6e8b8714d56640bcc8e",
-      "span": {
-        "source": "twitch-vod:2941947309",
-        "start": 44242.5,
-        "end": 44257.8
-      },
-      "theme": "comedy",
-      "hook": "Lucia reacts immediately to the pyramid scheme boxes with confusion and disbelief.",
-      "setup": "Bailey explains that her boxes of inventory are 'Manifesticks' that need to be sold and that everyone gets stuck sometimes.",
-      "payoff": "Lucia bluntly interrupts with 'Hold on. Is this a cult?' followed by Bailey's denial.",
-      "evidence": "Bailey talks about recruiting and Essentials before Lucia asks if it is a cult.",
-      "score": 90.0,
-      "fingerprint": "757969e7c64e49d9.657169efc64e49d9.757969e7c64d4959",
-      "gta_vi_evidence": "Lucia and Bailey appear as in-game character models during an interactive dialogue sequence.",
-      "alternate_cuts": []
-    },
-    {
       "id": "aad12958afae7dce82bf",
       "span": {
         "source": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
@@ -1369,6 +1396,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "010db7d8e42ba69ceef0",
+      "span": {
+        "source": "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
+        "start": 23.5,
+        "end": 35.7
+      },
+      "theme": "stunt",
+      "hook": "Driving a scooter down a city street toward a ramp.",
+      "setup": "The player accelerates down the road on a red scooter, heading straight for a wooden ramp.",
+      "payoff": "The scooter launches off the ramp, misses the canal wall, and crashes headfirst into the water below.",
+      "evidence": "The player drives the scooter off the ramp into the water.",
+      "score": 84.0,
+      "fingerprint": "290b2aa3141259d9.010969c20400c0d0.99839e79b3a163df",
+      "gta_vi_evidence": "The Vice City setting, HUD, and mission replay UI confirm GTA VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
       "id": "e86f74b71f2795466c44",
       "span": {
         "source": "youtube:R97EoVD1nr4",
@@ -1386,23 +1430,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "e62dd627c4112176161c",
-      "span": {
-        "source": "twitch-vod:2942196441",
-        "start": 10171.5,
-        "end": 10186.0
-      },
-      "theme": "chase",
-      "hook": "A black truck strikes a barrier and launches into the air.",
-      "setup": "The player drives down a highway and hits a construction barrier, flipping the truck upside down.",
-      "payoff": "The truck slides upside down along the asphalt until coming to a stop as a local yells 'Hey man, you good?'.",
-      "evidence": "The truck clips a barrier at 14.25 seconds, goes airborne upside down, and slides to a halt at 25.0 seconds.",
-      "score": 83.5,
-      "fingerprint": "0f1f0f533135d6c0.352f63497960c0c2.2f6608581951c1c4",
-      "gta_vi_evidence": "Vice City road signs and distinct engine audio confirm the setting.",
-      "alternate_cuts": []
-    },
-    {
       "id": "32aa2a63afec7246d777",
       "span": {
         "source": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
@@ -1417,6 +1444,23 @@
       "score": 83.33,
       "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "26f98036757950278c04",
+      "span": {
+        "source": "twitch-vod:2942448177",
+        "start": 24154.5,
+        "end": 24174.0
+      },
+      "theme": "mission",
+      "hook": "Francisco asks Lucia if she has something sexy to change into in her locker.",
+      "setup": "Lucia interacts with the lockers while Francisco comments on looking the part.",
+      "payoff": "Lucia changes her outfit and steps out of the locker to show Francisco the result.",
+      "evidence": "Francisco says, You got something sexy to change into? In your locker? and later says, That's it right there.",
+      "score": 83.0,
+      "fingerprint": "0b1c0d0d1c3c3c20.cbc3c1d116b1f3c9.0b1c0c2d1c2c6c68",
+      "gta_vi_evidence": "Lucia is seen opening her locker and changing her outfit with on-screen prompt Change outfit at the locker.",
       "alternate_cuts": []
     },
     {
