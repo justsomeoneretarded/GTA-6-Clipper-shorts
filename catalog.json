@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T23:01:51Z",
+  "generated_at": "2026-11-29T14:42:07Z",
   "scanned": {
-    "8b57ff5bec4c92d2d388": "2026-11-19T06:51:40Z",
-    "4ca75557d903d6e20047": "2026-11-19T06:51:49Z",
-    "d93311b15cb75d467908": "2026-11-19T06:52:05Z",
-    "7fb37d7351c53ecc583a": "2026-11-19T06:53:49Z",
-    "ca0c719b4f79f3b46158": "2026-11-19T06:54:04Z",
-    "3dc6bcb7df2c7a0092e6": "2026-11-19T06:54:24Z",
-    "d955e339972d252ec4a8": "2026-11-19T06:56:48Z",
-    "449a738f3f91cb4389cf": "2026-11-19T06:57:04Z",
-    "31b63b261550a8f7bf80": "2026-11-19T06:57:26Z",
-    "77f422aabd404346f1bf": "2026-11-19T06:58:47Z",
-    "2500840d6d36f311e727": "2026-11-19T06:58:58Z",
-    "5d8040cedf5fb58e0427": "2026-11-19T06:59:12Z",
-    "fbaa4879adc6a3ffe357": "2026-11-19T07:01:54Z",
-    "8e8f25bbdafd9861f4d9": "2026-11-19T07:03:24Z",
-    "3e9cb39f3bb2258da74a": "2026-11-19T07:03:35Z",
-    "b0202a1fe0d65e513533": "2026-11-19T07:03:49Z",
     "74c148990aacfe78a076": "2026-11-19T14:55:44Z",
     "d67107a14ca02920093a": "2026-11-19T14:58:02Z",
     "fb5b2c0f1b2d38d7244c": "2026-11-19T14:58:02Z",
@@ -606,7 +590,43 @@
     "62e383f8fb6442f67232": "2026-11-28T22:59:43Z",
     "87fac8e6d372101b50bd": "2026-11-28T23:00:08Z",
     "786dd4a9e78a79936b25": "2026-11-28T23:00:16Z",
-    "a2e1d98dee78d73b2d75": "2026-11-28T23:00:42Z"
+    "a2e1d98dee78d73b2d75": "2026-11-28T23:00:42Z",
+    "05ea969ba11c2ddb4176": "2026-11-29T14:26:23Z",
+    "614dda5ea9f4174c939b": "2026-11-29T14:26:23Z",
+    "951739bfaf20590e74e8": "2026-11-29T14:26:23Z",
+    "017817c54a0a8e9de669": "2026-11-29T14:26:48Z",
+    "95527a47093229935244": "2026-11-29T14:26:48Z",
+    "a1ca7912a2c22fa79585": "2026-11-29T14:26:48Z",
+    "bc50e2575197f7e8ba70": "2026-11-29T14:27:39Z",
+    "94c235f9120cd56c73bb": "2026-11-29T14:27:54Z",
+    "a4b74378931b32c6a780": "2026-11-29T14:27:54Z",
+    "6490baadd194965ea4bc": "2026-11-29T14:27:54Z",
+    "1fbf32cc184159c9efa6": "2026-11-29T14:28:11Z",
+    "b4e4c07a2eed11f564da": "2026-11-29T14:28:11Z",
+    "b5c625aeb79e203030f2": "2026-11-29T14:28:11Z",
+    "9cc291d6c379417a756c": "2026-11-29T14:28:59Z",
+    "6a5dcf0f34803f8cf16a": "2026-11-29T14:29:17Z",
+    "03a8e9f6992231bfee4c": "2026-11-29T14:29:17Z",
+    "c833c6c477da9b9db97c": "2026-11-29T14:29:17Z",
+    "e31d6967c4d3c6a62138": "2026-11-29T14:29:38Z",
+    "f740a5884667a8bbf410": "2026-11-29T14:29:38Z",
+    "aaff12759c810c6043d9": "2026-11-29T14:29:38Z",
+    "d4b16c8b85082d8d23c2": "2026-11-29T14:30:20Z",
+    "52c21517898ca202b4bb": "2026-11-29T14:30:40Z",
+    "c92568b88331d435645e": "2026-11-29T14:30:40Z",
+    "5ae925f4dcc7e3af1d89": "2026-11-29T14:30:40Z",
+    "958ae6280447e1694d6e": "2026-11-29T14:30:59Z",
+    "3351829acf67323e50b3": "2026-11-29T14:30:59Z",
+    "21809f17e75ec5a49639": "2026-11-29T14:30:59Z",
+    "81ac76fac0d1b5a57658": "2026-11-29T14:31:40Z",
+    "3414585857cc96337ae4": "2026-11-29T14:32:34Z",
+    "59d1914b1c49d0632158": "2026-11-29T14:33:00Z",
+    "7eb8922b60854a996916": "2026-11-29T14:33:55Z",
+    "9cf1ddca68dd52a08fb8": "2026-11-29T14:34:21Z",
+    "abf9f2b346e407c2bc92": "2026-11-29T14:34:56Z",
+    "fc80eb1b4a68c5e8cc77": "2026-11-29T14:35:46Z",
+    "806ada0db36608e817c8": "2026-11-29T14:36:35Z",
+    "c28e2a0cbca026d77247": "2026-11-29T14:37:24Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -624,22 +644,6 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
-    },
-    "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S": {
-      "key": "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
-      "url": "https://clips.twitch.tv/HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
-      "platform": "twitch-clip",
-      "title": "but first",
-      "creator": "Stormfall33",
-      "duration": 36.0,
-      "views": 1417,
-      "published": "2026-11-28T00:38:33Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2942526200",
-      "parent_offset": 16911.0,
-      "recording": false,
-      "recorded": "2026-11-28T00:37:52Z"
     },
     "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl": {
       "key": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
@@ -760,7 +764,7 @@
       "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH... *ALMOST DONE*🔴",
       "creator": "ohnePixel",
       "duration": 25110.0,
-      "views": 895727,
+      "views": 896477,
       "published": "2026-11-25T13:36:43Z",
       "rights": "unspecified",
       "anchors": [],
@@ -792,7 +796,7 @@
       "title": "☀️🌴[60FPS] GTA VI playthrough part 8 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
       "creator": "Loya",
       "duration": 33260.0,
-      "views": 97299,
+      "views": 97359,
       "published": "2026-11-26T08:41:27Z",
       "rights": "unspecified",
       "anchors": [],
@@ -808,52 +812,67 @@
       "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH *ALMOST DONE*🔴",
       "creator": "ohnePixel",
       "duration": 27670.0,
-      "views": 987645,
+      "views": 989813,
       "published": "2026-11-26T14:00:16Z",
       "rights": "unspecified",
+      "anchors": [],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2943095062": {
+      "key": "twitch-vod:2943095062",
+      "url": "https://www.twitch.tv/videos/2943095062",
+      "platform": "twitch-vod",
+      "title": "☀️🌴[60FPS] GTA VI playthrough part 10 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
+      "creator": "Loya",
+      "duration": 42270.0,
+      "views": 190095,
+      "published": "2026-11-28T08:51:05Z",
+      "rights": "unspecified",
       "anchors": [
-        19930.0,
-        19445.0,
-        1590.0
+        27914.0,
+        29135.0,
+        30447.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2942448177": {
-      "key": "twitch-vod:2942448177",
-      "url": "https://www.twitch.tv/videos/2942448177",
+    "twitch-vod:2943237545": {
+      "key": "twitch-vod:2943237545",
+      "url": "https://www.twitch.tv/videos/2943237545",
       "platform": "twitch-vod",
-      "title": "FREAKY FRIDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉CENKSGIVING!!!!🚉BLACK FRIDAY🗽CHIRLA AND NILC🗽 !donate",
-      "creator": "HasanAbi",
-      "duration": 28033.0,
-      "views": 461152,
-      "published": "2026-11-27T18:35:28Z",
+      "title": "A Great Day in GTA 6! - New games MONDAY! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
+      "creator": "CohhCarnage",
+      "duration": 11602.0,
+      "views": 91234,
+      "published": "2026-11-28T13:24:36Z",
       "rights": "unspecified",
       "anchors": [
-        24158.0,
-        23070.0,
-        27477.0
+        5960.0,
+        7826.0,
+        7156.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2942526200": {
-      "key": "twitch-vod:2942526200",
-      "url": "https://www.twitch.tv/videos/2942526200",
+    "twitch-vod:2943363734": {
+      "key": "twitch-vod:2943363734",
+      "url": "https://www.twitch.tv/videos/2943363734",
       "platform": "twitch-vod",
-      "title": "watchin Silksong Showcase ➡ more GTA 6 ➡ Arkheron @7pm CT",
-      "creator": "Stormfall33",
-      "duration": 29490.0,
-      "views": 113753,
-      "published": "2026-11-27T19:56:01Z",
+      "title": "Я НЕ ПРОШЕЛ ГТА 6 НА 101% ПОКАЗЫВАЮ СЕКРЕТНУЮ КАТСЦЕНУ 🔴 !пасхалки !планы",
+      "creator": "bratishkinOFF",
+      "duration": 19590.0,
+      "views": 324467,
+      "published": "2026-11-28T16:14:34Z",
       "rights": "unspecified",
       "anchors": [
-        16911.0,
-        18025.0
+        8048.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1328,6 +1347,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "36d3edef9d3f901f5868",
+      "span": {
+        "source": "twitch-vod:2943363734",
+        "start": 7993.0,
+        "end": 8029.7
+      },
+      "theme": "mission",
+      "hook": "Lucia walks up to room 110 as Jason knocks, leading to an awkward encounter with a naked man holding a pillow.",
+      "setup": "Jason and Lucia enter the room and demand the statuette from the startled couple.",
+      "payoff": "The naked man pulls out a red jewelry box, admiring the statuette before handing it over.",
+      "evidence": "Jason and Lucia confront the couple inside the motel room and retrieve the statuette.",
+      "score": 88.5,
+      "fingerprint": "9fc6c40c0c1c1c1c.7934642a3232f6f6.6466e23a236bd3db",
+      "gta_vi_evidence": "Jason and Lucia interact with the characters in the motel room during a mission.",
+      "alternate_cuts": []
+    },
+    {
       "id": "795a0f06394adb6fba0e",
       "span": {
         "source": "twitch-vod:2940322036",
@@ -1396,23 +1432,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "010db7d8e42ba69ceef0",
-      "span": {
-        "source": "twitch-clip:HonestDelightfulPigeonFeelsBadMan-WDRLOhUsGf1rnD6S",
-        "start": 23.5,
-        "end": 35.7
-      },
-      "theme": "stunt",
-      "hook": "Driving a scooter down a city street toward a ramp.",
-      "setup": "The player accelerates down the road on a red scooter, heading straight for a wooden ramp.",
-      "payoff": "The scooter launches off the ramp, misses the canal wall, and crashes headfirst into the water below.",
-      "evidence": "The player drives the scooter off the ramp into the water.",
-      "score": 84.0,
-      "fingerprint": "290b2aa3141259d9.010969c20400c0d0.99839e79b3a163df",
-      "gta_vi_evidence": "The Vice City setting, HUD, and mission replay UI confirm GTA VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
       "id": "e86f74b71f2795466c44",
       "span": {
         "source": "youtube:R97EoVD1nr4",
@@ -1447,23 +1466,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "26f98036757950278c04",
-      "span": {
-        "source": "twitch-vod:2942448177",
-        "start": 24154.5,
-        "end": 24174.0
-      },
-      "theme": "mission",
-      "hook": "Francisco asks Lucia if she has something sexy to change into in her locker.",
-      "setup": "Lucia interacts with the lockers while Francisco comments on looking the part.",
-      "payoff": "Lucia changes her outfit and steps out of the locker to show Francisco the result.",
-      "evidence": "Francisco says, You got something sexy to change into? In your locker? and later says, That's it right there.",
-      "score": 83.0,
-      "fingerprint": "0b1c0d0d1c3c3c20.cbc3c1d116b1f3c9.0b1c0c2d1c2c6c68",
-      "gta_vi_evidence": "Lucia is seen opening her locker and changing her outfit with on-screen prompt Change outfit at the locker.",
-      "alternate_cuts": []
-    },
-    {
       "id": "9f9fdb8405164d643294",
       "span": {
         "source": "twitch-vod:2940442678",
@@ -1478,6 +1480,23 @@
       "score": 82.0,
       "fingerprint": "c84848484b6303cf.c84848484b6303cf.c84848494a6303cf",
       "gta_vi_evidence": "The Metacritic user overview page lists Grand Theft Auto VI.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "32957dcc7811a783f4b9",
+      "span": {
+        "source": "twitch-vod:2943095062",
+        "start": 27892.0,
+        "end": 27906.5
+      },
+      "theme": "stunt",
+      "hook": "Dancers perform on a hovering helicopter.",
+      "setup": "Dre tells Lucia to get them working and tells them to twerk as a helicopter approaches.",
+      "payoff": "Dancers perform twerking routines on the helicopter skids while the camera zooms in.",
+      "evidence": "The video shows a pink helicopter hovering with dancers on the landing skids.",
+      "score": 81.33,
+      "fingerprint": "474212e4f3c04040.33294152f8e4c0c0.a03208465768e4c8",
+      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring characters on a rooftop and a helicopter with dancers.",
       "alternate_cuts": []
     },
     {
@@ -1547,6 +1566,23 @@
           "alternate_cuts": []
         }
       ]
+    },
+    {
+      "id": "60bba80a36b2660f2fa4",
+      "span": {
+        "source": "twitch-vod:2943237545",
+        "start": 5901.933,
+        "end": 5922.666
+      },
+      "theme": "mission",
+      "hook": "Narrator explains partner mechanics while character does pull-ups.",
+      "setup": "The character continues pull-ups in the gym while the streamer discusses gym partners.",
+      "payoff": "The character finishes the reps and a workout complete notification appears for Jason simultaneously.",
+      "evidence": "Female character finishes pull-ups, walks away, and the workout complete message pops up for Jason.",
+      "score": 74.25,
+      "fingerprint": "fa3bf3ae273bfb6e.fa1bf3a6273bfb6e.f3e9ef2f3732f7f5",
+      "gta_vi_evidence": "The notification 'Workout complete' appears on screen with text indicating it is complete for Jason.",
+      "alternate_cuts": []
     }
   ],
   "pending": [],
