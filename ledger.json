@@ -151,6 +151,20 @@
         "060606040c0784c4.5e4f0c4c5ccd0820.cc4d5c7474656666"
       ],
       "date": "2026-11-28T14:46:36Z"
+    },
+    {
+      "id": "3e03f71949aaa746ebf5",
+      "ranges": [
+        {
+          "source": "twitch-vod:2943363734",
+          "start": 7993.0,
+          "end": 8029.7
+        }
+      ],
+      "fingerprints": [
+        "9fc6c40c0c1c1c1c.7934642a3232f6f6.6466e23a236bd3db"
+      ],
+      "date": "2026-11-29T14:43:51Z"
     }
   ],
   "rejected": [
@@ -423,6 +437,30 @@
           "source": "twitch-vod:2942448177",
           "start": 24154.5,
           "end": 24174.0
+        }
+      ]
+    },
+    {
+      "id": "73f586c4f3670b095830",
+      "date": "2026-11-29T14:44:30Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit shows GTA V online modded gameplay instead of Grand Theft Auto VI.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2943095062",
+          "start": 27892.0,
+          "end": 27906.5
+        }
+      ]
+    },
+    {
+      "id": "7c6c877f2dd9ee3971fb",
+      "date": "2026-11-29T14:45:30Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is from a GTA V mod or roleplay server rather than official Grand Theft Auto VI gameplay, failing the strict verification requirements.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2943237545",
+          "start": 5901.933,
+          "end": 5922.666
         }
       ]
     }
