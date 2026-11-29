@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T14:42:07Z",
+  "generated_at": "2026-11-29T23:32:12Z",
   "scanned": {
-    "74c148990aacfe78a076": "2026-11-19T14:55:44Z",
-    "d67107a14ca02920093a": "2026-11-19T14:58:02Z",
-    "fb5b2c0f1b2d38d7244c": "2026-11-19T14:58:02Z",
-    "e16f2782e5ac5ce0ae77": "2026-11-19T14:58:02Z",
-    "70df4f7cc4c3a830eed6": "2026-11-19T15:12:13Z",
-    "cc0a65354fbc3d41c98c": "2026-11-19T15:18:43Z",
-    "1f30101bc8ac799fb555": "2026-11-19T15:18:43Z",
-    "3d01e62cfb7b797314e8": "2026-11-19T15:18:43Z",
-    "c7da3a61fac346985c89": "2026-11-19T15:19:23Z",
-    "f885d141f726ebba3ef5": "2026-11-19T15:20:46Z",
-    "e71d77b88532e3189ef8": "2026-11-19T15:22:22Z",
-    "2dbc76fbd50bbc3a9d69": "2026-11-19T15:25:58Z",
-    "cc67e0227fac9f7bbb35": "2026-11-19T15:31:05Z",
-    "1a354f5b2690da0e0c35": "2026-11-19T15:33:03Z",
-    "11685f6dda7e985946dc": "2026-11-19T15:33:03Z",
-    "3432eb43ccf004100051": "2026-11-19T15:33:03Z",
-    "76b449be63961afae961": "2026-11-19T15:33:16Z",
-    "c19de4596658d828fb69": "2026-11-19T15:38:41Z",
     "edf9811e8ded913881f3": "2026-11-19T23:54:45Z",
     "2f9046a2d648d8bb5962": "2026-11-19T23:55:06Z",
     "cc87fe369c869c18f105": "2026-11-19T23:55:06Z",
@@ -626,7 +608,45 @@
     "abf9f2b346e407c2bc92": "2026-11-29T14:34:56Z",
     "fc80eb1b4a68c5e8cc77": "2026-11-29T14:35:46Z",
     "806ada0db36608e817c8": "2026-11-29T14:36:35Z",
-    "c28e2a0cbca026d77247": "2026-11-29T14:37:24Z"
+    "c28e2a0cbca026d77247": "2026-11-29T14:37:24Z",
+    "8dc82cb2c50c0be26963": "2026-11-29T23:14:33Z",
+    "efe32b97e6be14abd14a": "2026-11-29T23:14:33Z",
+    "8291f51fe2f8555a1706": "2026-11-29T23:14:33Z",
+    "849c29c3d4b1c2311f00": "2026-11-29T23:14:57Z",
+    "c974ed3c6237b7a843d4": "2026-11-29T23:14:57Z",
+    "e6e8bf087ad2cb5021a5": "2026-11-29T23:14:57Z",
+    "9e9c383a4de91e98755e": "2026-11-29T23:17:36Z",
+    "a0678f6363f3f4db4925": "2026-11-29T23:18:03Z",
+    "af751df0fbf643e1729c": "2026-11-29T23:18:03Z",
+    "3a96d96d160046b54e18": "2026-11-29T23:18:03Z",
+    "9d7e3f306ff5b9b75413": "2026-11-29T23:18:30Z",
+    "0377165bd9bfea5535f8": "2026-11-29T23:18:30Z",
+    "470020d0c998d1494994": "2026-11-29T23:18:30Z",
+    "9f24bdfb4a4fba9088e7": "2026-11-29T23:19:28Z",
+    "4a92800df736125d3957": "2026-11-29T23:19:49Z",
+    "5fa7d9fd5757bacc8ba3": "2026-11-29T23:19:49Z",
+    "bd3d1be3a8334e914a6f": "2026-11-29T23:19:49Z",
+    "90f98a0bd72f223f53fe": "2026-11-29T23:20:14Z",
+    "376254eb889055c3b04a": "2026-11-29T23:20:14Z",
+    "0bc11bc5396fabac124a": "2026-11-29T23:20:14Z",
+    "53cd206c835fad65ebaa": "2026-11-29T23:20:47Z",
+    "77764ccb5b96bce52f0e": "2026-11-29T23:21:13Z",
+    "43abdccd2ba4872e5fe1": "2026-11-29T23:21:13Z",
+    "6cca1951459f4ca27d80": "2026-11-29T23:21:13Z",
+    "ee231ab1179b39085b31": "2026-11-29T23:21:56Z",
+    "fc6c55f8b7eea9cdc362": "2026-11-29T23:21:56Z",
+    "9004ccfa5ee264acbe65": "2026-11-29T23:21:56Z",
+    "0cbf4cf7d34afe4a1a30": "2026-11-29T23:22:30Z",
+    "d5e428efd5d1fedb26eb": "2026-11-29T23:23:17Z",
+    "908b05212e405f2ce91a": "2026-11-29T23:23:17Z",
+    "9a594b4c3e446bbda01b": "2026-11-29T23:23:17Z",
+    "8b237d076ae463d818ad": "2026-11-29T23:23:30Z",
+    "7648f668d7f9ea80d48d": "2026-11-29T23:24:29Z",
+    "cd4bd405d4f3f4852c5a": "2026-11-29T23:24:57Z",
+    "3db902edccab634c5332": "2026-11-29T23:26:55Z",
+    "bed50a3c10e585b9a76f": "2026-11-29T23:27:23Z",
+    "990c747fc4ab4bad23d8": "2026-11-29T23:27:52Z",
+    "cf758f44bcf876f77b3a": "2026-11-29T23:28:52Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -780,7 +800,7 @@
       "title": "Looking At Unhinged GTA 6 Metacritic User Reviews",
       "creator": "DarkViperAU",
       "duration": 40559.0,
-      "views": 181061,
+      "views": 181224,
       "published": "2026-11-25T16:30:21Z",
       "rights": "unspecified",
       "anchors": [],
@@ -821,40 +841,20 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2943095062": {
-      "key": "twitch-vod:2943095062",
-      "url": "https://www.twitch.tv/videos/2943095062",
+    "twitch-vod:2943284130": {
+      "key": "twitch-vod:2943284130",
+      "url": "https://www.twitch.tv/videos/2943284130",
       "platform": "twitch-vod",
-      "title": "☀️🌴[60FPS] GTA VI playthrough part 10 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
-      "creator": "Loya",
-      "duration": 42270.0,
-      "views": 190095,
-      "published": "2026-11-28T08:51:05Z",
+      "title": "NickEh30 plays GTA 6! (Day 11) And Nex Playground!",
+      "creator": "NickEh30",
+      "duration": 35328.0,
+      "views": 911822,
+      "published": "2026-11-28T14:31:45Z",
       "rights": "unspecified",
       "anchors": [
-        27914.0,
-        29135.0,
-        30447.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2943237545": {
-      "key": "twitch-vod:2943237545",
-      "url": "https://www.twitch.tv/videos/2943237545",
-      "platform": "twitch-vod",
-      "title": "A Great Day in GTA 6! - New games MONDAY! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
-      "creator": "CohhCarnage",
-      "duration": 11602.0,
-      "views": 91234,
-      "published": "2026-11-28T13:24:36Z",
-      "rights": "unspecified",
-      "anchors": [
-        5960.0,
-        7826.0,
-        7156.0
+        3050.0,
+        9400.0,
+        9740.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -868,11 +868,13 @@
       "title": "Я НЕ ПРОШЕЛ ГТА 6 НА 101% ПОКАЗЫВАЮ СЕКРЕТНУЮ КАТСЦЕНУ 🔴 !пасхалки !планы",
       "creator": "bratishkinOFF",
       "duration": 19590.0,
-      "views": 324467,
+      "views": 327974,
       "published": "2026-11-28T16:14:34Z",
       "rights": "unspecified",
       "anchors": [
-        8048.0
+        10330.0,
+        10740.0,
+        2430.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1483,20 +1485,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "32957dcc7811a783f4b9",
+      "id": "f48bf3a9abf99e2dac50",
       "span": {
-        "source": "twitch-vod:2943095062",
-        "start": 27892.0,
-        "end": 27906.5
+        "source": "twitch-vod:2943284130",
+        "start": 2999.5,
+        "end": 3010.5
       },
-      "theme": "stunt",
-      "hook": "Dancers perform on a hovering helicopter.",
-      "setup": "Dre tells Lucia to get them working and tells them to twerk as a helicopter approaches.",
-      "payoff": "Dancers perform twerking routines on the helicopter skids while the camera zooms in.",
-      "evidence": "The video shows a pink helicopter hovering with dancers on the landing skids.",
-      "score": 81.33,
-      "fingerprint": "474212e4f3c04040.33294152f8e4c0c0.a03208465768e4c8",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring characters on a rooftop and a helicopter with dancers.",
+      "theme": "party",
+      "hook": "A performer calls out to the crowd over club music.",
+      "setup": "Performers address the audience and build energy in the venue.",
+      "payoff": "The singer announces 'The Dinez is in the building!' as the crowd and lights respond.",
+      "evidence": "Speakers address the crowd on stage inside the club.",
+      "score": 80.5,
+      "fingerprint": "044d41c5c99b1c08.00a989cbd0aceaea.202c64f4e4753513",
+      "gta_vi_evidence": "Dialogue and character models matching Grand Theft Auto VI club scenes.",
       "alternate_cuts": []
     },
     {
@@ -1566,23 +1568,6 @@
           "alternate_cuts": []
         }
       ]
-    },
-    {
-      "id": "60bba80a36b2660f2fa4",
-      "span": {
-        "source": "twitch-vod:2943237545",
-        "start": 5901.933,
-        "end": 5922.666
-      },
-      "theme": "mission",
-      "hook": "Narrator explains partner mechanics while character does pull-ups.",
-      "setup": "The character continues pull-ups in the gym while the streamer discusses gym partners.",
-      "payoff": "The character finishes the reps and a workout complete notification appears for Jason simultaneously.",
-      "evidence": "Female character finishes pull-ups, walks away, and the workout complete message pops up for Jason.",
-      "score": 74.25,
-      "fingerprint": "fa3bf3ae273bfb6e.fa1bf3a6273bfb6e.f3e9ef2f3732f7f5",
-      "gta_vi_evidence": "The notification 'Workout complete' appears on screen with text indicating it is complete for Jason.",
-      "alternate_cuts": []
     }
   ],
   "pending": [],
