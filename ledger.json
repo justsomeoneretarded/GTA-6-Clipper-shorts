@@ -468,6 +468,18 @@
       "id": "fb2d369beeed60231a00",
       "date": "2026-11-29T23:33:02Z",
       "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures a distinct club performance sequence featuring recognized character models and dialogue from Grand Theft Auto VI with clear audio and readable subtitles."
+    },
+    {
+      "id": "20b172698b3aa89d417e",
+      "date": "2026-11-30T17:22:03Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains fan-made modded or roleplay content rather than authentic Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2944310717",
+          "start": 15742.0,
+          "end": 15754.0
+        }
+      ]
     }
   ]
 }
