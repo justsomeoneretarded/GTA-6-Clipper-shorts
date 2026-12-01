@@ -480,6 +480,18 @@
           "end": 15754.0
         }
       ]
+    },
+    {
+      "id": "6f8160086c700f1fc011",
+      "date": "2026-12-01T08:15:46Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded gameplay instead of Grand Theft Auto VI, failing the core scope requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2945432770",
+          "start": 9299.667,
+          "end": 9313.337
+        }
+      ]
     }
   ]
 }
