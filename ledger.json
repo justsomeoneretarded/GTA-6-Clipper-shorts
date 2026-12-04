@@ -165,6 +165,20 @@
         "9fc6c40c0c1c1c1c.7934642a3232f6f6.6466e23a236bd3db"
       ],
       "date": "2026-11-29T14:43:51Z"
+    },
+    {
+      "id": "b0f0c651149e685cb59d",
+      "ranges": [
+        {
+          "source": "twitch-vod:2947835902",
+          "start": 21820.0,
+          "end": 21848.0
+        }
+      ],
+      "fingerprints": [
+        "b3b7d49efcbcfc7c.4ce0e0ca83bc1c74.c840d3b0c9cc4c0c"
+      ],
+      "date": "2026-12-04T14:14:11Z"
     }
   ],
   "rejected": [
