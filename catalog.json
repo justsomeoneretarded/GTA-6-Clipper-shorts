@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T19:14:18Z",
+  "generated_at": "2026-12-04T14:12:14Z",
   "scanned": {
     "53f94c36691f0e6477c9": "2026-11-24T16:11:20Z",
     "86679b499344fd73b6f1": "2026-11-24T16:13:57Z",
@@ -583,7 +583,32 @@
     "085630f9265058eff5fe": "2026-12-03T19:07:34Z",
     "ff721f82fd474d4e7b15": "2026-12-03T19:08:10Z",
     "a7f7efd224cd67899b84": "2026-12-03T19:08:59Z",
-    "5f45a8bcc6673a4f9aa5": "2026-12-03T19:09:35Z"
+    "5f45a8bcc6673a4f9aa5": "2026-12-03T19:09:35Z",
+    "95f583ca792b225efbcf": "2026-12-04T14:03:33Z",
+    "9b872cd672b8095f3cb1": "2026-12-04T14:03:33Z",
+    "21fec18fd3a287f3eb01": "2026-12-04T14:03:33Z",
+    "0122e82680d88c9f78f0": "2026-12-04T14:04:04Z",
+    "e3afec09eaef76489bde": "2026-12-04T14:04:04Z",
+    "3ff12827b873b5fc2c2a": "2026-12-04T14:04:04Z",
+    "000e1620ebd1ffe514ba": "2026-12-04T14:04:47Z",
+    "97959690aac966c4d422": "2026-12-04T14:05:20Z",
+    "b79dc23e3e48bd299962": "2026-12-04T14:05:20Z",
+    "871cd5fdec4ce1c09475": "2026-12-04T14:05:20Z",
+    "7405512047bb47e2bea2": "2026-12-04T14:06:21Z",
+    "47779c8748292c02c8d5": "2026-12-04T14:06:38Z",
+    "5cbf2d11438b1fc2cee9": "2026-12-04T14:06:49Z",
+    "2f84fd7608a4f3d67026": "2026-12-04T14:07:22Z",
+    "2b0eeb26e4ac4e3af8f3": "2026-12-04T14:07:40Z",
+    "d07f1aaa0587b15b5183": "2026-12-04T14:08:02Z",
+    "6da6c84e786cf8705e9d": "2026-12-04T14:08:16Z",
+    "47f12a31275825f17edb": "2026-12-04T14:08:25Z",
+    "c4685261e42f6694565e": "2026-12-04T14:08:37Z",
+    "ab4831019b53ba64490e": "2026-12-04T14:08:52Z",
+    "83122a7b5c2e422ba365": "2026-12-04T14:09:28Z",
+    "830dee04be0578bbeafe": "2026-12-04T14:09:39Z",
+    "4fb5755b7c35cfd77581": "2026-12-04T14:09:45Z",
+    "eda855ba55de9f9ba577": "2026-12-04T14:10:09Z",
+    "ed41882e75607c00a865": "2026-12-04T14:10:20Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -794,40 +819,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2947224361": {
-      "key": "twitch-vod:2947224361",
-      "url": "https://www.twitch.tv/videos/2947224361",
+    "twitch-vod:2947835902": {
+      "key": "twitch-vod:2947835902",
+      "url": "https://www.twitch.tv/videos/2947835902",
       "platform": "twitch-vod",
-      "title": "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARRUECOS 🙏🏻 - Grand Theft Auto VI #8",
-      "creator": "IlloJuan",
-      "duration": 29970.0,
-      "views": 1169385,
-      "published": "2026-12-02T17:26:07Z",
+      "title": "GTA6 NACH 13 JAHREN STORY & EASTER EGGS !kaufland !prepmymeal !jackpot",
+      "creator": "MontanaBlack88",
+      "duration": 23130.0,
+      "views": 305325,
+      "published": "2026-12-03T07:57:33Z",
       "rights": "unspecified",
       "anchors": [
-        14280.0,
-        22602.0,
-        11436.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2947404917": {
-      "key": "twitch-vod:2947404917",
-      "url": "https://www.twitch.tv/videos/2947404917",
-      "platform": "twitch-vod",
-      "title": "CALM GTA 6 PLAYTHROUGH!!!!!!!!!   !socials",
-      "creator": "RealKatieB",
-      "duration": 16783.0,
-      "views": 165392,
-      "published": "2026-12-02T21:05:17Z",
-      "rights": "unspecified",
-      "anchors": [
-        5422.0,
-        8688.0,
-        13490.0
+        21854.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1370,23 +1373,6 @@
       ]
     },
     {
-      "id": "6af93ce44d7348ceb240",
-      "span": {
-        "source": "twitch-vod:2947404917",
-        "start": 5403.5,
-        "end": 5414.5
-      },
-      "theme": "stunt",
-      "hook": "Driving a quad bike on train tracks leads to disaster.",
-      "setup": "The player drives a quad bike along railroad tracks next to a road.",
-      "payoff": "The quad bike crashes into a chain-link fence, throwing the characters onto the tracks before the 'Wasted' screen appears.",
-      "evidence": "The quad bike crashes into a fence, throwing both characters into the air before the 'Wasted' screen appears.",
-      "score": 86.5,
-      "fingerprint": "3e1859534b54d2cf.0a1f4f4f1f4f0712.09192b6968c68703",
-      "gta_vi_evidence": "The characters Jason and Lucia ride a quad bike on railroad tracks before crashing into a fence, ending with a red-tinted 'Wasted' screen.",
-      "alternate_cuts": []
-    },
-    {
       "id": "be8ed0c9d10b9aab2c73",
       "span": {
         "source": "twitch-vod:2940322036",
@@ -1401,6 +1387,23 @@
       "score": 85.67,
       "fingerprint": "1d1d5973f3f3ebeb.ded65646cece66e4.000c7bddcd2b2660",
       "gta_vi_evidence": "Grand Theft Auto VI pursuit gameplay showing Jason navigating stairs and alleyways with mission text.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "2401f6bb8079d231ee54",
+      "span": {
+        "source": "twitch-vod:2947835902",
+        "start": 21820.0,
+        "end": 21848.0
+      },
+      "theme": "discovery",
+      "hook": "The player opens the weapon and phone camera interface by the pool.",
+      "setup": "The player walks around the villa pool area observing characters and pulls up the phone camera.",
+      "payoff": "The camera gallery reveals close-up shots of characters at the pool.",
+      "evidence": "The player uses the phone camera to zoom in on characters lounging by the pool.",
+      "score": 84.0,
+      "fingerprint": "b3b7d49efcbcfc7c.4ce0e0ca83bc1c74.c840d3b0c9cc4c0c",
+      "gta_vi_evidence": "German UI elements and HUD match leaked GTA VI gameplay features.",
       "alternate_cuts": []
     },
     {
@@ -1435,23 +1438,6 @@
       "score": 83.33,
       "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "e0b85deb462d5ae2e482",
-      "span": {
-        "source": "twitch-vod:2947224361",
-        "start": 14247.0,
-        "end": 14262.5
-      },
-      "theme": "driving",
-      "hook": "Jason spots a pedestrian on a bridge while riding the motorcycle through traffic.",
-      "setup": "Jason and Lucia ride a motorcycle through city streets past traffic and pedestrians.",
-      "payoff": "A pedestrian on the bridge shouts down greetings and comments at them.",
-      "evidence": "Jason points out the pedestrian on the bridge and the pedestrian yells down greetings.",
-      "score": 82.25,
-      "fingerprint": "161c8644c426d2c2.3c1c0c7b6315d4d0.78f8fd35b7c8c2d2",
-      "gta_vi_evidence": "Jason and Lucia riding together through Vice City with character dialogue and HUD elements matching GTA VI leaks.",
       "alternate_cuts": []
     },
     {
