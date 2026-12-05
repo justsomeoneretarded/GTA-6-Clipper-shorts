@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T14:12:14Z",
+  "generated_at": "2026-12-05T00:16:45Z",
   "scanned": {
-    "53f94c36691f0e6477c9": "2026-11-24T16:11:20Z",
-    "86679b499344fd73b6f1": "2026-11-24T16:13:57Z",
-    "8b73eebc8281cdc2e5fb": "2026-11-24T16:14:57Z",
-    "4f20b610d6946d228fce": "2026-11-24T16:15:09Z",
-    "9c6b9794c50d2be58dc6": "2026-11-24T16:15:21Z",
-    "f9e341aac39a8bae8748": "2026-11-24T16:15:30Z",
-    "3f29587ad8cf57dacc9a": "2026-11-24T16:15:42Z",
-    "2fe661af076ec9a6a441": "2026-11-24T16:19:42Z",
-    "62affbcdfa72bbbb4dd1": "2026-11-24T16:20:05Z",
-    "374ae8f437e43bf676fd": "2026-11-24T16:21:28Z",
-    "03593483e55bc92de47b": "2026-11-24T16:22:16Z",
-    "60603241b6b4e77238c4": "2026-11-24T16:22:55Z",
-    "3f3c1183d611aaf35b2f": "2026-11-24T16:23:53Z",
-    "e460b00dd2ef53279c0f": "2026-11-24T16:24:11Z",
-    "ba3425b1c798968ce045": "2026-11-24T16:24:18Z",
     "6c5805499a3e29f040ce": "2026-11-25T01:31:29Z",
     "fa316cc26d2a4a9e3272": "2026-11-25T01:31:29Z",
     "bf032142a609e8a89f8d": "2026-11-25T01:31:29Z",
@@ -608,7 +593,49 @@
     "830dee04be0578bbeafe": "2026-12-04T14:09:39Z",
     "4fb5755b7c35cfd77581": "2026-12-04T14:09:45Z",
     "eda855ba55de9f9ba577": "2026-12-04T14:10:09Z",
-    "ed41882e75607c00a865": "2026-12-04T14:10:20Z"
+    "ed41882e75607c00a865": "2026-12-04T14:10:20Z",
+    "0fce35ff4ffe57987f4a": "2026-12-05T00:00:04Z",
+    "df1a6502e7ae10f775fa": "2026-12-05T00:00:04Z",
+    "11624e3e5de170f21d59": "2026-12-05T00:00:04Z",
+    "823afca62e528254dda3": "2026-12-05T00:00:36Z",
+    "84fa7a0a4498b04b6547": "2026-12-05T00:00:36Z",
+    "236aa726e4d2659be852": "2026-12-05T00:00:36Z",
+    "0b15d03e0ca38121294d": "2026-12-05T00:01:13Z",
+    "2fb2335fc21022cb41bc": "2026-12-05T00:01:51Z",
+    "b369b4244acf8631af5c": "2026-12-05T00:01:51Z",
+    "a635e6cab0528b5cd5b4": "2026-12-05T00:01:51Z",
+    "c7c7281dd357ae27684a": "2026-12-05T00:02:33Z",
+    "ba52c5fb330e4deb5349": "2026-12-05T00:02:33Z",
+    "5a48f3fe0137f7f71546": "2026-12-05T00:02:33Z",
+    "5771cd96d623ca949e80": "2026-12-05T00:03:33Z",
+    "0a319f66d64827772633": "2026-12-05T00:04:10Z",
+    "04e1bcc856f1e00ba719": "2026-12-05T00:04:10Z",
+    "5b1d67df4132740e63d4": "2026-12-05T00:04:10Z",
+    "f155ecce5bfa5e18fbcd": "2026-12-05T00:04:43Z",
+    "d94cb6acf7a154a7d6c8": "2026-12-05T00:04:43Z",
+    "9898f0253b818c5c97ba": "2026-12-05T00:04:43Z",
+    "d3047b02ae2c2a341bc9": "2026-12-05T00:05:44Z",
+    "f845e398221bafbf93c8": "2026-12-05T00:06:19Z",
+    "1d637871e5ea06b408de": "2026-12-05T00:06:19Z",
+    "b700988fc9a7221849f1": "2026-12-05T00:06:19Z",
+    "1627f9bc94bd7df9b4cc": "2026-12-05T00:06:49Z",
+    "c91386ba361c5c09d618": "2026-12-05T00:06:49Z",
+    "44976a130c68959faf75": "2026-12-05T00:06:49Z",
+    "16947c9f90f0d3a7fb81": "2026-12-05T00:07:25Z",
+    "81266b8720a4fe313f2c": "2026-12-05T00:08:00Z",
+    "5056c90d899e134d6732": "2026-12-05T00:08:00Z",
+    "797afce752f8fcaabe14": "2026-12-05T00:08:00Z",
+    "44792fae194cb2645e0a": "2026-12-05T00:08:31Z",
+    "1926e862b33567b2aeac": "2026-12-05T00:08:31Z",
+    "0660d69db980d64e868a": "2026-12-05T00:08:31Z",
+    "8afda5541ecb5f94b63e": "2026-12-05T00:09:34Z",
+    "1ea06e584002823aff83": "2026-12-05T00:10:00Z",
+    "c7aae87caa8100b16d4c": "2026-12-05T00:10:00Z",
+    "30e2920a30318fc76e1d": "2026-12-05T00:10:00Z",
+    "1f6100f91314a79e5da2": "2026-12-05T00:10:10Z",
+    "7e4138f6140cc55f8d8a": "2026-12-05T00:11:08Z",
+    "99bcf58552a81384b912": "2026-12-05T00:11:43Z",
+    "66635bf9c6779fb01166": "2026-12-05T00:12:37Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -831,6 +858,66 @@
       "rights": "unspecified",
       "anchors": [
         21854.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2948343508": {
+      "key": "twitch-vod:2948343508",
+      "url": "https://www.twitch.tv/videos/2948343508",
+      "platform": "twitch-vod",
+      "title": "GOOD MORNING ⭐❄️ REACTS + DAILIES + VARIETY GAMING ⭐❄️ GTA VI AAISJAOSJIOUFOIFHFDOHIFHOSUH IIUHF UIHUAAAAAAAAFSFFFSFGGGSFSGIIU ⭐❄️ @EMIRU247",
+      "creator": "Emiru",
+      "duration": 22570.0,
+      "views": 622987,
+      "published": "2026-12-03T21:51:34Z",
+      "rights": "unspecified",
+      "anchors": [
+        10574.0,
+        7473.0,
+        13055.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2948351411": {
+      "key": "twitch-vod:2948351411",
+      "url": "https://www.twitch.tv/videos/2948351411",
+      "platform": "twitch-vod",
+      "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
+      "creator": "DarkViperAU",
+      "duration": 27830.0,
+      "views": 94974,
+      "published": "2026-12-03T22:01:16Z",
+      "rights": "unspecified",
+      "anchors": [
+        9799.0,
+        8933.0,
+        12477.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2948421803": {
+      "key": "twitch-vod:2948421803",
+      "url": "https://www.twitch.tv/videos/2948421803",
+      "platform": "twitch-vod",
+      "title": "SE ACERCA EL FINAL DE GTA 6 🚨 60 FPS DLSS 5 🚨 JASON Y LUCÍA 4/4  AMOR Y PERFIL CRIMINAL PROFESIONAL 🚨",
+      "creator": "TheGrefg",
+      "duration": 18873.0,
+      "views": 151772,
+      "published": "2026-12-03T23:30:47Z",
+      "rights": "unspecified",
+      "anchors": [
+        15184.0,
+        13765.0,
+        4402.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1288,6 +1375,23 @@
   },
   "moments": [
     {
+      "id": "955baa876a6ba137208a",
+      "span": {
+        "source": "twitch-vod:2948351411",
+        "start": 9760.0,
+        "end": 9797.0
+      },
+      "theme": "mission",
+      "hook": "Lucia sprints along the monorail tracks chasing the moving train.",
+      "setup": "Lucia tries to catch up to the train while the viewer chat discusses strat ideas.",
+      "payoff": "Lucia fails the mission with the message 'THE GUARDIA BROTHER GOT AWAY' as the streamer laughs.",
+      "evidence": "Lucia chases the train, shoots at it, and ultimately triggers the FAILED screen.",
+      "score": 93.5,
+      "fingerprint": "b7a5f54c18158c56.d1f39bc1f3e3e3c2.9ba3a363f19ccac8",
+      "gta_vi_evidence": "Grand Theft Auto VI mission failure screen showing 'THE GUARDIA BROTHER GOT AWAY'.",
+      "alternate_cuts": []
+    },
+    {
       "id": "aad12958afae7dce82bf",
       "span": {
         "source": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
@@ -1390,6 +1494,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "9ef19b23c8ffa2bbd110",
+      "span": {
+        "source": "twitch-vod:2948343508",
+        "start": 10632.0,
+        "end": 10650.5
+      },
+      "theme": "mission",
+      "hook": "Halifax defends himself against a gun-toting protagonist.",
+      "setup": "Halifax tries to reason with the armed characters while held up against a door.",
+      "payoff": "Lucia interrogates him about his identity and Halifax insists they don't question his truth.",
+      "evidence": "Halifax says 'All it needs is a little more time.' and Lucia asks 'Your name isn't Benedict Halifax, is it?'.",
+      "score": 84.0,
+      "fingerprint": "9171e2e3c1c15004.814362eaeac34302.8141f6d662660400",
+      "gta_vi_evidence": "Characters Lucia and Benedict Halifax converse in a confirmed Grand Theft Auto VI cutscene.",
+      "alternate_cuts": []
+    },
+    {
       "id": "2401f6bb8079d231ee54",
       "span": {
         "source": "twitch-vod:2947835902",
@@ -1438,6 +1559,23 @@
       "score": 83.33,
       "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "b28357d67bdda9071824",
+      "span": {
+        "source": "twitch-vod:2948421803",
+        "start": 15149.0,
+        "end": 15176.0
+      },
+      "theme": "mission",
+      "hook": "Lucia talks with Nate and crew members about the crew and driving.",
+      "setup": "Lucia asks Nate what they are doing and who is driving.",
+      "payoff": "Francisco tells Lucia she is driving and hands her a vest.",
+      "evidence": "Nate and other crew members interact with Lucia in the hallway outside the gym.",
+      "score": 82.25,
+      "fingerprint": "787878f8babafada.040949cdc9ed2d2d.89e9edcc4ecf4ece",
+      "gta_vi_evidence": "Character models for Lucia and crew members in GTA VI cutscene with Spanish subtitles.",
       "alternate_cuts": []
     },
     {
