@@ -221,6 +221,20 @@
         "e3b1ad99cfcfcfdf.e063020fc45458e8.158506acadb9ddde"
       ],
       "date": "2026-12-05T14:46:58Z"
+    },
+    {
+      "id": "5d1ca19a8d4b0cbf27c5",
+      "ranges": [
+        {
+          "source": "twitch-vod:2949040551",
+          "start": 21545.0,
+          "end": 21558.0
+        }
+      ],
+      "fingerprints": [
+        "c843034363636363.c098cfde4e4e787c.f72434385a796968"
+      ],
+      "date": "2026-12-05T23:35:31Z"
     }
   ],
   "rejected": [
@@ -606,6 +620,16 @@
           "end": 1998.5
         }
       ]
+    },
+    {
+      "id": "60611ba00a6efbcdcacf",
+      "date": "2026-12-05T23:31:11Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage shows GTA V gameplay (specifically Director Mode or roleplay setups), not GTA VI."
+    },
+    {
+      "id": "e1541cd36479f8c9e4b0",
+      "date": "2026-12-05T23:33:36Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features leaked gameplay footage and trailer content, but does not depict officially released Grand Theft Auto VI playable gameplay or substantive game discussion, violating the strict scope requireme"
     }
   ]
 }
