@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T14:45:03Z",
+  "generated_at": "2026-12-05T23:30:35Z",
   "scanned": {
     "8aa6526f3ae7b0fcdb95": "2026-11-26T01:03:49Z",
     "2861a00b9ee624db0f68": "2026-11-26T01:03:49Z",
@@ -643,7 +643,50 @@
     "a7cc58cfb308be3ef89a": "2026-12-05T14:42:15Z",
     "7c2929c1c938110f9fc6": "2026-12-05T14:42:39Z",
     "2023d65b13a3cd5ee241": "2026-12-05T14:42:39Z",
-    "2645efc7d826dedf6e14": "2026-12-05T14:42:39Z"
+    "2645efc7d826dedf6e14": "2026-12-05T14:42:39Z",
+    "bde952641bbbc9ac748a": "2026-12-05T23:21:23Z",
+    "83bcb7d6a4f395f70d94": "2026-12-05T23:21:23Z",
+    "791f84f869805df93bdd": "2026-12-05T23:21:23Z",
+    "4d04d18b5d416d71ba81": "2026-12-05T23:21:44Z",
+    "23be581bf1cfcfbee989": "2026-12-05T23:21:44Z",
+    "3dbce11ce0440f80d3ab": "2026-12-05T23:21:44Z",
+    "26899cd679808f2fe817": "2026-12-05T23:22:15Z",
+    "857817c1049c775fa037": "2026-12-05T23:22:50Z",
+    "cd72b2a1e8f086fcceec": "2026-12-05T23:22:50Z",
+    "9f1cfe65a275df268877": "2026-12-05T23:22:50Z",
+    "27a7c2ea15e4f233a117": "2026-12-05T23:23:27Z",
+    "b3aef695bf9352ff62eb": "2026-12-05T23:23:27Z",
+    "2f9b657b40c763c91500": "2026-12-05T23:23:27Z",
+    "b16b9f0f4c04ca9a9140": "2026-12-05T23:23:49Z",
+    "f40fc30707989b6a6084": "2026-12-05T23:24:05Z",
+    "e37bb5430be7f4df66a6": "2026-12-05T23:24:05Z",
+    "a1ecf291d974bc6e6490": "2026-12-05T23:24:05Z",
+    "bfa9ada8f3dfecba6573": "2026-12-05T23:24:27Z",
+    "a4c394302268bc59140a": "2026-12-05T23:24:27Z",
+    "b773020c01827bac95b7": "2026-12-05T23:24:27Z",
+    "f09f924c9b00b786f4cd": "2026-12-05T23:24:54Z",
+    "cbe966efc2079b362cb3": "2026-12-05T23:25:19Z",
+    "1f614b044548d7e873e6": "2026-12-05T23:25:19Z",
+    "2e0823a4d99a36e0fc8e": "2026-12-05T23:25:19Z",
+    "267996b658f19e38abde": "2026-12-05T23:25:38Z",
+    "96f86c5cdae3bfef4618": "2026-12-05T23:25:38Z",
+    "18a8efe59ca3ede5fa09": "2026-12-05T23:25:38Z",
+    "305112df3c0f9b312a7b": "2026-12-05T23:26:01Z",
+    "e0d98736580f425f0118": "2026-12-05T23:26:24Z",
+    "6d1443f1dcfc03459957": "2026-12-05T23:26:24Z",
+    "4fba0cefa92a4feb72be": "2026-12-05T23:26:24Z",
+    "b4c7326fd9f9f86dccbe": "2026-12-05T23:26:38Z",
+    "2a714fa5bd01e0a1ab35": "2026-12-05T23:26:38Z",
+    "f6cce83a16ea5496cdb0": "2026-12-05T23:26:38Z",
+    "09858080e37daeff2197": "2026-12-05T23:27:02Z",
+    "fb0c02b98c1662f57b45": "2026-12-05T23:27:24Z",
+    "83b6f9117b74ce98ffbe": "2026-12-05T23:27:24Z",
+    "6e46fbde3db408b005ec": "2026-12-05T23:27:24Z",
+    "6996aa7dd47af5773362": "2026-12-05T23:27:41Z",
+    "25e93e1c220f545b48ea": "2026-12-05T23:27:41Z",
+    "711cb10fe6d1b7db1930": "2026-12-05T23:28:06Z",
+    "0d0067aa12b8563f5a1e": "2026-12-05T23:28:29Z",
+    "98166220b7bf61c5285b": "2026-12-05T23:28:53Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -910,6 +953,44 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2949040551": {
+      "key": "twitch-vod:2949040551",
+      "url": "https://www.twitch.tv/videos/2949040551",
+      "platform": "twitch-vod",
+      "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "duration": 27234.0,
+      "views": 233937,
+      "published": "2026-12-04T17:23:12Z",
+      "rights": "unspecified",
+      "anchors": [
+        22060.0,
+        21574.0,
+        25926.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2949241778": {
+      "key": "twitch-vod:2949241778",
+      "url": "https://www.twitch.tv/videos/2949241778",
+      "platform": "twitch-vod",
+      "title": "IM EARLY, gta 6 continues then powerwash sim | Live on !YouTube | @quarterjade247",
+      "creator": "QuarterJade",
+      "duration": 21352.0,
+      "views": 77020,
+      "published": "2026-12-04T21:15:54Z",
+      "rights": "unspecified",
+      "anchors": [
+        13020.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2949496936": {
       "key": "twitch-vod:2949496936",
       "url": "https://www.twitch.tv/videos/2949496936",
@@ -917,11 +998,13 @@
       "title": "DAY 5 CH #1 GTA VI [PS5 Pro] | DROPS!! | SICK TODAY",
       "creator": "AdrianaChechik_",
       "duration": 25441.0,
-      "views": 283638,
+      "views": 283962,
       "published": "2026-12-05T02:06:26Z",
       "rights": "unspecified",
       "anchors": [
-        8923.0
+        8923.0,
+        8351.0,
+        12778.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1481,6 +1564,23 @@
       ]
     },
     {
+      "id": "39527b66e61db680416c",
+      "span": {
+        "source": "twitch-vod:2949241778",
+        "start": 12965.12,
+        "end": 12981.12
+      },
+      "theme": "comedy",
+      "hook": "The streamer opens the laptop to reveal explicit messages and funny chats.",
+      "setup": "The player opens the laptop on the desk and browses through messaging apps.",
+      "payoff": "The streamer reads out a hilarious dating app message and reacts to the conversation.",
+      "evidence": "Streamer reads out loud: 'You weren't lying honey, that is a huge cock! Great girth, balls, begging to be sucked. I'd gladly fuck n suck that any day. 9/10'",
+      "score": 87.5,
+      "fingerprint": "43cfcf0f0f0f0706.49fff51517150f06.4beff51517150d06",
+      "gta_vi_evidence": "The screen displays the in-game laptop UI with messaging threads and a photo attachment.",
+      "alternate_cuts": []
+    },
+    {
       "id": "2ae2bd9f952eaac6f1be",
       "span": {
         "source": "twitch-vod:2949496936",
@@ -1512,6 +1612,23 @@
       "score": 85.67,
       "fingerprint": "1d1d5973f3f3ebeb.ded65646cece66e4.000c7bddcd2b2660",
       "gta_vi_evidence": "Grand Theft Auto VI pursuit gameplay showing Jason navigating stairs and alleyways with mission text.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "dcf71077e7dfe214b20f",
+      "span": {
+        "source": "twitch-vod:2949040551",
+        "start": 21510.0,
+        "end": 21538.5
+      },
+      "theme": "mission",
+      "hook": "Waitress addresses customers at the bar counter.",
+      "setup": "Customers sit at the bar asking for a drink before the show starts.",
+      "payoff": "Frankie Delight dances on the bar and another patron denies being with her as she steps away.",
+      "evidence": "Patrons order drinks, Frankie dances on the bar, and another character reacts by denying association.",
+      "score": 85.25,
+      "fingerprint": "c00082404161697c.6ec1216774616060.40c8936363737363",
+      "gta_vi_evidence": "The bar scene features high fidelity graphics and character models consistent with Grand Theft Auto VI leaks.",
       "alternate_cuts": []
     },
     {
@@ -1600,20 +1717,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "7ee18997527c2c65618d",
+      "id": "865434ba63379977d157",
       "span": {
-        "source": "twitch-vod:2948916715",
-        "start": 1983.5,
-        "end": 1998.5
+        "source": "twitch-vod:2949040551",
+        "start": 21545.0,
+        "end": 21558.0
       },
-      "theme": "mission",
-      "hook": "Nate lying bleeding on the tarmac asking if it was Zumito.",
-      "setup": "Nate is fatally injured after the robbery and asks Lucia if Zumito is crazy.",
-      "payoff": "Nate expresses how cold he is and mentions going to Cartagena just before his condition worsens.",
-      "evidence": "Nate lies wounded talking to Lucia about the robbery and feeling cold.",
+      "theme": "party",
+      "hook": "A performer steps center stage in a cowboy hat as the crowd cheers.",
+      "setup": "The host takes the mic in front of a neon Ladies Night backdrop.",
+      "payoff": "The performer dances and hypes up the venue while the crowd raises their hands.",
+      "evidence": "The camera pans to the stage where the cowboy-hat-wearing host interacts with the energized bar patrons.",
       "score": 80.5,
-      "fingerprint": "2666773666242e2c.363252363634263c.2636763636242f3c",
-      "gta_vi_evidence": "Characters Lucia and Nate in the Chapter 4 robbery mission matching the game's protagonists.",
+      "fingerprint": "c843034363636363.c098cfde4e4e787c.f72434385a796968",
+      "gta_vi_evidence": "Confirmed Grand Theft Auto VI bar scene featuring NPC crowd reactions and stage lighting authentic to the leak.",
       "alternate_cuts": []
     },
     {
