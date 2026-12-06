@@ -235,6 +235,20 @@
         "c843034363636363.c098cfde4e4e787c.f72434385a796968"
       ],
       "date": "2026-12-05T23:35:31Z"
+    },
+    {
+      "id": "55ed4906cf735061b8dd",
+      "ranges": [
+        {
+          "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+          "start": 12.0,
+          "end": 29.5
+        }
+      ],
+      "fingerprints": [
+        "80c9c8c8ccdc9c98.6133333139313109.0c08a82830303c3a"
+      ],
+      "date": "2026-12-06T23:44:05Z"
     }
   ],
   "rejected": [
@@ -676,6 +690,30 @@
           "source": "twitch-vod:2950086575",
           "start": 9821.75,
           "end": 9834.5
+        }
+      ]
+    },
+    {
+      "id": "d4a8b24c4e73969cd5af",
+      "date": "2026-12-06T23:43:28Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage uses unofficial fan-made mods and custom models resembling GTA VI rather than actual authentic gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950264581",
+          "start": 19166.0,
+          "end": 19178.0
+        }
+      ]
+    },
+    {
+      "id": "95e82f1be697e6b5e771",
+      "date": "2026-12-06T23:44:37Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded content rather than official GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950643825",
+          "start": 3730.0,
+          "end": 3744.5
         }
       ]
     }
