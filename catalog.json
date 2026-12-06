@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T14:48:16Z",
+  "generated_at": "2026-12-06T23:42:50Z",
   "scanned": {
-    "04d3bb02b05b9ea6d53d": "2026-11-26T15:30:16Z",
-    "b074328a04dafe64424e": "2026-11-26T15:30:16Z",
-    "9d7103c7502d95e4098c": "2026-11-26T15:30:16Z",
-    "b5f512490a1a3a28ea85": "2026-11-26T15:30:55Z",
-    "f33d83896905431ea10d": "2026-11-26T15:30:55Z",
-    "5a96c51a836f801c3734": "2026-11-26T15:30:55Z",
-    "79fcbb47440504722539": "2026-11-26T15:31:59Z",
-    "dca5c3b4ccfab77118d1": "2026-11-26T15:32:28Z",
-    "7d44d805f61f47720ac0": "2026-11-26T15:32:28Z",
-    "40d7b9e4ad6249502505": "2026-11-26T15:32:28Z",
-    "646df9fc48d4f262ed87": "2026-11-26T15:33:07Z",
-    "b24086f55e27d53669aa": "2026-11-26T15:33:07Z",
-    "3109a70d553946ca69f3": "2026-11-26T15:33:07Z",
-    "a0a32a28223171ee9920": "2026-11-26T15:34:11Z",
-    "c9622a6303bf55e4a590": "2026-11-26T15:34:58Z",
-    "a4e64c5a088286a3bbed": "2026-11-26T15:34:58Z",
-    "d29046f377283649833f": "2026-11-26T15:34:58Z",
-    "804030e8876e42ad2732": "2026-11-26T15:35:24Z",
-    "97c59400e08ad92f756b": "2026-11-26T15:35:24Z",
-    "33cea3eb5565e9b6e326": "2026-11-26T15:35:24Z",
-    "819940b3e46724a1ed07": "2026-11-26T15:36:48Z",
-    "9930d2687f0b6bbf6e59": "2026-11-26T15:37:16Z",
-    "0258ba4bc305dc2387d5": "2026-11-26T15:37:16Z",
-    "23355522e86226deff75": "2026-11-26T15:37:16Z",
-    "6a945eac2061ac276f03": "2026-11-26T15:37:50Z",
-    "e3e4fbd125c12fcedc83": "2026-11-26T15:37:50Z",
-    "4a8081ff6504edb1e39a": "2026-11-26T15:37:50Z",
-    "8295c1843182989a8d50": "2026-11-26T15:39:03Z",
-    "f4f15958ce7d2e488701": "2026-11-26T15:39:36Z",
-    "d27cde5f204db9239776": "2026-11-26T15:39:36Z",
-    "824ad3b8ed9884365b70": "2026-11-26T15:39:36Z",
-    "78b3ead68f577101441f": "2026-11-26T15:40:08Z",
-    "40b91686e5233936f7d7": "2026-11-26T15:40:08Z",
-    "67ff4fac622c3842c342": "2026-11-26T15:40:08Z",
-    "27e23d264edc3ae67158": "2026-11-26T15:40:46Z",
-    "cef2db3b27146086d3c8": "2026-11-26T15:41:11Z",
-    "f33fc6489f3cf2c5b7b7": "2026-11-26T15:41:11Z",
-    "d5b4ce96bc1675fa01ca": "2026-11-26T15:41:11Z",
-    "84fcb2402c144a7d2eac": "2026-11-26T15:41:18Z",
-    "7dd31d8b1539051d6bf4": "2026-11-26T15:42:06Z",
-    "05892fd3bac0fec2b285": "2026-11-26T15:42:47Z",
-    "6980fccbafc83fdc4203": "2026-11-26T15:46:26Z",
     "808ac518e22d83499f83": "2026-11-27T01:05:25Z",
     "e5cc15097bf752718b50": "2026-11-27T01:05:25Z",
     "5e1b05781fa89da19292": "2026-11-27T01:05:25Z",
@@ -686,7 +644,43 @@
     "baeb0f04f14ddd994ad1": "2026-12-06T14:41:55Z",
     "5ccb2a81a4271e6bc719": "2026-12-06T14:42:19Z",
     "dbe76f905f6f06a50aad": "2026-12-06T14:42:50Z",
-    "e38afe4ae2d4ff13f778": "2026-12-06T14:43:41Z"
+    "e38afe4ae2d4ff13f778": "2026-12-06T14:43:41Z",
+    "a1b8f7ade6477f104f14": "2026-12-06T23:30:17Z",
+    "bb5ad3f6d456effedd48": "2026-12-06T23:30:17Z",
+    "edba8bd26a2878438482": "2026-12-06T23:30:17Z",
+    "34e28b69099b500bbdb3": "2026-12-06T23:30:33Z",
+    "94b48e63d5c9d7b38e51": "2026-12-06T23:30:33Z",
+    "2d3769108572baa3b9ea": "2026-12-06T23:30:33Z",
+    "07f6b2865f1a0892ae19": "2026-12-06T23:31:15Z",
+    "2abd609d7f3079d51f13": "2026-12-06T23:31:35Z",
+    "810e351125c4231097a0": "2026-12-06T23:31:35Z",
+    "42dd5777399d512c1c7c": "2026-12-06T23:31:35Z",
+    "69ac01ed43506463849d": "2026-12-06T23:31:56Z",
+    "6bbf337c7eafc4dab84d": "2026-12-06T23:31:56Z",
+    "fd6d4895c3c4a6024f5a": "2026-12-06T23:31:56Z",
+    "a885784374887d715795": "2026-12-06T23:32:25Z",
+    "933a0a811465082aca92": "2026-12-06T23:32:46Z",
+    "b1eb128cd0fdfb228c80": "2026-12-06T23:32:46Z",
+    "3cd9251d3ed0a7a3308c": "2026-12-06T23:32:46Z",
+    "7340c3e856cf35be73b7": "2026-12-06T23:33:27Z",
+    "407b1eff70c09ab4abed": "2026-12-06T23:33:27Z",
+    "242c784b5179c1d62a86": "2026-12-06T23:33:27Z",
+    "52002f84b04af9f31650": "2026-12-06T23:33:48Z",
+    "dec378fa5701b20a0226": "2026-12-06T23:34:11Z",
+    "363dd46158daf8000637": "2026-12-06T23:34:11Z",
+    "f9202dc99591c28612c0": "2026-12-06T23:34:11Z",
+    "b9bca8b5c93c2b3c5e56": "2026-12-06T23:34:47Z",
+    "5d864c4bc37559827832": "2026-12-06T23:34:47Z",
+    "af40c7d23bd5540a8f61": "2026-12-06T23:34:47Z",
+    "9a213dc0b099631d0cfd": "2026-12-06T23:35:13Z",
+    "181683bdc0f48988a1b4": "2026-12-06T23:35:20Z",
+    "89db7ed6846ba4c5aa7f": "2026-12-06T23:35:47Z",
+    "5479cd1e37834f7bab13": "2026-12-06T23:36:08Z",
+    "d6979728c38920c47daa": "2026-12-06T23:36:55Z",
+    "4b2c8575e7370a6655a3": "2026-12-06T23:38:26Z",
+    "82b43ca6fbe160690014": "2026-12-06T23:38:49Z",
+    "036f559434f3d4860840": "2026-12-06T23:39:13Z",
+    "7fab1e4d10d30966388c": "2026-12-06T23:39:38Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -720,6 +714,22 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
+      "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+      "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+      "platform": "twitch-clip",
+      "title": "mais 1",
+      "creator": "EdPlayer1",
+      "duration": 30.0,
+      "views": 1,
+      "published": "2026-12-06T18:10:18Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2950643825",
+      "parent_offset": 3730.0,
+      "recording": false,
+      "recorded": "2026-12-06T03:26:46Z"
     },
     "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE": {
       "key": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
@@ -960,14 +970,10 @@
       "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
       "creator": "Shylily",
       "duration": 27234.0,
-      "views": 233937,
+      "views": 234137,
       "published": "2026-12-04T17:23:12Z",
       "rights": "unspecified",
-      "anchors": [
-        22060.0,
-        21574.0,
-        25926.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -993,61 +999,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2949922836": {
-      "key": "twitch-vod:2949922836",
-      "url": "https://www.twitch.tv/videos/2949922836",
-      "platform": "twitch-vod",
-      "title": "Grand Theft Auto VI - 5th December 2026",
-      "creator": "MissMikkaa",
-      "duration": 31040.0,
-      "views": 239759,
-      "published": "2026-12-05T14:33:30Z",
-      "rights": "unspecified",
-      "anchors": [
-        5075.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2950086575": {
-      "key": "twitch-vod:2950086575",
-      "url": "https://www.twitch.tv/videos/2950086575",
-      "platform": "twitch-vod",
-      "title": "GTA VI [Part 5] - unmuted vod on the !vods channel",
-      "creator": "vei",
-      "duration": 12061.0,
-      "views": 87853,
-      "published": "2026-12-05T17:00:36Z",
-      "rights": "unspecified",
-      "anchors": [
-        9744.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2950164014": {
-      "key": "twitch-vod:2950164014",
-      "url": "https://www.twitch.tv/videos/2950164014",
-      "platform": "twitch-vod",
-      "title": "39% DE PROGRESO 🔥 CON DOS COJONAZOS 🦍 LOS DESAPARECIDOS 👨‍👨‍👧 SPEEDRUN 🏃🏻‍♂️ - Grand Theft Auto VI #9",
-      "creator": "IlloJuan",
-      "duration": 26220.0,
-      "views": 979864,
-      "published": "2026-12-05T18:15:37Z",
-      "rights": "unspecified",
-      "anchors": [
-        9475.0,
-        7544.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2950264581": {
       "key": "twitch-vod:2950264581",
       "url": "https://www.twitch.tv/videos/2950264581",
@@ -1055,11 +1006,32 @@
       "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
       "creator": "Shylily",
       "duration": 19513.0,
-      "views": 175163,
+      "views": 175766,
       "published": "2026-12-05T19:21:48Z",
       "rights": "unspecified",
       "anchors": [
-        15653.0
+        15653.0,
+        19180.0,
+        19470.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2950643825": {
+      "key": "twitch-vod:2950643825",
+      "url": "https://www.twitch.tv/videos/2950643825",
+      "platform": "twitch-vod",
+      "title": "🎮 GTA 6, Capítulo 3: bora pra live!",
+      "creator": "EdPlayer1",
+      "duration": 12283.0,
+      "views": 12,
+      "published": "2026-12-06T02:24:36Z",
+      "rights": "unspecified",
+      "anchors": [
+        3730.0,
+        8657.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1619,23 +1591,6 @@
       ]
     },
     {
-      "id": "a0352d788f4294d19187",
-      "span": {
-        "source": "twitch-vod:2950164014",
-        "start": 9432.0,
-        "end": 9461.0
-      },
-      "theme": "chase",
-      "hook": "A green car challenges the player to a high-speed highway race at night.",
-      "setup": "The player accepts the race challenge on Interstate 404 towards Exit 13.",
-      "payoff": "The rival car crashes into the highway barrier, sending someone flying off the vehicle.",
-      "evidence": "The rival driver issues a race challenge, followed by high-speed driving, navigation past traffic, and a final crash.",
-      "score": 87.0,
-      "fingerprint": "000c0c4fdf2beac0.00070e4ed72bf1cc.0003074fd72373e0",
-      "gta_vi_evidence": "The minimap, highway signs for Vice-Dale County, and Spanish dialogue confirm GTA VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
       "id": "2ae2bd9f952eaac6f1be",
       "span": {
         "source": "twitch-vod:2949496936",
@@ -1670,38 +1625,55 @@
       "alternate_cuts": []
     },
     {
-      "id": "129ca31a5f0163f06055",
+      "id": "50914f64b8515180c9f4",
       "span": {
         "source": "twitch-vod:2950264581",
-        "start": 15732.0,
-        "end": 15748.0
+        "start": 19166.0,
+        "end": 19178.0
       },
-      "theme": "chase",
-      "hook": "The van swerves through heavy traffic and highway signs.",
-      "setup": "The player attempts to navigate a chaotic police chase in a delivery van.",
-      "payoff": "The van veers off the road and drives through a farm field while chat reacts.",
-      "evidence": "The player drives the 'Vivis' delivery van off-road through fields while evading pursuit.",
-      "score": 85.17,
-      "fingerprint": "de9e1e3e0c6c606c.dc8c8c0c4c6d706e.4e0703236d6c6d6d",
-      "gta_vi_evidence": "The distinctive 'Vivis' van and Leonida environment confirm GTA VI gameplay.",
+      "theme": "comedy",
+      "hook": "Lucia stands by the stove and pours coffee while Jason holds his phone in his underwear.",
+      "setup": "Lucia picks up the coffee cup and drinks from it at the stove area.",
+      "payoff": "Lucia immediately coughs and reacts in shock with 'What the fuck? What was that?' after drinking.",
+      "evidence": "Lucia pours coffee at the stove, drinks it, and coughs while saying what was that.",
+      "score": 84.25,
+      "fingerprint": "f39313034b4a43c3.7e3e1716367462e0.33171727b678726a",
+      "gta_vi_evidence": "The scene displays matching GTA VI character models for Lucia and Jason in their apartment with stove interaction prompts.",
       "alternate_cuts": []
     },
     {
-      "id": "daf6385e441f1d3cbad1",
+      "id": "59a3eec73186b4bc73b2",
       "span": {
-        "source": "twitch-vod:2950086575",
-        "start": 9710.333,
-        "end": 9722.333
+        "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+        "start": 12.0,
+        "end": 29.5
       },
       "theme": "mission",
-      "hook": "Lucia draws her weapon as officers approach.",
-      "setup": "Jason and Lucia are pinned down by police.",
-      "payoff": "Lucia fires at the entering officer in the dark room.",
-      "evidence": "Lucia aims and shoots an incoming officer.",
-      "score": 84.58,
-      "fingerprint": "c7c1f12130302820.8050713131312122.c494145c74706064",
-      "gta_vi_evidence": "Gameplay footage showing protagonist Lucia aiming a pistol at police officers in a dark interior.",
-      "alternate_cuts": []
+      "hook": "Lucia walks out of the container into the port at night.",
+      "setup": "Lucia searches containers and receives an urgent alert about a tracker in motion.",
+      "payoff": "A shipping container labeled SCOOP is hoisted into the air by a crane while characters react.",
+      "evidence": "Lucia exits the container, hears about a moving tracker, and watches the container lift into the air.",
+      "score": 84.0,
+      "fingerprint": "80c9c8c8ccdc9c98.6133333139313109.0c08a82830303c3a",
+      "gta_vi_evidence": "Lucia character model, port setting at night, and dialogue regarding a tracker and container movement.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+            "start": 16.5,
+            "end": 29.5
+          },
+          "theme": "mission",
+          "hook": "Lucia steps out of the container looking around the port.",
+          "setup": "Lucia speaks about where something could be hidden before getting an urgent call.",
+          "payoff": "The container is hoisted up into the air by a crane.",
+          "evidence": "Lucia steps out, receives the tracker warning, and watches the container lift.",
+          "score": 82.0,
+          "fingerprint": "80c9c8c8ccdc9c98.6133333139313109.0c08a82830303c3a",
+          "gta_vi_evidence": "Lucia character model and dialogue about a moving tracker.",
+          "alternate_cuts": []
+        }
+      ]
     },
     {
       "id": "9ef19b23c8ffa2bbd110",
@@ -1789,20 +1761,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "6c6642ceb457b05533e1",
+      "id": "79d1d47cc4c4d8caaac5",
       "span": {
-        "source": "twitch-vod:2950086575",
-        "start": 9821.75,
-        "end": 9834.5
+        "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+        "start": 0.0,
+        "end": 14.5
       },
       "theme": "mission",
-      "hook": "Jason yells about a stolen car mid-gunfight.",
-      "setup": "Lucia and Jason are under attack near a building exterior while enemies approach.",
-      "payoff": "They retreat into the cafeteria while taking heavy gunfire and bullets impact the walls.",
-      "evidence": "Jason shouts about Mattia's car and they retreat indoors while under fire.",
-      "score": 80.75,
-      "fingerprint": "cede3e369c0c0544.bec675b3bc347464.cccc5d5b4a747464",
-      "gta_vi_evidence": "Jason and Lucia dialogue and character models matching GTA VI leaks.",
+      "hook": "Lucia cutting open a shipping container with an angle grinder.",
+      "setup": "Lucia uses a tool to breach the container lock at night.",
+      "payoff": "The container doors swing open to reveal an empty interior.",
+      "evidence": "Lucia cuts the container lock, opens the doors, and walks inside to find it empty.",
+      "score": 80.5,
+      "fingerprint": "0d13810e3a2662ec.0d13810e3a66e2ec.19a1c989db5b4aa2",
+      "gta_vi_evidence": "Lucia is shown wearing a hard hat and safety vest opening a shipping container in a port area.",
       "alternate_cuts": []
     },
     {
@@ -1891,25 +1863,7 @@
       ]
     }
   ],
-  "pending": [
-    {
-      "id": "274ef28c1146fc50a6e4",
-      "span": {
-        "source": "twitch-vod:2949922836",
-        "start": 5052.0,
-        "end": 5066.0
-      },
-      "theme": "discovery",
-      "hook": "Inventory management on a bike",
-      "setup": "Lucia runs to her motorcycle parked by a motel and mounts it.",
-      "payoff": "Lucia opens the inventory menu to change headgear before driving away from the cracked pavement.",
-      "evidence": "MATTE BLACK",
-      "score": 70.0,
-      "fingerprint": "",
-      "gta_vi_evidence": "",
-      "alternate_cuts": []
-    }
-  ],
+  "pending": [],
   "sequences": [
     {
       "span": {
