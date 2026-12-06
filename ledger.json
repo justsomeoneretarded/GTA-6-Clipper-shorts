@@ -630,6 +630,54 @@
       "id": "e1541cd36479f8c9e4b0",
       "date": "2026-12-05T23:33:36Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video features leaked gameplay footage and trailer content, but does not depict officially released Grand Theft Auto VI playable gameplay or substantive game discussion, violating the strict scope requireme"
+    },
+    {
+      "id": "f797557a767f2d59ccd9",
+      "date": "2026-12-06T14:49:21Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip uses GTA V mods to simulate GTA VI, which violates the requirement for confirmed official GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950164014",
+          "start": 9432.0,
+          "end": 9461.0
+        }
+      ]
+    },
+    {
+      "id": "47bfe08f014f320a9664",
+      "date": "2026-12-06T14:50:09Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded content rather than authentic GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950264581",
+          "start": 15732.0,
+          "end": 15748.0
+        }
+      ]
+    },
+    {
+      "id": "759b52fa3b244cac2767",
+      "date": "2026-12-06T14:51:10Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a fan-made GTA VI mod or recreation running in another engine, not official Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950086575",
+          "start": 9710.333,
+          "end": 9722.333
+        }
+      ]
+    },
+    {
+      "id": "38daa17548f38f8d8acc",
+      "date": "2026-12-06T14:51:48Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip uses GTA V modded roleplay instead of genuine GTA VI gameplay, failing the scope requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2950086575",
+          "start": 9821.75,
+          "end": 9834.5
+        }
+      ]
     }
   ]
 }
