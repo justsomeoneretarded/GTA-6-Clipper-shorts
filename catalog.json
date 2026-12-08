@@ -1,46 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T17:35:42Z",
+  "generated_at": "2026-12-08T05:53:37Z",
   "scanned": {
-    "ddecad03da1072324f89": "2026-11-28T00:44:40Z",
-    "b3c371ac0b4b76231307": "2026-11-28T00:44:40Z",
-    "1fd01678564311de52c1": "2026-11-28T00:44:40Z",
-    "bcbcd3c570f8997b0af0": "2026-11-28T00:44:57Z",
-    "c24f283648f3436d2944": "2026-11-28T00:44:57Z",
-    "64286a71c0b60b35c371": "2026-11-28T00:44:57Z",
-    "ca770139853a0667fab5": "2026-11-28T00:45:46Z",
-    "835f5a28eb8c77833215": "2026-11-28T00:46:08Z",
-    "f3f0982b86b50d7e9c02": "2026-11-28T00:46:08Z",
-    "8f2b11d74b88416de990": "2026-11-28T00:46:08Z",
-    "848d52bbd7aa80d5dee1": "2026-11-28T00:46:41Z",
-    "c9bf0d56b787a09b0160": "2026-11-28T00:46:41Z",
-    "c725e94ce96d14e80705": "2026-11-28T00:46:41Z",
-    "150bf3ce424bfa8bfdaa": "2026-11-28T00:47:28Z",
-    "bbccac4a372b560aa865": "2026-11-28T00:47:55Z",
-    "7a2b521ec7067e7cbdec": "2026-11-28T00:47:55Z",
-    "49c58a4e19b9f8566962": "2026-11-28T00:47:55Z",
-    "a7c170993ba677919079": "2026-11-28T00:48:21Z",
-    "e65bd9dda0cbc7f0dd5c": "2026-11-28T00:48:21Z",
-    "c2520dada827b2601347": "2026-11-28T00:48:21Z",
-    "b57591395057932b2c38": "2026-11-28T00:49:03Z",
-    "f1338fdfbcdade0b4116": "2026-11-28T00:49:27Z",
-    "edbeb7ddb082225733a8": "2026-11-28T00:49:27Z",
-    "94163c9ea830360e5d14": "2026-11-28T00:49:27Z",
-    "3b11fe8bc9903606eb4d": "2026-11-28T00:49:55Z",
-    "72af78b4daee5cba7288": "2026-11-28T00:49:55Z",
-    "eb4b478f2726fd185895": "2026-11-28T00:49:55Z",
-    "bf5d0835bc89bcdb2ae2": "2026-11-28T00:50:19Z",
-    "f04801226ff47a7e3390": "2026-11-28T00:50:40Z",
-    "e2023b60207df3bdce20": "2026-11-28T00:50:40Z",
-    "a08d70680574b9a7d978": "2026-11-28T00:50:40Z",
-    "65245b049950671ca39f": "2026-11-28T00:50:53Z",
-    "948cd27eb6839e42934e": "2026-11-28T00:50:53Z",
-    "f3ee11996d704490c4aa": "2026-11-28T00:51:17Z",
-    "b3b85a1b8e30ad3e0698": "2026-11-28T00:51:42Z",
-    "ae0366467440dea19aee": "2026-11-28T00:52:28Z",
-    "82a2f53d7d7efa8f575c": "2026-11-28T00:52:49Z",
-    "ca4f6a542283b67848a1": "2026-11-28T00:53:13Z",
-    "b248ec78fc0d9f0b3cd2": "2026-11-28T00:53:56Z",
     "d470cce9105e0e231e8e": "2026-11-28T14:22:48Z",
     "1d811c10d995d821d786": "2026-11-28T14:22:48Z",
     "fa1ee85f02eac2767d2c": "2026-11-28T14:22:48Z",
@@ -613,7 +574,32 @@
     "8ae2089ac66feab85ab6": "2026-12-07T17:29:20Z",
     "8b1eeb7d05d3fe85e99c": "2026-12-07T17:29:31Z",
     "d2a166637c4c2e6cd334": "2026-12-07T17:29:53Z",
-    "b26e682ff93a22f77ba7": "2026-12-07T17:32:17Z"
+    "b26e682ff93a22f77ba7": "2026-12-07T17:32:17Z",
+    "ddff2dc27848e2f0e3c4": "2026-12-08T05:45:16Z",
+    "0a031f5bd82c1a74c809": "2026-12-08T05:45:16Z",
+    "3e333e781ffd617c95e0": "2026-12-08T05:45:16Z",
+    "6b4ea45919be2ba7121c": "2026-12-08T05:45:38Z",
+    "cdfb33beaa894152b9aa": "2026-12-08T05:45:38Z",
+    "d12a515282c5b3619e92": "2026-12-08T05:45:38Z",
+    "12ef9fb068f729137bdb": "2026-12-08T05:46:31Z",
+    "c0377452a7e2beb62de6": "2026-12-08T05:46:53Z",
+    "a81a4c3aa3f2b4b42a04": "2026-12-08T05:46:53Z",
+    "97b06ec84de97ceb739a": "2026-12-08T05:46:53Z",
+    "f763642235a6749f2e70": "2026-12-08T05:47:56Z",
+    "03801a1b4a28a6c292c1": "2026-12-08T05:48:07Z",
+    "b26f24520102189aebc3": "2026-12-08T05:48:17Z",
+    "902134851a6ebe72579f": "2026-12-08T05:48:43Z",
+    "4d472ddf3cb576bbbee0": "2026-12-08T05:48:56Z",
+    "b0579e53358892ffe8ba": "2026-12-08T05:49:05Z",
+    "e98636a363aac5c75054": "2026-12-08T05:49:30Z",
+    "57eee928df28491bffc5": "2026-12-08T05:49:55Z",
+    "25d0be9118d6dbe7790b": "2026-12-08T05:50:05Z",
+    "f5c9c3aa788f288c19e0": "2026-12-08T05:50:12Z",
+    "dc7203e22572382d476f": "2026-12-08T05:50:42Z",
+    "26cb4ae305ed43109e49": "2026-12-08T05:50:52Z",
+    "02b9b1ae409bc4862b21": "2026-12-08T05:50:57Z",
+    "ed841278d992c04d1b71": "2026-12-08T05:51:12Z",
+    "286e137963464faaa7ba": "2026-12-08T05:51:31Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -632,6 +618,38 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-clip:EncouragingHomelyGullOMGScoots-J4S3ozF5X1hdhUgP": {
+      "key": "twitch-clip:EncouragingHomelyGullOMGScoots-J4S3ozF5X1hdhUgP",
+      "url": "https://clips.twitch.tv/EncouragingHomelyGullOMGScoots-J4S3ozF5X1hdhUgP",
+      "platform": "twitch-clip",
+      "title": "just her shoulders",
+      "creator": "Samwitch",
+      "duration": 60.0,
+      "views": 709,
+      "published": "2026-12-07T06:41:58Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2951665012",
+      "parent_offset": 14754.0,
+      "recording": false,
+      "recorded": "2026-12-07T06:41:29Z"
+    },
+    "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q": {
+      "key": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
+      "url": "https://clips.twitch.tv/GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
+      "platform": "twitch-clip",
+      "title": "AHHHH!",
+      "creator": "Samwitch",
+      "duration": 60.0,
+      "views": 649,
+      "published": "2026-12-07T09:27:18Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2951665012",
+      "parent_offset": 7634.0,
+      "recording": false,
+      "recorded": "2026-12-07T04:42:49Z"
+    },
     "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl": {
       "key": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
       "url": "https://clips.twitch.tv/HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
@@ -647,6 +665,22 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0": {
+      "key": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
+      "url": "https://clips.twitch.tv/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
+      "platform": "twitch-clip",
+      "title": "fight",
+      "creator": "Samwitch",
+      "duration": 60.0,
+      "views": 415,
+      "published": "2026-12-07T06:42:37Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2951665012",
+      "parent_offset": 14805.0,
+      "recording": false,
+      "recorded": "2026-12-07T06:42:20Z"
     },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -945,6 +979,26 @@
       "anchors": [
         3730.0,
         8657.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2951665012": {
+      "key": "twitch-vod:2951665012",
+      "url": "https://www.twitch.tv/videos/2951665012",
+      "platform": "twitch-vod",
+      "title": "Getting distracted by everything in GTA6 while we try and progress the main plot (CHAPTER 3) !finna #ad",
+      "creator": "Samwitch",
+      "duration": 20593.0,
+      "views": 25610,
+      "published": "2026-12-07T02:35:35Z",
+      "rights": "unspecified",
+      "anchors": [
+        14754.0,
+        7634.0,
+        14884.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1504,6 +1558,23 @@
       ]
     },
     {
+      "id": "828863f7d2616d354d07",
+      "span": {
+        "source": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
+        "start": 0.0,
+        "end": 22.25
+      },
+      "theme": "comedy",
+      "hook": "Jason and Lucia enter a motel room where a naked man holding a pillow is standing on the bed.",
+      "setup": "Lucia and Jason demand to know where their statue is, while the naked man insists there is no bronze and that his bag contains a gift from Annabelle.",
+      "payoff": "The naked man opens a red box containing a ring, exclaiming 'Oh my, Darling, it is too much.'",
+      "evidence": "Jason and Lucia confront the naked man in the motel room and demand to know what is in the bag.",
+      "score": 87.5,
+      "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
+      "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
       "id": "2ae2bd9f952eaac6f1be",
       "span": {
         "source": "twitch-vod:2949496936",
@@ -1623,6 +1694,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "c7edddb97f74a00e1488",
+      "span": {
+        "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
+        "start": 0.0,
+        "end": 14.0
+      },
+      "theme": "party",
+      "hook": "A man rubs oil onto a woman's back by a pool while a streamer watches in surprise.",
+      "setup": "A character is applying suntan lotion to a woman lying on a lounger.",
+      "payoff": "Another woman suddenly kicks up from her lounger and yells stop, interrupting the scene.",
+      "evidence": "Man applying lotion by the pool followed by a woman sitting up and kicking her legs up.",
+      "score": 83.5,
+      "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
+      "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
+      "alternate_cuts": []
+    },
+    {
       "id": "32aa2a63afec7246d777",
       "span": {
         "source": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
@@ -1654,6 +1742,23 @@
       "score": 82.0,
       "fingerprint": "c84848484b6303cf.c84848484b6303cf.c84848494a6303cf",
       "gta_vi_evidence": "The Metacritic user overview page lists Grand Theft Auto VI.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "3bb145a9e39f3a9ebfab",
+      "span": {
+        "source": "twitch-clip:EncouragingHomelyGullOMGScoots-J4S3ozF5X1hdhUgP",
+        "start": 0.0,
+        "end": 10.0
+      },
+      "theme": "comedy",
+      "hook": "A man massages lotion onto a woman's back while dialogue plays about being a pool boy.",
+      "setup": "The man applies lotion and remarks on doing her back.",
+      "payoff": "The woman replies 'Pool boy, no talking. You're the strong silent type.'",
+      "evidence": "A man in a yellow cap rubs oil onto a woman's back by a pool with on-screen subtitles.",
+      "score": 80.5,
+      "fingerprint": "7b73643418595373.6d696a3317515c7a.696d6a3333535c76",
+      "gta_vi_evidence": "Leaked GTA VI gameplay featuring character animations and dialogue matching the 2022 leaks.",
       "alternate_cuts": []
     },
     {
