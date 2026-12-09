@@ -277,6 +277,34 @@
         "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76"
       ],
       "date": "2026-12-08T05:55:43Z"
+    },
+    {
+      "id": "7d49ec8ff83afe0806e3",
+      "ranges": [
+        {
+          "source": "twitch-vod:2953104888",
+          "start": 7827.0,
+          "end": 7855.0
+        }
+      ],
+      "fingerprints": [
+        "ec7e7cfcdc5c4c68.ee7d7dbc5c4c6c64.6e7d7deccc4c6c6c"
+      ],
+      "date": "2026-12-09T19:28:37Z"
+    },
+    {
+      "id": "40a3c43976d99d63213d",
+      "ranges": [
+        {
+          "source": "twitch-vod:2953104888",
+          "start": 7873.0,
+          "end": 7901.0
+        }
+      ],
+      "fingerprints": [
+        "c20222434a424262.c38393d3535353e3.f87d3d3d6d7f666c"
+      ],
+      "date": "2026-12-09T19:29:49Z"
     }
   ],
   "rejected": [
@@ -659,6 +687,11 @@
       "id": "820f2146fb49097d700f",
       "date": "2026-12-09T03:00:02Z",
       "reason": "The finished edit lacks a standout payoff supported by the footage. The edit presents authentic leaked GTA VI development footage with Japanese subtitles and a VTuber overlay, providing a clear and engaging look at unreleased content."
+    },
+    {
+      "id": "6da0ae26908d1f7e0300",
+      "date": "2026-12-09T19:30:14Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The character walks toward an open balcony where another NPC is standing outside, creating mild curiosity about what interaction or surprise awaits."
     }
   ]
 }
