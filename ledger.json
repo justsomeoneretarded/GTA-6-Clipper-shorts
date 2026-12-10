@@ -309,76 +309,6 @@
   ],
   "rejected": [
     {
-      "id": "e7797e7c15c783484c71",
-      "date": "2026-11-26T01:21:07Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V modded content rather than official Grand Theft Auto VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940304898",
-          "start": 12799.5,
-          "end": 12812.5
-        }
-      ]
-    },
-    {
-      "id": "a5332fd7b0d4c418d6d0",
-      "date": "2026-11-26T01:21:48Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features unverified, fan-made or modded content rather than official Grand Theft Auto VI gameplay, making it unsuitable.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940095593",
-          "start": 7011.0,
-          "end": 7029.7
-        }
-      ]
-    },
-    {
-      "id": "fa7eb035f779b1f624c3",
-      "date": "2026-11-26T15:54:37Z",
-      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures a humorous reaction to leaked Grand Theft Auto VI footage with clear visuals and audio."
-    },
-    {
-      "id": "798aff7734d290b39a47",
-      "date": "2026-11-26T15:55:27Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains unverified or modified gameplay (modded GTA V styled as GTA VI) rather than confirmed Grand Theft Auto VI footage.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940407360",
-          "start": 16694.75,
-          "end": 16706.5
-        }
-      ]
-    },
-    {
-      "id": "f26dd4267347bf35cce3",
-      "date": "2026-11-26T15:56:30Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a fan-made or recreation video using character models that do not qualify as confirmed official Grand Theft Auto VI gameplay or source material."
-    },
-    {
-      "id": "aad835a5cda95a823a39",
-      "date": "2026-11-26T15:57:12Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is not actual Grand Theft Auto VI gameplay; it is a custom mod or recreation within another game engine (likely GTA V or similar), failing the strict authenticity requirements.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940407360",
-          "start": 16782.0,
-          "end": 16792.0
-        }
-      ]
-    },
-    {
-      "id": "d6aa2f09347fecb0ee4c",
-      "date": "2026-11-26T15:58:01Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded gameplay rather than official GTA VI footage.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940407360",
-          "start": 16656.0,
-          "end": 16669.0
-        }
-      ]
-    },
-    {
       "id": "f790d805c173602c237b",
       "date": "2026-11-27T01:18:57Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is from a game other than Grand Theft Auto VI, as confirmed by the visual style and UI prompts which do not match official GTA VI content."
@@ -692,6 +622,47 @@
       "id": "6da0ae26908d1f7e0300",
       "date": "2026-12-09T19:30:14Z",
       "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The character walks toward an open balcony where another NPC is standing outside, creating mild curiosity about what interaction or surprise awaits."
+    },
+    {
+      "id": "a0786a8cc4db4fb71719",
+      "date": "2026-12-10T21:20:18Z",
+      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures official Grand Theft Auto VI club footage paired with humorous vtuber commentary."
+    },
+    {
+      "id": "62bf51bbfc36e57aa317",
+      "date": "2026-12-10T21:20:56Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded or unofficial character models and does not qualify as verified Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2954926532",
+          "start": 4136.0,
+          "end": 4147.0
+        }
+      ]
+    },
+    {
+      "id": "aacba86701465114210e",
+      "date": "2026-12-10T21:21:36Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage cannot be verified as authentic Grand Theft Auto VI gameplay and appears to be modded or non-gameplay video content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2954207908",
+          "start": 11744.0,
+          "end": 11754.0
+        }
+      ]
+    },
+    {
+      "id": "d8458a053d1571b25c81",
+      "date": "2026-12-10T21:22:45Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded GTA V roleplay instead of genuine GTA VI footage.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2954207908",
+          "start": 11723.0,
+          "end": 11734.0
+        }
+      ]
     }
   ]
 }
