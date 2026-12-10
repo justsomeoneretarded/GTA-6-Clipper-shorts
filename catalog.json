@@ -1,91 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T19:27:33Z",
+  "generated_at": "2026-12-10T21:19:02Z",
   "scanned": {
-    "8dc82cb2c50c0be26963": "2026-11-29T23:14:33Z",
-    "efe32b97e6be14abd14a": "2026-11-29T23:14:33Z",
-    "8291f51fe2f8555a1706": "2026-11-29T23:14:33Z",
-    "849c29c3d4b1c2311f00": "2026-11-29T23:14:57Z",
-    "c974ed3c6237b7a843d4": "2026-11-29T23:14:57Z",
-    "e6e8bf087ad2cb5021a5": "2026-11-29T23:14:57Z",
-    "9e9c383a4de91e98755e": "2026-11-29T23:17:36Z",
-    "a0678f6363f3f4db4925": "2026-11-29T23:18:03Z",
-    "af751df0fbf643e1729c": "2026-11-29T23:18:03Z",
-    "3a96d96d160046b54e18": "2026-11-29T23:18:03Z",
-    "9d7e3f306ff5b9b75413": "2026-11-29T23:18:30Z",
-    "0377165bd9bfea5535f8": "2026-11-29T23:18:30Z",
-    "470020d0c998d1494994": "2026-11-29T23:18:30Z",
-    "9f24bdfb4a4fba9088e7": "2026-11-29T23:19:28Z",
-    "4a92800df736125d3957": "2026-11-29T23:19:49Z",
-    "5fa7d9fd5757bacc8ba3": "2026-11-29T23:19:49Z",
-    "bd3d1be3a8334e914a6f": "2026-11-29T23:19:49Z",
-    "90f98a0bd72f223f53fe": "2026-11-29T23:20:14Z",
-    "376254eb889055c3b04a": "2026-11-29T23:20:14Z",
-    "0bc11bc5396fabac124a": "2026-11-29T23:20:14Z",
-    "53cd206c835fad65ebaa": "2026-11-29T23:20:47Z",
-    "77764ccb5b96bce52f0e": "2026-11-29T23:21:13Z",
-    "43abdccd2ba4872e5fe1": "2026-11-29T23:21:13Z",
-    "6cca1951459f4ca27d80": "2026-11-29T23:21:13Z",
-    "ee231ab1179b39085b31": "2026-11-29T23:21:56Z",
-    "fc6c55f8b7eea9cdc362": "2026-11-29T23:21:56Z",
-    "9004ccfa5ee264acbe65": "2026-11-29T23:21:56Z",
-    "0cbf4cf7d34afe4a1a30": "2026-11-29T23:22:30Z",
-    "d5e428efd5d1fedb26eb": "2026-11-29T23:23:17Z",
-    "908b05212e405f2ce91a": "2026-11-29T23:23:17Z",
-    "9a594b4c3e446bbda01b": "2026-11-29T23:23:17Z",
-    "8b237d076ae463d818ad": "2026-11-29T23:23:30Z",
-    "7648f668d7f9ea80d48d": "2026-11-29T23:24:29Z",
-    "cd4bd405d4f3f4852c5a": "2026-11-29T23:24:57Z",
-    "3db902edccab634c5332": "2026-11-29T23:26:55Z",
-    "bed50a3c10e585b9a76f": "2026-11-29T23:27:23Z",
-    "990c747fc4ab4bad23d8": "2026-11-29T23:27:52Z",
-    "cf758f44bcf876f77b3a": "2026-11-29T23:28:52Z",
-    "d1251ef47d536b8ab231": "2026-11-30T17:11:43Z",
-    "4a0bad266e64a3c89358": "2026-11-30T17:11:43Z",
-    "c4110a9cfd4c702d2c39": "2026-11-30T17:11:43Z",
-    "45b61d53b51393d8f9f5": "2026-11-30T17:12:02Z",
-    "4e90c43f86c613ee87cc": "2026-11-30T17:12:02Z",
-    "4b0182dbba15058015bf": "2026-11-30T17:12:02Z",
-    "264da057313bcf8d1a6c": "2026-11-30T17:12:50Z",
-    "f73bd16dc12f94b619df": "2026-11-30T17:13:09Z",
-    "c22abb6a6208a7fbec8f": "2026-11-30T17:13:09Z",
-    "e1a0aa508d852c604b9b": "2026-11-30T17:13:09Z",
-    "c1ef2713632bc0c669be": "2026-11-30T17:13:31Z",
-    "24f8b5d7be65f6447640": "2026-11-30T17:13:31Z",
-    "c01db93c19f2193e628c": "2026-11-30T17:13:31Z",
-    "ec2ccc5dd4676531ffb2": "2026-11-30T17:14:15Z",
-    "019329839f06dbe38218": "2026-11-30T17:14:35Z",
-    "f62a6aa5d60262abaee4": "2026-11-30T17:14:35Z",
-    "1a3cd07da2e584fd6d46": "2026-11-30T17:14:35Z",
-    "712161a8b2b46b9a486e": "2026-11-30T17:14:49Z",
-    "105adf6a31ff49f2a81d": "2026-11-30T17:14:49Z",
-    "c99bd46326e638b4d140": "2026-11-30T17:14:49Z",
-    "9e742624f0562cda2a09": "2026-11-30T17:15:14Z",
-    "4ae499667920a6ffe881": "2026-11-30T17:15:40Z",
-    "9fa59c6b9259c97cded4": "2026-11-30T17:15:40Z",
-    "9f753df0b869bf9dc79f": "2026-11-30T17:15:40Z",
-    "e034da943de9fc8071bb": "2026-11-30T17:16:09Z",
-    "9e3a8ccbe16fbbfe365b": "2026-11-30T17:16:09Z",
-    "3c3359a2611917b31717": "2026-11-30T17:16:09Z",
-    "2ba8c5811bb95a83e1ae": "2026-11-30T17:16:34Z",
-    "ef1378dfb7dd56146ebe": "2026-11-30T17:17:01Z",
-    "ef77c2eadae04ecec2a3": "2026-11-30T17:17:01Z",
-    "85376f951df3ae29a1fb": "2026-11-30T17:17:01Z",
-    "576b5bb668155c9dd4f4": "2026-11-30T17:17:25Z",
-    "0fe09e34119d5cabd71c": "2026-11-30T17:17:25Z",
-    "3ad32db946e5abc1fb11": "2026-11-30T17:17:25Z",
-    "4ccedca8ae9de8898a26": "2026-11-30T17:17:47Z",
-    "38658f55fa052190ee44": "2026-11-30T17:18:12Z",
-    "e40e8c8a326e1fbe9909": "2026-11-30T17:18:12Z",
-    "16041118abacc42dc76a": "2026-11-30T17:18:12Z",
-    "d88f53e01b010105cbc6": "2026-11-30T17:18:42Z",
-    "516e7d422ede4bed07ea": "2026-11-30T17:18:42Z",
-    "5baae603087f7902411e": "2026-11-30T17:18:42Z",
-    "85a52e0f477caf69c68f": "2026-11-30T17:19:10Z",
-    "474e955beaa82e17b32b": "2026-11-30T17:19:36Z",
-    "0228ff24f88a0263ea17": "2026-11-30T17:19:36Z",
-    "ae52d075cd7c724ae0e7": "2026-11-30T17:19:36Z",
-    "160599940ba7a6972b0a": "2026-11-30T17:20:01Z",
     "17ec88b7ace402a350d9": "2026-12-01T08:03:26Z",
     "58be773fe3763e051ba1": "2026-12-01T08:03:26Z",
     "16a169e2eabd81a9dad7": "2026-12-01T08:03:26Z",
@@ -576,7 +492,55 @@
     "d539cc2cea5d3bdc67a1": "2026-12-09T19:18:50Z",
     "612dc8bc21fb217b8e5f": "2026-12-09T19:19:36Z",
     "5a4c113f6ff39bc05279": "2026-12-09T19:20:21Z",
-    "a67e2b03caf2a8a9dc4d": "2026-12-09T19:23:26Z"
+    "a67e2b03caf2a8a9dc4d": "2026-12-09T19:23:26Z",
+    "2f7c64d6ae99cdd5a91c": "2026-12-10T21:03:51Z",
+    "fdc1ea36dbad8272e1ae": "2026-12-10T21:03:51Z",
+    "dd7f4eb389cb5114a2d0": "2026-12-10T21:03:51Z",
+    "35c06180714c8fdee030": "2026-12-10T21:04:22Z",
+    "64e7250a71c41a121277": "2026-12-10T21:04:22Z",
+    "44d3d0d0f10326d84f33": "2026-12-10T21:04:22Z",
+    "3881386f5254fb582365": "2026-12-10T21:05:23Z",
+    "e948f993ec75b5d30029": "2026-12-10T21:05:43Z",
+    "067d8de26b16838a35e1": "2026-12-10T21:05:43Z",
+    "fd8d677790f53c864349": "2026-12-10T21:05:43Z",
+    "d2b2a3a58fcd363ecb0a": "2026-12-10T21:06:10Z",
+    "2580ace171891af35622": "2026-12-10T21:06:10Z",
+    "616ab9628d21f64439cf": "2026-12-10T21:06:10Z",
+    "54f2eb5274a2ba06b757": "2026-12-10T21:06:47Z",
+    "f08db2a3671d149afd59": "2026-12-10T21:07:14Z",
+    "f88f5553a4167d46f5ab": "2026-12-10T21:07:14Z",
+    "6bc6c95423bfbbe6376a": "2026-12-10T21:07:14Z",
+    "aba34ad08d7a004bfc0e": "2026-12-10T21:07:43Z",
+    "afe30358224bb9399d59": "2026-12-10T21:07:43Z",
+    "b56a750f91c1b1d15d95": "2026-12-10T21:07:43Z",
+    "f9955982058c145205ed": "2026-12-10T21:08:13Z",
+    "7f3734dc580a57d1d803": "2026-12-10T21:08:56Z",
+    "26c96a9ff07087cc058c": "2026-12-10T21:08:56Z",
+    "7902ecc639c468524282": "2026-12-10T21:08:56Z",
+    "fb0183349f29ba802399": "2026-12-10T21:09:36Z",
+    "e01036e42f404c370d55": "2026-12-10T21:09:36Z",
+    "531f99198fa2f136b9dd": "2026-12-10T21:09:36Z",
+    "b3cb75695ebb97f80a2b": "2026-12-10T21:10:07Z",
+    "26947c5c7af2fc8f4755": "2026-12-10T21:10:34Z",
+    "8931fd8a49abada5399d": "2026-12-10T21:10:34Z",
+    "ede9e341770a233f0ba2": "2026-12-10T21:10:34Z",
+    "5832e50f6a93aac78d6c": "2026-12-10T21:11:10Z",
+    "b2889e7b853674cf10f2": "2026-12-10T21:11:10Z",
+    "8f48106771855766ee51": "2026-12-10T21:11:10Z",
+    "9bd9b6cea4eba5ddd06f": "2026-12-10T21:11:35Z",
+    "0fbafc6c75bb1b745385": "2026-12-10T21:12:01Z",
+    "665137771469ebfb64c9": "2026-12-10T21:12:01Z",
+    "acc00633981843f02fa5": "2026-12-10T21:12:01Z",
+    "348e83ab7acf99297817": "2026-12-10T21:12:51Z",
+    "56a2187c18cead89daff": "2026-12-10T21:12:51Z",
+    "c796e327a8294e3fa519": "2026-12-10T21:12:51Z",
+    "6c9fdbdf9c944a89ad31": "2026-12-10T21:13:49Z",
+    "9f856b8ea78cd5aeaf93": "2026-12-10T21:14:20Z",
+    "357354d2a85449a915be": "2026-12-10T21:14:20Z",
+    "da4770b7dcf7585f44e9": "2026-12-10T21:14:20Z",
+    "ac686d4f56112e0f02e8": "2026-12-10T21:14:55Z",
+    "472eb7b9e15cb166cd99": "2026-12-10T21:14:55Z",
+    "3fa6a6acff211015b797": "2026-12-10T21:14:55Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -594,6 +558,22 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf": {
+      "key": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+      "url": "https://clips.twitch.tv/ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+      "platform": "twitch-clip",
+      "title": "mom, no!",
+      "creator": "nyanners",
+      "duration": 60.0,
+      "views": 356,
+      "published": "2026-12-10T02:11:02Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2954207908",
+      "parent_offset": 11722.0,
+      "recording": false,
+      "recorded": "2026-12-10T02:10:37Z"
     },
     "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q": {
       "key": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
@@ -643,6 +623,22 @@
       "recording": false,
       "recorded": "2026-12-07T06:42:20Z"
     },
+    "twitch-clip:ObliviousMoralCroissantOptimizePrime-nWJQU0VM0FLP6d_p": {
+      "key": "twitch-clip:ObliviousMoralCroissantOptimizePrime-nWJQU0VM0FLP6d_p",
+      "url": "https://clips.twitch.tv/ObliviousMoralCroissantOptimizePrime-nWJQU0VM0FLP6d_p",
+      "platform": "twitch-clip",
+      "title": "BONSOIR A TOUTES ET TOUS ON TERMINE GTA 6 AVANT 2027",
+      "creator": "Gom4rt",
+      "duration": 30.0,
+      "views": 1,
+      "published": "2026-12-10T20:09:17Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2954926532",
+      "parent_offset": 4136.0,
+      "recording": false,
+      "recorded": "2026-12-10T20:09:18Z"
+    },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
       "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -674,70 +670,6 @@
       "parent_offset": 51500.0,
       "recording": false,
       "recorded": "2026-11-26T15:39:55Z"
-    },
-    "twitch-vod:2932809277": {
-      "key": "twitch-vod:2932809277",
-      "url": "https://www.twitch.tv/videos/2932809277",
-      "platform": "twitch-vod",
-      "title": "GTA 6 LAUNCH STREAM! Playing GTA 6 For the First Time",
-      "creator": "TGG_gta",
-      "duration": 12085.0,
-      "views": 55067,
-      "published": "2026-11-18T22:44:11Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2933538555": {
-      "key": "twitch-vod:2933538555",
-      "url": "https://www.twitch.tv/videos/2933538555",
-      "platform": "twitch-vod",
-      "title": "GTA 6 LAUNCH STREAM! Playing GTA 6 For the First Time",
-      "creator": "TGG_gta",
-      "duration": 13109.0,
-      "views": 71348,
-      "published": "2026-11-19T10:12:55Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2933884560": {
-      "key": "twitch-vod:2933884560",
-      "url": "https://www.twitch.tv/videos/2933884560",
-      "platform": "twitch-vod",
-      "title": "🦎GTA VI🦎CODIGOS CADA 10 MIN🦎DROPS EXCLUSIVOS🦎SEGUIMOS SIMPEANDO A LUCIA🦎",
-      "creator": "Rubius",
-      "duration": 31260.0,
-      "views": 2981185,
-      "published": "2026-11-19T17:07:46Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2933941381": {
-      "key": "twitch-vod:2933941381",
-      "url": "https://www.twitch.tv/videos/2933941381",
-      "platform": "twitch-vod",
-      "title": "[DROPS ON] UNBANNED GTA 6 RELEASE STREAM FOREVER WOW  BIG DAY HUGE DRAMA NEW GAMES BIG NEWS  REACTS !restedXP #WWMPartner | @asmongold247",
-      "creator": "zackrawrr",
-      "duration": 30480.0,
-      "views": 1448167,
-      "published": "2026-11-19T17:58:07Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2935805716": {
       "key": "twitch-vod:2935805716",
@@ -980,38 +912,45 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2953154978": {
-      "key": "twitch-vod:2953154978",
-      "url": "https://www.twitch.tv/videos/2953154978",
+    "twitch-vod:2954207908": {
+      "key": "twitch-vod:2954207908",
+      "url": "https://www.twitch.tv/videos/2954207908",
       "platform": "twitch-vod",
-      "title": "GTA 6🌴🌺FINISHING THE GAME?! 😭",
-      "creator": "carmen",
-      "duration": 25837.0,
-      "views": 67611,
-      "published": "2026-12-08T20:02:21Z",
+      "title": "😖REAL CRIMINAL PLAYS GTA 6 PART UHH CHAPTER 2 I GUESS😖 !merch !supps !nyanpc",
+      "creator": "nyanners",
+      "duration": 15721.0,
+      "views": 26414,
+      "published": "2026-12-09T22:55:15Z",
       "rights": "unspecified",
       "anchors": [
-        11354.0
+        8423.0,
+        11722.0,
+        13650.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "youtube:-UuHA1h-Cf8": {
-      "key": "youtube:-UuHA1h-Cf8",
-      "url": "https://www.youtube.com/watch?v=-UuHA1h-Cf8",
-      "platform": "youtube",
-      "title": "Can a TANK Survive a 6-STAR Police Chase in GTA 6? | PS5 Pro Gameplay",
-      "creator": "GameV",
-      "duration": 572.0,
-      "views": 515553,
-      "published": "2026-11-18T21:05:14Z",
+    "twitch-vod:2954926532": {
+      "key": "twitch-vod:2954926532",
+      "url": "https://www.twitch.tv/videos/2954926532",
+      "platform": "twitch-vod",
+      "title": "BONSOIR A TOUTES ET TOUS ON TERMINE GTA 6 AVANT 2027",
+      "creator": "Gom4rt",
+      "duration": 7306,
+      "views": 47,
+      "published": "2026-12-10T19:00:22Z",
       "rights": "unspecified",
-      "anchors": [],
+      "anchors": [
+        6342.0,
+        2867.0,
+        4136.0,
+        7186
+      ],
       "parent": "",
       "parent_offset": null,
-      "recording": false,
+      "recording": true,
       "recorded": ""
     },
     "youtube:1GeQU0SEC-E": {
@@ -1023,102 +962,6 @@
       "duration": 1399.0,
       "views": 2748753,
       "published": "2026-11-20T16:53:43Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:5tdj53ioJ-c": {
-      "key": "youtube:5tdj53ioJ-c",
-      "url": "https://www.youtube.com/watch?v=5tdj53ioJ-c",
-      "platform": "youtube",
-      "title": "🌴PLAYING GTA 6 FOR THE FIRST TIME🌴 (DAY 2)",
-      "creator": "Kai Cenat Live",
-      "duration": 42141.0,
-      "views": 4598137,
-      "published": "2026-11-19T12:54:38Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:8zpkGW2DGCo": {
-      "key": "youtube:8zpkGW2DGCo",
-      "url": "https://www.youtube.com/watch?v=8zpkGW2DGCo",
-      "platform": "youtube",
-      "title": "GTA 6 - Free Roam Exploring - NEXT GEN Ray Tracing Looks INCREDIBLE! (4K Open World)",
-      "creator": "DubStepZz",
-      "duration": 2606.0,
-      "views": 482677,
-      "published": "2026-11-18T22:30:28Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:AbMP2JHRinA": {
-      "key": "youtube:AbMP2JHRinA",
-      "url": "https://www.youtube.com/watch?v=AbMP2JHRinA",
-      "platform": "youtube",
-      "title": "GTA 6 OPEN WORLD GAMEPLAY..",
-      "creator": "Hollow",
-      "duration": 5038.0,
-      "views": 424319,
-      "published": "2026-11-19T06:53:56Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:CK6XFkFSoyc": {
-      "key": "youtube:CK6XFkFSoyc",
-      "url": "https://www.youtube.com/watch?v=CK6XFkFSoyc",
-      "platform": "youtube",
-      "title": "GTA 6 VS GTA 4 (CAR PHYSICS COMPARISON)",
-      "creator": "Onespot Gaming",
-      "duration": 679.0,
-      "views": 646215,
-      "published": "2026-11-18T21:03:02Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:CukTYtF72KY": {
-      "key": "youtube:CukTYtF72KY",
-      "url": "https://www.youtube.com/watch?v=CukTYtF72KY",
-      "platform": "youtube",
-      "title": "GTA 6 Walkthrough Gameplay Part 2 - JASON DUVAL (GRAND THEFT AUTO 6)",
-      "creator": "theRadBrad",
-      "duration": 3741.0,
-      "views": 1686405,
-      "published": "2026-11-19T15:00:35Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:HzzzoomJ-Os": {
-      "key": "youtube:HzzzoomJ-Os",
-      "url": "https://www.youtube.com/watch?v=HzzzoomJ-Os",
-      "platform": "youtube",
-      "title": "🔴 LIVE! - GTA 6 EARLY ACCESS with TYPICAL GAMER! (PS5 PRO)",
-      "creator": "Typical Gamer",
-      "duration": 35745.0,
-      "views": 2870239,
-      "published": "2026-11-19T01:16:55Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -1190,22 +1033,6 @@
       "recording": false,
       "recorded": ""
     },
-    "youtube:Ui5eAdG6a-I": {
-      "key": "youtube:Ui5eAdG6a-I",
-      "url": "https://www.youtube.com/watch?v=Ui5eAdG6a-I",
-      "platform": "youtube",
-      "title": "GTA 6 – I Stole a Plane From the Airport and Fighter Jets Chased Me!",
-      "creator": "Champs Network",
-      "duration": 492.0,
-      "views": 585612,
-      "published": "2026-11-18T23:14:23Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "youtube:Ve2M5i_DSKI": {
       "key": "youtube:Ve2M5i_DSKI",
       "url": "https://www.youtube.com/watch?v=Ve2M5i_DSKI",
@@ -1215,22 +1042,6 @@
       "duration": 129958.0,
       "views": 2809019,
       "published": "2026-11-20T19:41:59Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:Wd-vKw3XYP0": {
-      "key": "youtube:Wd-vKw3XYP0",
-      "url": "https://www.youtube.com/watch?v=Wd-vKw3XYP0",
-      "platform": "youtube",
-      "title": "Grand Theft Auto 6 Gameplay and Impressions...",
-      "creator": "jackfrags",
-      "duration": 2218.0,
-      "views": 3514995,
-      "published": "2026-11-18T22:04:15Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -1254,38 +1065,6 @@
       "recording": false,
       "recorded": ""
     },
-    "youtube:YOxDxdVD4MY": {
-      "key": "youtube:YOxDxdVD4MY",
-      "url": "https://www.youtube.com/watch?v=YOxDxdVD4MY",
-      "platform": "youtube",
-      "title": "GTA 6: Lucia's Mother Cutscene (4K)",
-      "creator": "Sirloin",
-      "duration": 957.0,
-      "views": 59194,
-      "published": "2026-11-19T00:30:14Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:YylVwL4UIFU": {
-      "key": "youtube:YylVwL4UIFU",
-      "url": "https://www.youtube.com/watch?v=YylVwL4UIFU",
-      "platform": "youtube",
-      "title": "🔴LIVE | GTA 6 | DAY 2 | VICE CITY | SUPER CARS/HYPER CARS | #1 GTA 6 DRIVER | #BUNGULATE",
-      "creator": "TheBurntPeanut",
-      "duration": 57359.0,
-      "views": 3478831,
-      "published": "2026-11-19T19:13:20Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "youtube:dMfN68hBoc8": {
       "key": "youtube:dMfN68hBoc8",
       "url": "https://www.youtube.com/watch?v=dMfN68hBoc8",
@@ -1302,86 +1081,6 @@
       "recording": false,
       "recorded": ""
     },
-    "youtube:dUYIMa2ifWM": {
-      "key": "youtube:dUYIMa2ifWM",
-      "url": "https://www.youtube.com/watch?v=dUYIMa2ifWM",
-      "platform": "youtube",
-      "title": "GTA 6 WTF and Funny Moments! #2",
-      "creator": "Zynxize",
-      "duration": 1098.0,
-      "views": 4761948,
-      "published": "2026-11-19T17:00:28Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:ey0qks0aQ-c": {
-      "key": "youtube:ey0qks0aQ-c",
-      "url": "https://www.youtube.com/watch?v=ey0qks0aQ-c",
-      "platform": "youtube",
-      "title": "GTA 6 - Ocean Beach Shootout + Five Star Escape",
-      "creator": "Mike The Goon",
-      "duration": 861.0,
-      "views": 628061,
-      "published": "2026-11-19T11:46:27Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:gBLQ-t_tywk": {
-      "key": "youtube:gBLQ-t_tywk",
-      "url": "https://www.youtube.com/watch?v=gBLQ-t_tywk",
-      "platform": "youtube",
-      "title": "GTA 6 - Full Game Walkthrough (No Commentary) 100% 4K",
-      "creator": "Sirloin",
-      "duration": 41658.0,
-      "views": 479252,
-      "published": "2026-11-19T09:31:32Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:gZf-qhJt_SM": {
-      "key": "youtube:gZf-qhJt_SM",
-      "url": "https://www.youtube.com/watch?v=gZf-qhJt_SM",
-      "platform": "youtube",
-      "title": "GTA 6 Is Already a DISASTER...",
-      "creator": "Jaac",
-      "duration": 501.0,
-      "views": 136717,
-      "published": "2026-11-18T22:37:02Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:hwSg39yIBGU": {
-      "key": "youtube:hwSg39yIBGU",
-      "url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
-      "platform": "youtube",
-      "title": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-      "creator": "IShowSpeed",
-      "duration": 85282.0,
-      "views": 38273688,
-      "published": "2026-11-19T13:04:39Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "youtube:izXcd-bU72k": {
       "key": "youtube:izXcd-bU72k",
       "url": "https://www.youtube.com/watch?v=izXcd-bU72k",
@@ -1391,38 +1090,6 @@
       "duration": 20702.0,
       "views": 10462959,
       "published": "2026-11-22T16:04:37Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:oyHFwPNd_c4": {
-      "key": "youtube:oyHFwPNd_c4",
-      "url": "https://www.youtube.com/watch?v=oyHFwPNd_c4",
-      "platform": "youtube",
-      "title": "So I Played GTA 6..",
-      "creator": "Asmongold TV  ",
-      "duration": 32523.0,
-      "views": 2700471,
-      "published": "2026-11-19T05:07:12Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:uZGnqBLC60Y": {
-      "key": "youtube:uZGnqBLC60Y",
-      "url": "https://www.youtube.com/watch?v=uZGnqBLC60Y",
-      "platform": "youtube",
-      "title": "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1",
-      "creator": "jacksepticeye",
-      "duration": 10485.0,
-      "views": 5157552,
-      "published": "2026-11-18T23:47:15Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -1755,20 +1422,70 @@
       "alternate_cuts": []
     },
     {
-      "id": "3d3e421e971df52dc8fb",
+      "id": "71b6ff338920c6f8b020",
       "span": {
-        "source": "twitch-vod:2953154978",
-        "start": 11423.0,
-        "end": 11433.5
+        "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+        "start": 12.0,
+        "end": 22.0
       },
-      "theme": "discovery",
-      "hook": "Lucia walks through the luxury penthouse towards the balcony where Jason is standing.",
-      "setup": "Lucia approaches Jason on the balcony overlooking the city.",
-      "payoff": "The camera shifts control to Jason, showing character detail and the surrounding cityscape at sunset.",
-      "evidence": "Lucia walks out onto the balcony and stands next to Jason, triggering interaction prompts.",
-      "score": 82.25,
-      "fingerprint": "48c88888696161e9.45b98d9949e4a465.17173732626e6666",
-      "gta_vi_evidence": "On-screen HUD prompts show 'HANG OUT' and the name 'JASON' as the character perspective shifts.",
+      "theme": "party",
+      "hook": "Dancer kneels near audience members interacting closely.",
+      "setup": "The dancer approaches patrons sitting near the front of the stage.",
+      "payoff": "Patrons enthusiastically reach out and touch the performer as he interacts with the crowd.",
+      "evidence": "The character kneels by the stage edge and interacts with audience members who touch his hands and clothes.",
+      "score": 83.25,
+      "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
+      "gta_vi_evidence": "The distinct character models, lighting, and crowded club environment are characteristic of Grand Theft Auto VI.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+            "start": 22.0,
+            "end": 32.0
+          },
+          "theme": "party",
+          "hook": "Energetic dance routine with neon backdrop and cheering fans.",
+          "setup": "The performer continues his dance routine under colored stage lights.",
+          "payoff": "The camera captures dynamic angles of the dance and the lively club atmosphere.",
+          "evidence": "The character performs varied dance moves on stage while the crowd cheers and films with phones.",
+          "score": 82.0,
+          "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
+          "gta_vi_evidence": "The high-fidelity graphics, club interior, and crowd reactions match authentic Grand Theft Auto VI material.",
+          "alternate_cuts": []
+        },
+        {
+          "span": {
+            "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+            "start": 1.0,
+            "end": 12.0
+          },
+          "theme": "party",
+          "hook": "Stripped down character dancing on stage as money flies.",
+          "setup": "A male character dances on a club stage under neon lights.",
+          "payoff": "The camera pushes in on the dancer while money drops around the energetic crowd.",
+          "evidence": "A muscular character dances on stage at a club called LADIES NIGHT while currency is thrown into the air.",
+          "score": 82.0,
+          "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
+          "gta_vi_evidence": "The nightclub setting with the neon sign Make It Rain and detailed character models matches Grand Theft Auto VI footage.",
+          "alternate_cuts": []
+        }
+      ]
+    },
+    {
+      "id": "4cb5e5165c7e240db7fc",
+      "span": {
+        "source": "twitch-clip:ObliviousMoralCroissantOptimizePrime-nWJQU0VM0FLP6d_p",
+        "start": 0.0,
+        "end": 11.0
+      },
+      "theme": "mission",
+      "hook": "Ice cream tray with huge sundaes presented at an ice cream parlor.",
+      "setup": "Nate expresses awe at the sundaes and later at Lucia.",
+      "payoff": "Lucia dismisses the food while Nate compliments her abilities.",
+      "evidence": "Nate reacts to the sundaes and admires Lucia's competence.",
+      "score": 82.0,
+      "fingerprint": "74f0c1931313134b.0c480909696f2ee6.0010113932319b1b",
+      "gta_vi_evidence": "Lucia and Nate are seated together in an in-game cinematic discussing job details.",
       "alternate_cuts": []
     },
     {
@@ -1878,52 +1595,12 @@
   "sequences": [
     {
       "span": {
-        "source": "youtube:YOxDxdVD4MY",
-        "start": 390.4,
-        "end": 810.4
-      },
-      "theme": "mission",
-      "story": "Lucia helps her mother clean up their dilapidated property, survives an alligator attack in the pool, deals with an armed gang confrontation, and ultimately uses an excavator to demolish the gang's house in retaliation.",
-      "score": 95.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2933538555",
-        "start": 195.0,
-        "end": 465.0
-      },
-      "theme": "mission",
-      "story": "Lucia carjacks an Ocelot Jugular, drives to Watkins Auto Parts, and negotiates with Moses to prove her car boosting skills.",
-      "score": 92.0
-    },
-    {
-      "span": {
         "source": "youtube:R97EoVD1nr4",
         "start": 58681.0,
         "end": 58993.0
       },
       "theme": "mission",
       "story": "The sequence follows the characters touring a suburban house, examining its rooms and backyard amenities, before a sudden argument over real estate strategy escalates into a tense armed standoff in the backyard.",
-      "score": 94.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2933884560",
-        "start": 25597.2,
-        "end": 25857.2
-      },
-      "theme": "mission",
-      "story": "Lucia navigates the motel complex, checks on her boyfriend Jason in room 06, visits Vicki in room 10 to negotiate for pain medication, smokes from a bong, pays Vicki money, and returns the pills to Jason.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "youtube:SctVkyVR2IA",
-        "start": 229.96,
-        "end": 524.96
-      },
-      "theme": "podcast",
-      "story": "A chronological breakdown of modders attempting to run GTA VI assets on PC without the missing .exe, detailing the creation of open-source emulators like ScarlettX and Leonida, analyzing code commits, and examining the challenges of unencrypted asset files versus encrypted archive indexes.",
       "score": 94.0
     },
     {
@@ -1938,53 +1615,13 @@
     },
     {
       "span": {
-        "source": "youtube:dUYIMa2ifWM",
-        "start": 197.0,
-        "end": 465.0
-      },
-      "theme": "stunt",
-      "story": "The sequence follows the player stealing a jet, performing chaotic low-altitude flights through the city, getting wasted, and then exploring street-level interactions with NPCs.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2933941381",
-        "start": 209.0,
-        "end": 490
+        "source": "youtube:SctVkyVR2IA",
+        "start": 229.96,
+        "end": 524.96
       },
       "theme": "podcast",
-      "story": "The streamer reviews various social media reactions, news segments, and memes surrounding Grand Theft Auto VI, analyzing public perception and complaints.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "youtube:HzzzoomJ-Os",
-        "start": 12450.4,
-        "end": 12744.4
-      },
-      "theme": "mission",
-      "story": "A continuous sequence of open-world exploration and mission driving, starting with the auto-drive feature discovery, navigating through traffic and bridges, experiencing a severe collision, and arriving at the warehouse to talk to NPCs.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2932809277",
-        "start": 73.0,
-        "end": 345.0
-      },
-      "theme": "driving",
-      "story": "The streamer discusses being sleep-deprived for the GTA VI launch, opens the weapon menu, navigates the game map to locate missions around Key Lento, and prepares to drive.",
-      "score": 80.0
-    },
-    {
-      "span": {
-        "source": "youtube:-UuHA1h-Cf8",
-        "start": 36.24,
-        "end": 427.24
-      },
-      "theme": "chase",
-      "story": "A sustained 6-star police chase beginning inside a military base, breaking out onto country roads, crossing bridges towards Vice City, battling N.O.O.S.E. units and helicopters, and eventually culminating in a 'wasted' screen after extensive damage.",
-      "score": 92.0
+      "story": "A chronological breakdown of modders attempting to run GTA VI assets on PC without the missing .exe, detailing the creation of open-source emulators like ScarlettX and Leonida, analyzing code commits, and examining the challenges of unencrypted asset files versus encrypted archive indexes.",
+      "score": 94.0
     },
     {
       "span": {
@@ -2018,92 +1655,12 @@
     },
     {
       "span": {
-        "source": "youtube:YylVwL4UIFU",
-        "start": 41166.9,
-        "end": 41431.9
-      },
-      "theme": "mission",
-      "story": "The player navigates through various missions, evades police, steals vehicles, and completes objectives across the map.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "youtube:CukTYtF72KY",
-        "start": 181.0,
-        "end": 441.0
-      },
-      "theme": "driving",
-      "story": "Jason stashes his money under the floorboards, explores his living quarters, takes a phone call from Brian about rent collection, rides his motorcycle through Key Lento, and drives down the highway while taking another phone call.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "youtube:CukTYtF72KY",
-        "start": 2118.91,
-        "end": 2438.91
-      },
-      "theme": "discovery",
-      "story": "Jason starts at his Key Lento safehouse, checks his mailbox for a cash payout from Brian, shoots hoops at the basketball hoop, stashes cash under the floorboards, works on home renovations including drywall and repairing exterior stairs, changes his outfit in the wardrobe, and drives off in his Vapid truck.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "youtube:Wd-vKw3XYP0",
-        "start": 659.57,
-        "end": 919.57
-      },
-      "theme": "discovery",
-      "story": "The player explores the docks, interacts with wildlife, strolls through downtown Vice City at sunset, visits clothing stores, hangs out in a club lounge, and ends up in an escalating police chase after stealing a tour bus.",
-      "score": 90.0
-    },
-    {
-      "span": {
         "source": "youtube:OIeLbmyraRQ",
         "start": 13006.96,
         "end": 13322.96
       },
       "theme": "mission",
       "story": "The player manages in-game smartphone banking applications to transfer funds, navigates the map to locate heist and mission targets across Vice City, and receives phone call briefings regarding final job preparations.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "youtube:oyHFwPNd_c4",
-        "start": 105.0,
-        "end": 380.0
-      },
-      "theme": "mission",
-      "story": "The sequence follows the narrative intro involving Lucia and Jason's initial police confrontation, the aftermath of stealing a car, getting introduced, and transition credits.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "youtube:uZGnqBLC60Y",
-        "start": 6351.02,
-        "end": 6616.02
-      },
-      "theme": "mission",
-      "story": "Jason interacts with contacts at the auto shop, navigates house repairs and map markers, drives through Leonida neighborhoods, and picks up Brian at a pool bar to investigate missing contacts.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "youtube:AbMP2JHRinA",
-        "start": 2632.26,
-        "end": 2912.26
-      },
-      "theme": "discovery",
-      "story": "Jason travels from city streets on a moped to the beach, interacts with an AI-obsessed eccentric stranger, and encounters wildlife on the shore.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "youtube:CK6XFkFSoyc",
-        "start": 63.08,
-        "end": 339.08
-      },
-      "theme": "discovery",
-      "story": "A structured physics comparison demonstrating tyre shooting, water splashes, vehicle handling feedback, braking distances, and directional force.",
       "score": 88.0
     },
     {
@@ -2168,76 +1725,6 @@
     },
     {
       "span": {
-        "source": "youtube:gBLQ-t_tywk",
-        "start": 28866.6,
-        "end": 29146.6
-      },
-      "theme": "driving",
-      "story": "Jason navigates the streets of Ocean Beach, steals a car, goes for an unintended swim in the canal, climbs back up, and calls a rideshare to his next destination.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "youtube:ey0qks0aQ-c",
-        "start": 265.07,
-        "end": 595.07
-      },
-      "theme": "chase",
-      "story": "The player initiates a prolonged shootout in an alleyway, steals a police cruiser, rams through traffic while exchanging fire with pursuing units, scales rooftops around a pool area, utilizes elevators to ambush N.O.O.S.E. officers, and navigates various rooftop encounters.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "youtube:gZf-qhJt_SM",
-        "start": 21.72,
-        "end": 289.72
-      },
-      "theme": "podcast",
-      "story": "The video breaks down the massive hype surrounding GTA VI's launch, followed by immediate negative social media reactions, viral gameplay complaints, and glitches discovered within hours of release.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "youtube:8zpkGW2DGCo",
-        "start": 204.0,
-        "end": 482.0
-      },
-      "theme": "driving",
-      "story": "The player exits a safehouse, gets into an SUV, drives through suburban streets to a gas station convenience store, buys supplies and a beverage, and ends up in a street brawl with hostile locals.",
-      "score": 82.0
-    },
-    {
-      "span": {
-        "source": "youtube:dUYIMa2ifWM",
-        "start": 562.74,
-        "end": 822.74
-      },
-      "theme": "discovery",
-      "story": "A compilation of various gameplay moments including exploration, vehicle stunts, firefights, and humorous interactions in Leonida.",
-      "score": 80.0
-    },
-    {
-      "span": {
-        "source": "youtube:hwSg39yIBGU",
-        "start": 26821.39,
-        "end": 27171.39
-      },
-      "theme": "mission",
-      "story": "The player drives through Vice City, visits an Ammu-Nation store to manage weapon loadouts and ammunition, drives to a planning room, and triggers a cinematic cutscene where the crew details roles for an upcoming bank heist.",
-      "score": 80.0
-    },
-    {
-      "span": {
-        "source": "youtube:uZGnqBLC60Y",
-        "start": 2639.93,
-        "end": 2899.93
-      },
-      "theme": "discovery",
-      "story": "The video follows night driving through Vice City, adjusting game settings, and moving into the cinematic and gameplay cutscenes involving safehouses and phone calls.",
-      "score": 75.0
-    },
-    {
-      "span": {
         "source": "youtube:OIeLbmyraRQ",
         "start": 12724.91,
         "end": 12984.91
@@ -2245,46 +1732,6 @@
       "theme": "mission",
       "story": "The player drives through the city streets of Leonida, manages in-game banking apps to pay legal fees, checks mission markers on the map, and interacts with vehicle options.",
       "score": 75.0
-    },
-    {
-      "span": {
-        "source": "youtube:5tdj53ioJ-c",
-        "start": 12100.09,
-        "end": 12364.09
-      },
-      "theme": "mission",
-      "story": "The sequence follows the player driving through Vice City, arriving at the apartment, navigating the interior, and interacting with Lucia before they prepare to go out.",
-      "score": 75.0
-    },
-    {
-      "span": {
-        "source": "youtube:HzzzoomJ-Os",
-        "start": 11833.88,
-        "end": 12118.88
-      },
-      "theme": "mission",
-      "story": "Lucia drives through the countryside, arrives at Delights strip club, interacts with Frankie Delight and other patrons, and explores the venue during a mission.",
-      "score": 75.0
-    },
-    {
-      "span": {
-        "source": "youtube:Ui5eAdG6a-I",
-        "start": 18.64,
-        "end": 278.64
-      },
-      "theme": "chase",
-      "story": "The player breaches the airport security gate in a truck, evades ground patrols across the tarmac, boards a private jet, and takes off into the skies while police issue air support alerts.",
-      "score": 72.0
-    },
-    {
-      "span": {
-        "source": "youtube:hwSg39yIBGU",
-        "start": 47013.55,
-        "end": 47433.55
-      },
-      "theme": "other",
-      "story": "A chronological showcase of Lucia's various fitness routines, interactions with personal trainers, gym equipment usage, and cuts between different workout activities at Ajax Gym.",
-      "score": 70.0
     }
   ]
 }
