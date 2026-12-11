@@ -309,62 +309,6 @@
   ],
   "rejected": [
     {
-      "id": "f790d805c173602c237b",
-      "date": "2026-11-27T01:18:57Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is from a game other than Grand Theft Auto VI, as confirmed by the visual style and UI prompts which do not match official GTA VI content."
-    },
-    {
-      "id": "fa36ca70502f68b22322",
-      "date": "2026-11-27T01:20:27Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains uncertain fan-made or modified gameplay footage rather than verified Grand Theft Auto VI content.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2937449247",
-          "start": 12882.0,
-          "end": 12918.5
-        }
-      ]
-    },
-    {
-      "id": "1cb96e9fdbcf8201ac75",
-      "date": "2026-11-27T01:21:52Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit includes a distracting streamer reaction overlay in the corner throughout the entire short, which interferes with clean viewing of the game scene."
-    },
-    {
-      "id": "981071e10225276f7821",
-      "date": "2026-11-27T01:22:24Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The speaker stops mid-sentence and reacts with concern to his own phrasing regarding having a relationship with a child, creating sudden curiosity about wh"
-    },
-    {
-      "id": "c21fa1612a189d285e0f",
-      "date": "2026-11-27T01:22:56Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue."
-    },
-    {
-      "id": "69a51dde07ce9f084f39",
-      "date": "2026-11-27T15:39:39Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit utilizes fan-made or unofficial animated content rather than confirmed Grand Theft Auto VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2941351061",
-          "start": 3360.0,
-          "end": 3381.0
-        }
-      ]
-    },
-    {
-      "id": "88ab63a9a541653f89ec",
-      "date": "2026-11-27T15:40:37Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded content or uncertain gameplay rather than verified Grand Theft Auto VI material.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2940407360",
-          "start": 16680.0,
-          "end": 16690.0
-        }
-      ]
-    },
-    {
       "id": "6e4ce1b2e891b6575a09",
       "date": "2026-11-28T00:59:20Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The edit contains modded GTA V footage presented as Grand Theft Auto VI, violating the core scope requirement.",
@@ -661,6 +605,18 @@
           "source": "twitch-vod:2954207908",
           "start": 11723.0,
           "end": 11734.0
+        }
+      ]
+    },
+    {
+      "id": "eb8c961473cccfbd3e21",
+      "date": "2026-12-11T22:25:31Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip contains Grand Theft Auto V gameplay instead of Grand Theft Auto VI, failing the primary scope requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2954991757",
+          "start": 9673.5,
+          "end": 9684.0
         }
       ]
     }
