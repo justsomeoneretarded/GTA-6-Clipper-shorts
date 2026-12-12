@@ -309,40 +309,6 @@
   ],
   "rejected": [
     {
-      "id": "6e4ce1b2e891b6575a09",
-      "date": "2026-11-28T00:59:20Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit contains modded GTA V footage presented as Grand Theft Auto VI, violating the core scope requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2939244497",
-          "start": 8828.0,
-          "end": 8859.0
-        }
-      ]
-    },
-    {
-      "id": "efb54d09568a044f19fa",
-      "date": "2026-11-28T00:59:59Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage appears to be a roleplay mod or custom setup featuring a streamer overlay rather than verified official Grand Theft Auto VI game content."
-    },
-    {
-      "id": "cfc78b2ec351c25f66d9",
-      "date": "2026-11-28T14:45:01Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed An in-game character in a green jacket is talking to a woman in a red cap while another woman sits nearby, and a streamer's facecam in the corner reacts to"
-    },
-    {
-      "id": "3374cf63f18f17a61d0c",
-      "date": "2026-11-28T14:45:40Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a modified GTA V roleplay server imitating GTA VI rather than authentic Grand Theft Auto VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2942196441",
-          "start": 10171.5,
-          "end": 10186.0
-        }
-      ]
-    },
-    {
       "id": "d466f44049957ab5c113",
       "date": "2026-11-28T23:02:18Z",
       "reason": "The opening alone did not give a new viewer a reason to continue."
@@ -617,6 +583,18 @@
           "source": "twitch-vod:2954991757",
           "start": 9673.5,
           "end": 9684.0
+        }
+      ]
+    },
+    {
+      "id": "8419f3d8e52afe3f2b45",
+      "date": "2026-12-12T21:07:55Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains fan-made modded footage and fake UI elements rather than actual Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2956843661",
+          "start": 3604.5,
+          "end": 3627.0
         }
       ]
     }
