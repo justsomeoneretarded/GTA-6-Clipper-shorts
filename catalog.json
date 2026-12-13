@@ -1,51 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T21:06:46Z",
+  "generated_at": "2026-12-13T20:21:03Z",
   "scanned": {
-    "3e432b9c9fd6961421be": "2026-12-03T18:56:58Z",
-    "0f14d27150be7d4472ad": "2026-12-03T18:56:58Z",
-    "4341c1b0206b285d8531": "2026-12-03T18:56:58Z",
-    "bd9869279ef22b1c8b9f": "2026-12-03T18:57:32Z",
-    "99e1653f77aedf4ec536": "2026-12-03T18:57:32Z",
-    "1d5c56d6f48087537f8f": "2026-12-03T18:57:32Z",
-    "9430cfb257c450376efd": "2026-12-03T18:58:37Z",
-    "422e53d07d017311254f": "2026-12-03T18:59:13Z",
-    "d7b4150041b490ca9b91": "2026-12-03T18:59:13Z",
-    "06d2a7dd681b9b8febdd": "2026-12-03T18:59:13Z",
-    "6181a703e3afc3b049c8": "2026-12-03T18:59:34Z",
-    "1872afc9b44345996ba3": "2026-12-03T18:59:34Z",
-    "49f2ebaf0b5da5b247f5": "2026-12-03T18:59:34Z",
-    "1c20dcfabf74ba1a880a": "2026-12-03T19:00:44Z",
-    "bd4ce94f8d180fe737c8": "2026-12-03T19:01:11Z",
-    "c60917c6a445f77abefa": "2026-12-03T19:01:11Z",
-    "520549f43cb0924e805b": "2026-12-03T19:01:11Z",
-    "bf0b627d61015f314a34": "2026-12-03T19:01:41Z",
-    "425623a61aac918d0cca": "2026-12-03T19:01:41Z",
-    "91eca94694162f379e8d": "2026-12-03T19:01:41Z",
-    "2f0c68fe77aa5d45eea6": "2026-12-03T19:02:42Z",
-    "e919c175a085e8a72352": "2026-12-03T19:03:20Z",
-    "ea53f7c86d3eb08c46aa": "2026-12-03T19:03:20Z",
-    "f0bfdb138e61c37a1808": "2026-12-03T19:03:20Z",
-    "7fed6d98e96c28539443": "2026-12-03T19:03:44Z",
-    "82c7b5ca7544f52a7baa": "2026-12-03T19:03:44Z",
-    "473aa5830934dfa94b7b": "2026-12-03T19:03:44Z",
-    "43c5836b4c6ceb1688f5": "2026-12-03T19:04:50Z",
-    "de9360befe898db8d1ce": "2026-12-03T19:05:26Z",
-    "e86d496b62d57092aba2": "2026-12-03T19:05:26Z",
-    "4daddb56c862afe2e3b5": "2026-12-03T19:05:26Z",
-    "cfc5088886826f5b1d54": "2026-12-03T19:06:05Z",
-    "ab931f99b050cac9517f": "2026-12-03T19:06:05Z",
-    "2cc050334d52f485c0b9": "2026-12-03T19:06:05Z",
-    "bacf10dd58b47d8578fd": "2026-12-03T19:06:41Z",
-    "4777f2de9b1c63d05484": "2026-12-03T19:07:03Z",
-    "2b53c61f6786248de09e": "2026-12-03T19:07:03Z",
-    "537196d714ed760333f6": "2026-12-03T19:07:03Z",
-    "6ced83a7cf17b043bbc3": "2026-12-03T19:07:34Z",
-    "84f16609ba21be1f57ee": "2026-12-03T19:07:34Z",
-    "085630f9265058eff5fe": "2026-12-03T19:07:34Z",
-    "ff721f82fd474d4e7b15": "2026-12-03T19:08:10Z",
-    "a7f7efd224cd67899b84": "2026-12-03T19:08:59Z",
-    "5f45a8bcc6673a4f9aa5": "2026-12-03T19:09:35Z",
     "95f583ca792b225efbcf": "2026-12-04T14:03:33Z",
     "9b872cd672b8095f3cb1": "2026-12-04T14:03:33Z",
     "21fec18fd3a287f3eb01": "2026-12-04T14:03:33Z",
@@ -546,7 +502,50 @@
     "e5cf689c97720b689bd7": "2026-12-12T21:04:11Z",
     "e28f63c448d11fa892b7": "2026-12-12T21:04:49Z",
     "775f9f081b583b03be75": "2026-12-12T21:04:49Z",
-    "e44de38eff08c9733ff0": "2026-12-12T21:04:49Z"
+    "e44de38eff08c9733ff0": "2026-12-12T21:04:49Z",
+    "45f4f72694832fc3a25c": "2026-12-13T20:07:47Z",
+    "918a909537d6fc838d26": "2026-12-13T20:07:47Z",
+    "364494d904baa146b4cb": "2026-12-13T20:07:47Z",
+    "8c57cb77472c3c7d3986": "2026-12-13T20:08:08Z",
+    "c412aee710f675a66721": "2026-12-13T20:08:08Z",
+    "17b9660d5190b1fd0544": "2026-12-13T20:08:08Z",
+    "bcc4d49dbf365cd89ab1": "2026-12-13T20:08:54Z",
+    "a71cc366a89045e19953": "2026-12-13T20:09:43Z",
+    "d54baf3483a7ef460f59": "2026-12-13T20:09:43Z",
+    "d3a9e2e4f3a3c5add379": "2026-12-13T20:09:43Z",
+    "f333672bd3d983b4df28": "2026-12-13T20:10:09Z",
+    "135dd47cc0520d749e86": "2026-12-13T20:10:09Z",
+    "b0a8d505a9339d32b3fe": "2026-12-13T20:10:09Z",
+    "72d32cd3693bf14ce8b7": "2026-12-13T20:10:38Z",
+    "b779df9004fae4e24f0f": "2026-12-13T20:11:04Z",
+    "d8c23f8702c4651b3204": "2026-12-13T20:11:04Z",
+    "321b8397c37ccc7e50a2": "2026-12-13T20:11:04Z",
+    "493800d431859a7345a2": "2026-12-13T20:11:38Z",
+    "2d4155d085f90a988e3e": "2026-12-13T20:11:38Z",
+    "4978953be357eef63d55": "2026-12-13T20:11:38Z",
+    "391d246947cfac6f1bde": "2026-12-13T20:12:00Z",
+    "027775ba528158770012": "2026-12-13T20:12:30Z",
+    "8ccba293b052bb7f0c3c": "2026-12-13T20:12:30Z",
+    "9215f4498e02c7806b53": "2026-12-13T20:12:30Z",
+    "50cbbdd852aeb24196ba": "2026-12-13T20:12:58Z",
+    "6a5c0a051cacf176c464": "2026-12-13T20:12:58Z",
+    "3e84dfbddd9dcc29c3c5": "2026-12-13T20:12:58Z",
+    "0bee41fc477595e3ef45": "2026-12-13T20:13:25Z",
+    "4aaf9dfe01fa2830586b": "2026-12-13T20:13:50Z",
+    "bc2e954dad4580ea70ce": "2026-12-13T20:13:50Z",
+    "2541ecc6bf0c2075a9d8": "2026-12-13T20:13:50Z",
+    "9b53f05307f97b74d1e3": "2026-12-13T20:14:29Z",
+    "c1142de44569be3eccd2": "2026-12-13T20:14:29Z",
+    "904f729dd303018252e7": "2026-12-13T20:14:29Z",
+    "9b9ff135b3c11472e723": "2026-12-13T20:14:54Z",
+    "5847fcefcf52f6471e30": "2026-12-13T20:15:26Z",
+    "f94ca4816080c751d311": "2026-12-13T20:15:26Z",
+    "ac2d9cde88944116c7b2": "2026-12-13T20:15:26Z",
+    "f154c8ea4c488605154e": "2026-12-13T20:15:45Z",
+    "87ed3b419cdef2571815": "2026-12-13T20:15:45Z",
+    "86a94a135d924a3072b2": "2026-12-13T20:16:48Z",
+    "e2dc80077180448ab84e": "2026-12-13T20:17:42Z",
+    "f7a466f84d2be1abdb0a": "2026-12-13T20:18:32Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -612,22 +611,6 @@
       "parent_offset": 14805.0,
       "recording": false,
       "recorded": "2026-12-07T06:42:20Z"
-    },
-    "twitch-clip:RoundStrangeGoldfishKAPOW-Fnr21Z6k8WN4zQff": {
-      "key": "twitch-clip:RoundStrangeGoldfishKAPOW-Fnr21Z6k8WN4zQff",
-      "url": "https://clips.twitch.tv/RoundStrangeGoldfishKAPOW-Fnr21Z6k8WN4zQff",
-      "platform": "twitch-clip",
-      "title": "гайд на камеру",
-      "creator": "DinIceTea",
-      "duration": 60.0,
-      "views": 406,
-      "published": "2026-12-12T19:31:54Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2956843661",
-      "parent_offset": 3575.0,
-      "recording": false,
-      "recorded": "2026-12-12T19:31:42Z"
     },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -868,6 +851,26 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2952391742": {
+      "key": "twitch-vod:2952391742",
+      "url": "https://www.twitch.tv/videos/2952391742",
+      "platform": "twitch-vod",
+      "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
+      "creator": "Emiru",
+      "duration": 19500.0,
+      "views": 514573,
+      "published": "2026-12-07T23:09:06Z",
+      "rights": "unspecified",
+      "anchors": [
+        18467.0,
+        18340.0,
+        18571.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2953104888": {
       "key": "twitch-vod:2953104888",
       "url": "https://www.twitch.tv/videos/2953104888",
@@ -886,33 +889,19 @@
       "recording": false,
       "recorded": ""
     },
-    "youtube:R97EoVD1nr4": {
-      "key": "youtube:R97EoVD1nr4",
-      "url": "https://www.youtube.com/watch?v=R97EoVD1nr4",
-      "platform": "youtube",
-      "title": "GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary",
-      "creator": "MKIceAndFire",
-      "duration": 104381.0,
-      "views": 2148937,
-      "published": "2026-11-22T06:42:11Z",
+    "twitch-vod:2957058753": {
+      "key": "twitch-vod:2957058753",
+      "url": "https://www.twitch.tv/videos/2957058753",
+      "platform": "twitch-vod",
+      "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
+      "creator": "DarkViperAU",
+      "duration": 4871.0,
+      "views": 14804,
+      "published": "2026-12-12T22:23:46Z",
       "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:izXcd-bU72k": {
-      "key": "youtube:izXcd-bU72k",
-      "url": "https://www.youtube.com/watch?v=izXcd-bU72k",
-      "platform": "youtube",
-      "title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
-      "creator": "IShowSpeed",
-      "duration": 20702.0,
-      "views": 10462959,
-      "published": "2026-11-22T16:04:37Z",
-      "rights": "unspecified",
-      "anchors": [],
+      "anchors": [
+        4666.0
+      ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1037,23 +1026,6 @@
       "score": 87.5,
       "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
       "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "94cc8f0244e39cc44ec4",
-      "span": {
-        "source": "twitch-clip:RoundStrangeGoldfishKAPOW-Fnr21Z6k8WN4zQff",
-        "start": 29.5,
-        "end": 52.0
-      },
-      "theme": "discovery",
-      "hook": "The player crouches with a camera in front of a building before pausing to open the game's menu.",
-      "setup": "The player opens the pause menu displaying the Roman numeral VI and selects the map.",
-      "payoff": "The full-screen map of Vice City and surrounding regions is displayed, showing islands and district names.",
-      "evidence": "The pause menu clearly displays the VI logo and map interface showing Vice City and surrounding keys.",
-      "score": 86.5,
-      "fingerprint": "070d194d23a96107.161a9e9e9f9e3c3c.36250d126eaa0c39",
-      "gta_vi_evidence": "The menu with the 'VI' logo and the map showing 'Вайс-Сити' and 'Ки Ленто'.",
       "alternate_cuts": []
     },
     {
@@ -1193,23 +1165,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "e86f74b71f2795466c44",
-      "span": {
-        "source": "youtube:R97EoVD1nr4",
-        "start": 71.1,
-        "end": 83.9
-      },
-      "theme": "comedy",
-      "hook": "We were fighting over who was gonna drive.",
-      "setup": "A woman and a man in a cap are being questioned by police next to a car, arguing about who was driving.",
-      "payoff": "The man insults her driving by saying it is worse than his abuela's who has cataracts.",
-      "evidence": "Stranger: We were fighting over who was gonna drive. Cop: Really? We gotta run these plates. Stranger: Yeah, he wanted to drive, but he drives like a bitch, so... What? Worse than my abuela. And she has cataracts. That's enough. Oh, yeah? Well, you're pretty... mean! And also crazy.",
-      "score": 84.0,
-      "fingerprint": "0008080101213100.00808484060a0f08.10989c92736a6c00",
-      "gta_vi_evidence": "The scene displays recognized character models and dialogue from Grand Theft Auto VI cinematic leaks/trailers.",
-      "alternate_cuts": []
-    },
-    {
       "id": "c7edddb97f74a00e1488",
       "span": {
         "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -1241,6 +1196,23 @@
       "score": 83.33,
       "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "2683eb63b1e95a7631bf",
+      "span": {
+        "source": "twitch-vod:2957058753",
+        "start": 4641.0,
+        "end": 4653.0
+      },
+      "theme": "mission",
+      "hook": "Lucia drives the customized pink car toward the harbor edge while dialogue plays about the grand finale.",
+      "setup": "The player drives along the pier and approaches the water while the character says, 'You gonna drive? It's time for the grand finale, bitch!'.",
+      "payoff": "The car rolls off the edge into the water, and the gameplay cuts to Lucia swimming underwater near the harbor wall.",
+      "evidence": "Lucia drives the car off the harbor edge and swims in the water underneath.",
+      "score": 82.0,
+      "fingerprint": "a7694d7dc8e4f349.d2a4e5e4c000d088.80801951d818c080",
+      "gta_vi_evidence": "Grand Theft Auto VI mission dialogue and HUD showing Jason & Lucia map menu.",
       "alternate_cuts": []
     },
     {
@@ -1312,6 +1284,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "49cc7c85640d4abbae09",
+      "span": {
+        "source": "twitch-vod:2952391742",
+        "start": 18471.0,
+        "end": 18493.0
+      },
+      "theme": "mission",
+      "hook": "Jason tells the crew he is heading to the restroom.",
+      "setup": "Jason walks around the side of the house toward the designated actor's showers to clean up the boss.",
+      "payoff": "Jason enters the actor's showers door and encounters someone inside.",
+      "evidence": "Jason walks around the house following the director's instructions and enters the actor's showers door.",
+      "score": 78.0,
+      "fingerprint": "2960cceccc4a9391.0d4ce5d0da5acccc.8fdbddbdd743c3c3",
+      "gta_vi_evidence": "The cinematic sequence features Jason and Lucia alongside mission UI markers and subtitle dialogue specific to GTA VI.",
+      "alternate_cuts": []
+    },
+    {
       "id": "fefee9f201b5284a39eb",
       "span": {
         "source": "twitch-vod:2940322036",
@@ -1347,26 +1336,5 @@
     }
   ],
   "pending": [],
-  "sequences": [
-    {
-      "span": {
-        "source": "youtube:R97EoVD1nr4",
-        "start": 58681.0,
-        "end": 58993.0
-      },
-      "theme": "mission",
-      "story": "The sequence follows the characters touring a suburban house, examining its rooms and backyard amenities, before a sudden argument over real estate strategy escalates into a tense armed standoff in the backyard.",
-      "score": 94.0
-    },
-    {
-      "span": {
-        "source": "youtube:izXcd-bU72k",
-        "start": 14745.44,
-        "end": 15050.51
-      },
-      "theme": "discovery",
-      "story": "Lucia explores the beach, gets into multiple fist fights with NPCs, calls a taxi that refuses to skip travel due to a crime, and eventually takes a boat ride through the swamp.",
-      "score": 85.0
-    }
-  ]
+  "sequences": []
 }
