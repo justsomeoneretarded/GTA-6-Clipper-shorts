@@ -1,32 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T20:21:03Z",
+  "generated_at": "2026-12-14T23:11:06Z",
   "scanned": {
-    "95f583ca792b225efbcf": "2026-12-04T14:03:33Z",
-    "9b872cd672b8095f3cb1": "2026-12-04T14:03:33Z",
-    "21fec18fd3a287f3eb01": "2026-12-04T14:03:33Z",
-    "0122e82680d88c9f78f0": "2026-12-04T14:04:04Z",
-    "e3afec09eaef76489bde": "2026-12-04T14:04:04Z",
-    "3ff12827b873b5fc2c2a": "2026-12-04T14:04:04Z",
-    "000e1620ebd1ffe514ba": "2026-12-04T14:04:47Z",
-    "97959690aac966c4d422": "2026-12-04T14:05:20Z",
-    "b79dc23e3e48bd299962": "2026-12-04T14:05:20Z",
-    "871cd5fdec4ce1c09475": "2026-12-04T14:05:20Z",
-    "7405512047bb47e2bea2": "2026-12-04T14:06:21Z",
-    "47779c8748292c02c8d5": "2026-12-04T14:06:38Z",
-    "5cbf2d11438b1fc2cee9": "2026-12-04T14:06:49Z",
-    "2f84fd7608a4f3d67026": "2026-12-04T14:07:22Z",
-    "2b0eeb26e4ac4e3af8f3": "2026-12-04T14:07:40Z",
-    "d07f1aaa0587b15b5183": "2026-12-04T14:08:02Z",
-    "6da6c84e786cf8705e9d": "2026-12-04T14:08:16Z",
-    "47f12a31275825f17edb": "2026-12-04T14:08:25Z",
-    "c4685261e42f6694565e": "2026-12-04T14:08:37Z",
-    "ab4831019b53ba64490e": "2026-12-04T14:08:52Z",
-    "83122a7b5c2e422ba365": "2026-12-04T14:09:28Z",
-    "830dee04be0578bbeafe": "2026-12-04T14:09:39Z",
-    "4fb5755b7c35cfd77581": "2026-12-04T14:09:45Z",
-    "eda855ba55de9f9ba577": "2026-12-04T14:10:09Z",
-    "ed41882e75607c00a865": "2026-12-04T14:10:20Z",
     "0fce35ff4ffe57987f4a": "2026-12-05T00:00:04Z",
     "df1a6502e7ae10f775fa": "2026-12-05T00:00:04Z",
     "11624e3e5de170f21d59": "2026-12-05T00:00:04Z",
@@ -545,7 +520,55 @@
     "87ed3b419cdef2571815": "2026-12-13T20:15:45Z",
     "86a94a135d924a3072b2": "2026-12-13T20:16:48Z",
     "e2dc80077180448ab84e": "2026-12-13T20:17:42Z",
-    "f7a466f84d2be1abdb0a": "2026-12-13T20:18:32Z"
+    "f7a466f84d2be1abdb0a": "2026-12-13T20:18:32Z",
+    "005ecc6521084e08673d": "2026-12-14T23:00:26Z",
+    "7aefa849ad9182f4c9ac": "2026-12-14T23:00:26Z",
+    "69e7aa36a784a22f253a": "2026-12-14T23:00:26Z",
+    "245e7544a7bbdaab6e5d": "2026-12-14T23:00:48Z",
+    "9081e9701aeb982c10be": "2026-12-14T23:00:48Z",
+    "c92255a0d4d2e280c57c": "2026-12-14T23:00:48Z",
+    "10ccd5a319bb0a362234": "2026-12-14T23:01:15Z",
+    "69b26e89d5822ab64b6e": "2026-12-14T23:01:36Z",
+    "72deba37212ace571fb2": "2026-12-14T23:01:36Z",
+    "fe8c093a8360ca6edc57": "2026-12-14T23:01:36Z",
+    "3f593026df421f7bfd4b": "2026-12-14T23:01:48Z",
+    "80bb0ea8f79fc321251a": "2026-12-14T23:01:48Z",
+    "5705dbd21bce9a79344e": "2026-12-14T23:01:48Z",
+    "faf8e39414b016867d01": "2026-12-14T23:02:35Z",
+    "b0ff711aca29f5b19ea2": "2026-12-14T23:02:55Z",
+    "7ee2db5594500688ac09": "2026-12-14T23:02:55Z",
+    "d0dbd8307bf736270274": "2026-12-14T23:02:55Z",
+    "ccc7153468f914d98941": "2026-12-14T23:03:19Z",
+    "e7db0050551ed9063494": "2026-12-14T23:03:19Z",
+    "951c62905215d849a49f": "2026-12-14T23:03:19Z",
+    "b1db6c85f1317d89b580": "2026-12-14T23:03:45Z",
+    "a9aac9b2d97206e7dfed": "2026-12-14T23:04:06Z",
+    "a762f049b9bd334e94df": "2026-12-14T23:04:06Z",
+    "019de52d12858e339cb7": "2026-12-14T23:04:06Z",
+    "3d3d5ae9b198023e6194": "2026-12-14T23:04:22Z",
+    "5a68de023b31f2d14af0": "2026-12-14T23:04:22Z",
+    "f34fb7fe8b0b037e2821": "2026-12-14T23:04:22Z",
+    "accabbbad0118d0bb3cc": "2026-12-14T23:05:12Z",
+    "56414da83eff5bb52ae3": "2026-12-14T23:05:34Z",
+    "d6142f420a3567e1e08c": "2026-12-14T23:05:34Z",
+    "e48a97da21cb02a072c1": "2026-12-14T23:05:34Z",
+    "88f1905258598c6a19a9": "2026-12-14T23:06:02Z",
+    "961bcb76300e32331041": "2026-12-14T23:06:02Z",
+    "e1e99d4fc12fad20b855": "2026-12-14T23:06:02Z",
+    "c940d1881e08a37c5a45": "2026-12-14T23:06:35Z",
+    "5dac0313f61a75e0f52c": "2026-12-14T23:06:48Z",
+    "35d59706e71215808e66": "2026-12-14T23:06:48Z",
+    "2e19a404a850f1eb5153": "2026-12-14T23:06:48Z",
+    "0fe6cab6a4c470a83392": "2026-12-14T23:07:21Z",
+    "342e97f8bbb760e0bdd6": "2026-12-14T23:07:21Z",
+    "24394b90b4083bd7f4dd": "2026-12-14T23:07:21Z",
+    "eaa9719ca93ca06c5aae": "2026-12-14T23:07:46Z",
+    "231b4e6a102df93adfd8": "2026-12-14T23:08:05Z",
+    "ec041a43f5f9d110054c": "2026-12-14T23:08:05Z",
+    "c07d6eb9cdfe0008723b": "2026-12-14T23:08:05Z",
+    "bbdbcc86207e059d963c": "2026-12-14T23:08:26Z",
+    "38b60de103ec3ae0c22e": "2026-12-14T23:08:26Z",
+    "ccc7c04b7f665467173d": "2026-12-14T23:08:26Z"
   },
   "sources": {
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
@@ -851,26 +874,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2952391742": {
-      "key": "twitch-vod:2952391742",
-      "url": "https://www.twitch.tv/videos/2952391742",
-      "platform": "twitch-vod",
-      "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
-      "creator": "Emiru",
-      "duration": 19500.0,
-      "views": 514573,
-      "published": "2026-12-07T23:09:06Z",
-      "rights": "unspecified",
-      "anchors": [
-        18467.0,
-        18340.0,
-        18571.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2953104888": {
       "key": "twitch-vod:2953104888",
       "url": "https://www.twitch.tv/videos/2953104888",
@@ -878,29 +881,46 @@
       "title": "🦐 GTA 6 - MORE STRIPPERS! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
       "creator": "Shylily",
       "duration": 20311.0,
-      "views": 164079,
+      "views": 164305,
       "published": "2026-12-08T19:04:15Z",
       "rights": "unspecified",
+      "anchors": [],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2958167730": {
+      "key": "twitch-vod:2958167730",
+      "url": "https://www.twitch.tv/videos/2958167730",
+      "platform": "twitch-vod",
+      "title": "🌸Crashing all my cars🌸 New !Discord",
+      "creator": "Gingy",
+      "duration": 28300.0,
+      "views": 142066,
+      "published": "2026-12-14T00:45:17Z",
+      "rights": "unspecified",
       "anchors": [
-        10751.0
+        4675.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2957058753": {
-      "key": "twitch-vod:2957058753",
-      "url": "https://www.twitch.tv/videos/2957058753",
+    "twitch-vod:2958213987": {
+      "key": "twitch-vod:2958213987",
+      "url": "https://www.twitch.tv/videos/2958213987",
       "platform": "twitch-vod",
-      "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
-      "creator": "DarkViperAU",
-      "duration": 4871.0,
-      "views": 14804,
-      "published": "2026-12-12T22:23:46Z",
+      "title": "FINALLY PLAYING GTA VI AGAIN! DAY 3!",
+      "creator": "fuslie",
+      "duration": 20700.0,
+      "views": 84424,
+      "published": "2026-12-14T01:45:19Z",
       "rights": "unspecified",
       "anchors": [
-        4666.0
+        13794.0,
+        13398.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1046,6 +1066,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "6537acbe76f5d5c1c4e5",
+      "span": {
+        "source": "twitch-vod:2958213987",
+        "start": 13771.0,
+        "end": 13783.0
+      },
+      "theme": "chase",
+      "hook": "Lucia sprints down the pier under heavy gunfire while enemies shout.",
+      "setup": "Lucia is trying to escape to the water at the pier while being shot at.",
+      "payoff": "Lucia fails to climb back onto the dock in time and gets wasted.",
+      "evidence": "Lucia runs along the pier, dives into the water, climbs back up, but gets shot and killed as the wasted screen appears.",
+      "score": 85.75,
+      "fingerprint": "c8cdb5bb2f074747.c0c3c39799274fce.f3c9c3a607090f0f",
+      "gta_vi_evidence": "Lucia and Jason characters, pier setting, and 'wasted' screen.",
+      "alternate_cuts": []
+    },
+    {
       "id": "2ae2bd9f952eaac6f1be",
       "span": {
         "source": "twitch-vod:2949496936",
@@ -1078,6 +1115,40 @@
       "fingerprint": "1d1d5973f3f3ebeb.ded65646cece66e4.000c7bddcd2b2660",
       "gta_vi_evidence": "Grand Theft Auto VI pursuit gameplay showing Jason navigating stairs and alleyways with mission text.",
       "alternate_cuts": []
+    },
+    {
+      "id": "ea272dcd185f75fb9997",
+      "span": {
+        "source": "twitch-vod:2958167730",
+        "start": 4641.0,
+        "end": 4673.5
+      },
+      "theme": "mission",
+      "hook": "The player walks up to a pink sports car and initiates a carjacking sequence against a hungover driver.",
+      "setup": "The player opens the door and attempts to drag out the driver who is complaining about a bad hangover.",
+      "payoff": "The player struggles with the driver, yells about needing a hotdog, and finally throws the driver onto the pavement.",
+      "evidence": "The player interacts with the vehicle at 14.25 seconds, initiates a struggle prompt at 21.0 seconds, and dumps the driver onto the street at 43.25 seconds.",
+      "score": 84.0,
+      "fingerprint": "26c6862666a1c8d0.83899983f2c9d8c8.c313132723e1c8c8",
+      "gta_vi_evidence": "Vehicle branding reads 'Pfister Jason's Growler' on screen during the encounter.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-vod:2958167730",
+            "start": 4644.5,
+            "end": 4673.5
+          },
+          "theme": "comedy",
+          "hook": "Dialogue starts immediately as the hungover driver pleads for food while being pulled from the car.",
+          "setup": "The driver screams about being hungover and needing a hotdog while the player wrestles them out of the vehicle.",
+          "payoff": "The driver is successfully thrown onto the pavement and groans about the worst hangover ever.",
+          "evidence": "Dialogue begins at 20.5 seconds with 'Wait, wait... hangover!' and concludes when the driver lands on the ground at 46.25 seconds.",
+          "score": 82.0,
+          "fingerprint": "26c6862666a1c8d0.83899983f2c9d8c8.c313132723e1c8c8",
+          "gta_vi_evidence": "UI elements and car model 'Pfister Jason's Growler' confirm GTA VI.",
+          "alternate_cuts": []
+        }
+      ]
     },
     {
       "id": "101badfbc1f360ef0fee",
@@ -1199,23 +1270,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "2683eb63b1e95a7631bf",
-      "span": {
-        "source": "twitch-vod:2957058753",
-        "start": 4641.0,
-        "end": 4653.0
-      },
-      "theme": "mission",
-      "hook": "Lucia drives the customized pink car toward the harbor edge while dialogue plays about the grand finale.",
-      "setup": "The player drives along the pier and approaches the water while the character says, 'You gonna drive? It's time for the grand finale, bitch!'.",
-      "payoff": "The car rolls off the edge into the water, and the gameplay cuts to Lucia swimming underwater near the harbor wall.",
-      "evidence": "Lucia drives the car off the harbor edge and swims in the water underneath.",
-      "score": 82.0,
-      "fingerprint": "a7694d7dc8e4f349.d2a4e5e4c000d088.80801951d818c080",
-      "gta_vi_evidence": "Grand Theft Auto VI mission dialogue and HUD showing Jason & Lucia map menu.",
-      "alternate_cuts": []
-    },
-    {
       "id": "9f9fdb8405164d643294",
       "span": {
         "source": "twitch-vod:2940442678",
@@ -1281,23 +1335,6 @@
       "score": 80.5,
       "fingerprint": "1c4d8d8d959338b0.c4849496a6a67298.987466424a2a3a92",
       "gta_vi_evidence": "Confirmed GTA VI protagonist models Jason and Lucia interacting in an apartment.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "49cc7c85640d4abbae09",
-      "span": {
-        "source": "twitch-vod:2952391742",
-        "start": 18471.0,
-        "end": 18493.0
-      },
-      "theme": "mission",
-      "hook": "Jason tells the crew he is heading to the restroom.",
-      "setup": "Jason walks around the side of the house toward the designated actor's showers to clean up the boss.",
-      "payoff": "Jason enters the actor's showers door and encounters someone inside.",
-      "evidence": "Jason walks around the house following the director's instructions and enters the actor's showers door.",
-      "score": 78.0,
-      "fingerprint": "2960cceccc4a9391.0d4ce5d0da5acccc.8fdbddbdd743c3c3",
-      "gta_vi_evidence": "The cinematic sequence features Jason and Lucia alongside mission UI markers and subtitle dialogue specific to GTA VI.",
       "alternate_cuts": []
     },
     {
