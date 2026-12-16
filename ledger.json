@@ -323,11 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "bd62cca32b3b0eacb987",
-      "date": "2026-12-02T14:43:24Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The streamer holds up a phone displaying a message conversation with a warning icon, creating curiosity about the text content."
-    },
-    {
       "id": "5ca3499b7c3d2e09d9fe",
       "date": "2026-12-03T19:15:19Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded content rather than authentic Grand Theft Auto VI gameplay.",
@@ -606,6 +601,11 @@
           "end": 9852.0
         }
       ]
+    },
+    {
+      "id": "85530f9c4d0d572be3b3",
+      "date": "2026-12-16T16:36:33Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video lacks authentic GTA VI gameplay and presents uncertain fan-made or concept menu footage."
     }
   ]
 }
