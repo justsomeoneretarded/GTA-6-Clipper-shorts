@@ -1,47 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:40:20Z",
+  "generated_at": "2026-12-16T16:36:00Z",
   "scanned": {
-    "e440559df3cd45cf54a6": "2026-12-06T14:34:21Z",
-    "867558eb60df6dcd9c97": "2026-12-06T14:34:21Z",
-    "40eb3219b170b34dffc2": "2026-12-06T14:34:21Z",
-    "53a313fef1b5d1b4dd4f": "2026-12-06T14:34:35Z",
-    "16b36736c7acf80c3779": "2026-12-06T14:34:35Z",
-    "e9fd9881b9ab068c05e6": "2026-12-06T14:34:35Z",
-    "4b789558fed30bfa853f": "2026-12-06T14:35:24Z",
-    "24a6f059181fba62c4de": "2026-12-06T14:35:39Z",
-    "62a0cae3e564e6b6fd7b": "2026-12-06T14:35:39Z",
-    "393155f52f16296b625f": "2026-12-06T14:35:39Z",
-    "31f0ba31e354c23822cb": "2026-12-06T14:36:05Z",
-    "a86b053292d01a888f23": "2026-12-06T14:36:05Z",
-    "f1da8b7913478234f4ce": "2026-12-06T14:36:05Z",
-    "dde06866892ce6cdbe94": "2026-12-06T14:36:33Z",
-    "5b4c056744b4827d6620": "2026-12-06T14:37:05Z",
-    "efe027a204e5ac5864db": "2026-12-06T14:37:05Z",
-    "899a99451eb887a06570": "2026-12-06T14:37:05Z",
-    "c860f45fdbbf0e84f00a": "2026-12-06T14:37:31Z",
-    "71adf0d4694615c628db": "2026-12-06T14:37:31Z",
-    "e72946454bc03d2ab884": "2026-12-06T14:37:31Z",
-    "f7749c14e85ade26e66f": "2026-12-06T14:38:00Z",
-    "f6d822df32ed65d11a5e": "2026-12-06T14:38:23Z",
-    "4bdcfc806b6a5fe0ad48": "2026-12-06T14:38:23Z",
-    "68d586228217676f8055": "2026-12-06T14:38:23Z",
-    "07d6d606c7b43a94904a": "2026-12-06T14:38:35Z",
-    "91dd266c90912fb6e1af": "2026-12-06T14:38:35Z",
-    "59033437b9e7888e93b6": "2026-12-06T14:38:35Z",
-    "051a6d2dfa34733bb184": "2026-12-06T14:39:02Z",
-    "76808efc05816dc6c671": "2026-12-06T14:39:33Z",
-    "5ab158432252fba448a8": "2026-12-06T14:39:33Z",
-    "31a1e84ae50f73e3d1bf": "2026-12-06T14:39:33Z",
-    "c887ce0dbbb301f660c2": "2026-12-06T14:39:57Z",
-    "d2798f1b8f1d8d772e28": "2026-12-06T14:39:57Z",
-    "9276115e8e066794092d": "2026-12-06T14:39:57Z",
-    "7154f2d5ba3618e58c2e": "2026-12-06T14:40:51Z",
-    "f5255e3c2a008f9d796f": "2026-12-06T14:41:03Z",
-    "baeb0f04f14ddd994ad1": "2026-12-06T14:41:55Z",
-    "5ccb2a81a4271e6bc719": "2026-12-06T14:42:19Z",
-    "dbe76f905f6f06a50aad": "2026-12-06T14:42:50Z",
-    "e38afe4ae2d4ff13f778": "2026-12-06T14:43:41Z",
     "a1b8f7ade6477f104f14": "2026-12-06T23:30:17Z",
     "bb5ad3f6d456effedd48": "2026-12-06T23:30:17Z",
     "edba8bd26a2878438482": "2026-12-06T23:30:17Z",
@@ -481,7 +441,40 @@
     "e06df4d3cefb130afab5": "2026-12-16T01:36:58Z",
     "e1c59be3b915a55b8794": "2026-12-16T01:36:58Z",
     "fecb4b5e58b2d4681967": "2026-12-16T01:36:58Z",
-    "d31446855f6c4b773e0d": "2026-12-16T01:38:04Z"
+    "d31446855f6c4b773e0d": "2026-12-16T01:38:04Z",
+    "275495743256471891bd": "2026-12-16T16:11:15Z",
+    "f603162fa3fe8810c702": "2026-12-16T16:11:15Z",
+    "372be0fa6b447700b50b": "2026-12-16T16:11:15Z",
+    "6c8d8c459fcf60909b38": "2026-12-16T16:12:22Z",
+    "c530d235a6108164cf34": "2026-12-16T16:12:22Z",
+    "d90e6ccb1bd79699e4b2": "2026-12-16T16:12:22Z",
+    "7d6fd22a7ebeffce8f60": "2026-12-16T16:13:11Z",
+    "89a73cf5a292f62dfbd4": "2026-12-16T16:13:42Z",
+    "18421a09a4eec569b841": "2026-12-16T16:13:42Z",
+    "61526a28f3431eb95c93": "2026-12-16T16:13:42Z",
+    "4c496da14bfe131d611e": "2026-12-16T16:14:13Z",
+    "d13d9294d9e156176d3f": "2026-12-16T16:14:13Z",
+    "fad883a2d89b2f590662": "2026-12-16T16:14:13Z",
+    "67f76925bfe7a83d4ae8": "2026-12-16T16:14:43Z",
+    "36e750668b019bd3eb87": "2026-12-16T16:15:04Z",
+    "a0f86ac300b348d67755": "2026-12-16T16:15:04Z",
+    "9ae7bfa631ab686e43f2": "2026-12-16T16:15:04Z",
+    "23c90fb30fbf20a2a64c": "2026-12-16T16:15:30Z",
+    "b4fd80eb75d72bf5a61f": "2026-12-16T16:15:30Z",
+    "c8a4610ba72ed7af4567": "2026-12-16T16:15:30Z",
+    "526277943e58ca53ecfa": "2026-12-16T16:16:19Z",
+    "cdcc7a1b51f854f115f3": "2026-12-16T16:16:52Z",
+    "b294e659d87e19334ad8": "2026-12-16T16:16:52Z",
+    "67e6bbc0af6cb4b69800": "2026-12-16T16:16:52Z",
+    "b4fd7a5d69a70354c2a0": "2026-12-16T16:17:20Z",
+    "95655b7887025a572d2a": "2026-12-16T16:17:20Z",
+    "194584ea13f68a96ba40": "2026-12-16T16:17:20Z",
+    "3466b2d5888c9ce9a4c1": "2026-12-16T16:18:21Z",
+    "58d595f6786ae5db1d9c": "2026-12-16T16:18:55Z",
+    "5eb271dc66cb69b84841": "2026-12-16T16:18:55Z",
+    "ce732a67ea2696be9559": "2026-12-16T16:18:55Z",
+    "24d1a412d905f931b5f8": "2026-12-16T16:19:23Z",
+    "655bb3f3191f8f0fb821": "2026-12-16T16:20:03Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -595,22 +588,6 @@
       "parent_offset": 51500.0,
       "recording": false,
       "recorded": "2026-11-26T15:39:55Z"
-    },
-    "twitch-vod:2940322036": {
-      "key": "twitch-vod:2940322036",
-      "url": "https://www.twitch.tv/videos/2940322036",
-      "platform": "twitch-vod",
-      "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH... *ALMOST DONE*🔴",
-      "creator": "ohnePixel",
-      "duration": 25110.0,
-      "views": 897141,
-      "published": "2026-11-25T13:36:43Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2940442678": {
       "key": "twitch-vod:2940442678",
@@ -819,36 +796,20 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2958213987": {
-      "key": "twitch-vod:2958213987",
-      "url": "https://www.twitch.tv/videos/2958213987",
+    "twitch-vod:2959392778": {
+      "key": "twitch-vod:2959392778",
+      "url": "https://www.twitch.tv/videos/2959392778",
       "platform": "twitch-vod",
-      "title": "FINALLY PLAYING GTA VI AGAIN! DAY 3!",
-      "creator": "fuslie",
-      "duration": 20700.0,
-      "views": 85135,
-      "published": "2026-12-14T01:45:19Z",
+      "title": "🚨 ON TERMINE LE JEU AUJOURD'HUI ? 🚨",
+      "creator": "Hctuan",
+      "duration": 40579.0,
+      "views": 52382,
+      "published": "2026-12-15T12:15:54Z",
       "rights": "unspecified",
       "anchors": [
-        7333.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2958962101": {
-      "key": "twitch-vod:2958962101",
-      "url": "https://www.twitch.tv/videos/2958962101",
-      "platform": "twitch-vod",
-      "title": "FIRST TIME ON GTA 6 !! FINALLY !!!",
-      "creator": "PrimatePaige",
-      "duration": 21210.0,
-      "views": 32594,
-      "published": "2026-12-14T23:04:11Z",
-      "rights": "unspecified",
-      "anchors": [
-        9864.0
+        21325.0,
+        21168.0,
+        25354.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -909,23 +870,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "795a0f06394adb6fba0e",
-      "span": {
-        "source": "twitch-vod:2940322036",
-        "start": 11549.0,
-        "end": 11561.5
-      },
-      "theme": "chase",
-      "hook": "Lucia walks up to door 201 and opens it to reveal a surprise confrontation.",
-      "setup": "Jason and Lucia discover suspects inside an apartment unit and confront them.",
-      "payoff": "Jason shouts and gives chase down the stairs after the fleeing suspect.",
-      "evidence": "Lucia opens door 201, a fight breaks out, and Jason pursues the escaping suspect down the stairwell.",
-      "score": 88.0,
-      "fingerprint": "0121010101416060.e1736b6b6bea6840.74767c7870642060",
-      "gta_vi_evidence": "Jason and Lucia pursue suspects across apartment rooms and stairwells in high-fidelity gameplay matching Grand Theft Auto VI leaks.",
-      "alternate_cuts": []
-    },
-    {
       "id": "8e87f35ff626367eae81",
       "span": {
         "source": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
@@ -958,23 +902,6 @@
           "alternate_cuts": []
         }
       ]
-    },
-    {
-      "id": "41fa9e7f29ac602d9e1a",
-      "span": {
-        "source": "twitch-vod:2958213987",
-        "start": 7301.0,
-        "end": 7313.0
-      },
-      "theme": "chase",
-      "hook": "Jason prepares to jump onto the moving enemy airboat during a swamp chase.",
-      "setup": "The player maneuvers alongside an enemy airboat while dialogue urges Jason to jump.",
-      "payoff": "Jason leaps onto the enemy airboat and grabs the driver.",
-      "evidence": "Jason leaps from one airboat to another and begins wrestling the driver.",
-      "score": 87.5,
-      "fingerprint": "d323071f1f373474.ff373f2fd797d7cc.c0000a1ab66464cc",
-      "gta_vi_evidence": "Jason jumps onto the enemy airboat and confronts the driver in the swamp.",
-      "alternate_cuts": []
     },
     {
       "id": "828863f7d2616d354d07",
@@ -1028,37 +955,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "be8ed0c9d10b9aab2c73",
+      "id": "01b78d1a746b4a9e9965",
       "span": {
-        "source": "twitch-vod:2940322036",
-        "start": 11561.0,
-        "end": 11575.0
+        "source": "twitch-vod:2959392778",
+        "start": 21386.75,
+        "end": 21397.5
       },
-      "theme": "chase",
-      "hook": "Jason gives chase down the staircase after a thief.",
-      "setup": "Jason runs down the stairs pursuing a masked suspect who just robbed their apartment.",
-      "payoff": "Jason bursts out into the street level and continues pursuing the target past construction barriers.",
-      "evidence": "Jason sprints down apartment stairs and exits into the alleyway.",
-      "score": 85.67,
-      "fingerprint": "1d1d5973f3f3ebeb.ded65646cece66e4.000c7bddcd2b2660",
-      "gta_vi_evidence": "Grand Theft Auto VI pursuit gameplay showing Jason navigating stairs and alleyways with mission text.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "286d66864432a2df6a75",
-      "span": {
-        "source": "twitch-vod:2958962101",
-        "start": 9809.0,
-        "end": 9852.0
-      },
-      "theme": "mission",
-      "hook": "Jason is fixing the sink under the cabinet when Mandy walks into the kitchen.",
-      "setup": "Jason works on the pipes with a wrench while Mandy stands nearby looking at her phone.",
-      "payoff": "Jason accidentally hits a pipe button, water sprays out, and Mandy laughs.",
-      "evidence": "Jason is working under the sink, water sprays out, and Mandy walks away laughing.",
+      "theme": "comedy",
+      "hook": "The streamer holds his head in despair while looking at the map.",
+      "setup": "The streamer opens the map after reviewing a past incident.",
+      "payoff": "He panics upon realizing his loot bag marker is located across the map.",
+      "evidence": "The map interface shows the cursor zooming out and moving across Vice-Dale County while the streamer panics.",
       "score": 84.0,
-      "fingerprint": "cb6c4c8c0c0f4d0d.c14c4c8c0d0d8d96.fe3e3bf3f2f6e6e6",
-      "gta_vi_evidence": "Jason and Mandy dialogue about Snapmatic and in-game mechanics confirm GTA VI gameplay.",
+      "fingerprint": "07282c0e0d6f1e7e.07282c0e0d6f1e7e.07282c0e0d6f1e7e",
+      "gta_vi_evidence": "Map view with Leonida, Vice-Dale County, and menu tabs for Jason and Lucia.",
       "alternate_cuts": []
     },
     {
@@ -1264,40 +1174,6 @@
       "fingerprint": "e2c34b4acac6d6c6.98d87866f2f17675.f0e263cbe7edcdcd",
       "gta_vi_evidence": "Lucia and Jason appear in the cutscene dialogue sequence.",
       "alternate_cuts": []
-    },
-    {
-      "id": "fefee9f201b5284a39eb",
-      "span": {
-        "source": "twitch-vod:2940322036",
-        "start": 11688.5,
-        "end": 11701.0
-      },
-      "theme": "mission",
-      "hook": "Jason asks about the drive inside his apartment.",
-      "setup": "Jason kneels down to open the black case from the duffel bag.",
-      "payoff": "Jason tells Lucia on the phone that the hard drive and statue are still here.",
-      "evidence": "Jason speaks into his phone while kneeling beside the open case.",
-      "score": 77.5,
-      "fingerprint": "0038280c0c0c1c38.0151111136123238.4068642726247040",
-      "gta_vi_evidence": "The character and environment match Grand Theft Auto VI leaked footage.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2940322036",
-            "start": 11684.0,
-            "end": 11697.5
-          },
-          "theme": "mission",
-          "hook": "Jason returns to his apartment on the phone.",
-          "setup": "Jason asks about the drive after checking the bag.",
-          "payoff": "Jason opens the small black case to inspect its contents.",
-          "evidence": "Jason opens a hard drive case on the tiled floor.",
-          "score": 77.5,
-          "fingerprint": "0038280c0c0c1c38.0151111136123238.4068642726247040",
-          "gta_vi_evidence": "Gameplay and dialogue match known Grand Theft Auto VI developer leaks.",
-          "alternate_cuts": []
-        }
-      ]
     }
   ],
   "pending": [],
