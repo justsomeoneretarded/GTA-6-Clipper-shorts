@@ -305,21 +305,23 @@
         "c20222434a424262.c38393d3535353e3.f87d3d3d6d7f666c"
       ],
       "date": "2026-12-09T19:29:49Z"
+    },
+    {
+      "id": "731e8e6339854c582469",
+      "ranges": [
+        {
+          "source": "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg",
+          "start": 0.0,
+          "end": 14.5
+        }
+      ],
+      "fingerprints": [
+        "e2c34b4acac6d6c6.98d87866f2f17675.f0e263cbe7edcdcd"
+      ],
+      "date": "2026-12-16T01:43:28Z"
     }
   ],
   "rejected": [
-    {
-      "id": "6f8160086c700f1fc011",
-      "date": "2026-12-01T08:15:46Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded gameplay instead of Grand Theft Auto VI, failing the core scope requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2945432770",
-          "start": 9299.667,
-          "end": 9313.337
-        }
-      ]
-    },
     {
       "id": "bd62cca32b3b0eacb987",
       "date": "2026-12-02T14:43:24Z",
@@ -578,6 +580,30 @@
           "source": "twitch-vod:2958167730",
           "start": 4641.0,
           "end": 4673.5
+        }
+      ]
+    },
+    {
+      "id": "45ac8890dad209f27962",
+      "date": "2026-12-16T01:41:04Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip uses fan-made or modded content resembling GTA V instead of official Grand Theft Auto VI gameplay, which does not meet the strict verification requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2958213987",
+          "start": 7301.0,
+          "end": 7313.0
+        }
+      ]
+    },
+    {
+      "id": "9d2847ef0a5dfc6f71a5",
+      "date": "2026-12-16T01:42:43Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded or fan-made non-official gameplay rather than authentic GTA VI content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2958962101",
+          "start": 9809.0,
+          "end": 9852.0
         }
       ]
     }
