@@ -647,6 +647,30 @@
           "end": 19778.0
         }
       ]
+    },
+    {
+      "id": "efebb9e8d6a6253e002d",
+      "date": "2026-12-17T11:58:46Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded roleplay footage rather than authentic GTA VI gameplay, making it fail the scope requirements.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2960175772",
+          "start": 8350.0,
+          "end": 8363.0
+        }
+      ]
+    },
+    {
+      "id": "e364bc1999573a27539c",
+      "date": "2026-12-17T11:59:53Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded GTA V content rather than official GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2959866706",
+          "start": 8377.0,
+          "end": 8406.33
+        }
+      ]
     }
   ]
 }
