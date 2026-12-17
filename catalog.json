@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T23:43:06Z",
+  "generated_at": "2026-12-17T11:58:08Z",
   "scanned": {
-    "a1b8f7ade6477f104f14": "2026-12-06T23:30:17Z",
-    "bb5ad3f6d456effedd48": "2026-12-06T23:30:17Z",
-    "edba8bd26a2878438482": "2026-12-06T23:30:17Z",
-    "34e28b69099b500bbdb3": "2026-12-06T23:30:33Z",
-    "94b48e63d5c9d7b38e51": "2026-12-06T23:30:33Z",
-    "2d3769108572baa3b9ea": "2026-12-06T23:30:33Z",
-    "07f6b2865f1a0892ae19": "2026-12-06T23:31:15Z",
-    "2abd609d7f3079d51f13": "2026-12-06T23:31:35Z",
-    "810e351125c4231097a0": "2026-12-06T23:31:35Z",
-    "42dd5777399d512c1c7c": "2026-12-06T23:31:35Z",
-    "69ac01ed43506463849d": "2026-12-06T23:31:56Z",
-    "6bbf337c7eafc4dab84d": "2026-12-06T23:31:56Z",
-    "fd6d4895c3c4a6024f5a": "2026-12-06T23:31:56Z",
-    "a885784374887d715795": "2026-12-06T23:32:25Z",
-    "933a0a811465082aca92": "2026-12-06T23:32:46Z",
-    "b1eb128cd0fdfb228c80": "2026-12-06T23:32:46Z",
-    "3cd9251d3ed0a7a3308c": "2026-12-06T23:32:46Z",
-    "7340c3e856cf35be73b7": "2026-12-06T23:33:27Z",
-    "407b1eff70c09ab4abed": "2026-12-06T23:33:27Z",
-    "242c784b5179c1d62a86": "2026-12-06T23:33:27Z",
-    "52002f84b04af9f31650": "2026-12-06T23:33:48Z",
-    "dec378fa5701b20a0226": "2026-12-06T23:34:11Z",
-    "363dd46158daf8000637": "2026-12-06T23:34:11Z",
-    "f9202dc99591c28612c0": "2026-12-06T23:34:11Z",
-    "b9bca8b5c93c2b3c5e56": "2026-12-06T23:34:47Z",
-    "5d864c4bc37559827832": "2026-12-06T23:34:47Z",
-    "af40c7d23bd5540a8f61": "2026-12-06T23:34:47Z",
-    "9a213dc0b099631d0cfd": "2026-12-06T23:35:13Z",
-    "181683bdc0f48988a1b4": "2026-12-06T23:35:20Z",
-    "89db7ed6846ba4c5aa7f": "2026-12-06T23:35:47Z",
-    "5479cd1e37834f7bab13": "2026-12-06T23:36:08Z",
-    "d6979728c38920c47daa": "2026-12-06T23:36:55Z",
-    "4b2c8575e7370a6655a3": "2026-12-06T23:38:26Z",
-    "82b43ca6fbe160690014": "2026-12-06T23:38:49Z",
-    "036f559434f3d4860840": "2026-12-06T23:39:13Z",
-    "7fab1e4d10d30966388c": "2026-12-06T23:39:38Z",
     "e08bce975dee3ca1608b": "2026-12-07T17:19:30Z",
     "9b1d3b20701cb6636d51": "2026-12-07T17:19:30Z",
     "b5e20330da6391782a2c": "2026-12-07T17:19:30Z",
@@ -519,7 +483,40 @@
     "1fc55e1e553297c64f4b": "2026-12-16T23:39:04Z",
     "771c2c7e5bc0ad933054": "2026-12-16T23:39:21Z",
     "0073c561bee74abf78c1": "2026-12-16T23:39:21Z",
-    "74bb830411fab6fd664b": "2026-12-16T23:39:54Z"
+    "74bb830411fab6fd664b": "2026-12-16T23:39:54Z",
+    "9b4db56d3623cb7d3e86": "2026-12-17T11:49:31Z",
+    "16e9a2c19b4a3b9c3a6e": "2026-12-17T11:49:31Z",
+    "f27b35b2a038834fd838": "2026-12-17T11:49:31Z",
+    "082d19b143d715949ea9": "2026-12-17T11:49:53Z",
+    "a7717e2a2c50cd827d61": "2026-12-17T11:49:53Z",
+    "bde6652993b81ec45bab": "2026-12-17T11:49:53Z",
+    "c49d8c9eea0cfa1cd135": "2026-12-17T11:50:37Z",
+    "c6923822d87307978276": "2026-12-17T11:50:58Z",
+    "312ccead9b1807709613": "2026-12-17T11:50:58Z",
+    "060f0553c39f6f38ea47": "2026-12-17T11:50:58Z",
+    "bfeb6093291f84bd1086": "2026-12-17T11:51:15Z",
+    "bbedc0b19d85018883ab": "2026-12-17T11:51:15Z",
+    "1c66c7389a2236d58b2d": "2026-12-17T11:51:15Z",
+    "6aa3d14a18a61abaf69d": "2026-12-17T11:51:47Z",
+    "f5800a50897ea97337ed": "2026-12-17T11:52:13Z",
+    "a4f4051bd549d4dc0f02": "2026-12-17T11:52:13Z",
+    "c6019c8420278983e1ee": "2026-12-17T11:52:13Z",
+    "47df00164dd0f1dcb1a4": "2026-12-17T11:52:45Z",
+    "3378b4e07ef0acc777a8": "2026-12-17T11:52:45Z",
+    "3b49652b13ee101a6de2": "2026-12-17T11:52:45Z",
+    "fab791802db02e7c68de": "2026-12-17T11:53:32Z",
+    "4cef4d95276fe3c5de45": "2026-12-17T11:53:57Z",
+    "16778d4573857e5a65f1": "2026-12-17T11:53:57Z",
+    "70f01a69277746ee18fc": "2026-12-17T11:53:57Z",
+    "527b5bf8b532a3abf655": "2026-12-17T11:54:52Z",
+    "c5cb24769175a109d88c": "2026-12-17T11:55:00Z",
+    "a9fc04db0a781fe3b877": "2026-12-17T11:55:09Z",
+    "19002aed8fe4f0bad7fb": "2026-12-17T11:55:36Z",
+    "1bb3107abf3a392e445e": "2026-12-17T11:55:52Z",
+    "376428872cd5b20f45c2": "2026-12-17T11:56:05Z",
+    "bad361f15cece0ee2b3c": "2026-12-17T11:56:16Z",
+    "70e3b53783b80215837a": "2026-12-17T11:56:24Z",
+    "d00266fc6547fceefe33": "2026-12-17T11:56:31Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -634,21 +631,21 @@
       "recording": false,
       "recorded": "2026-11-26T15:39:55Z"
     },
-    "twitch-vod:2941175629": {
-      "key": "twitch-vod:2941175629",
-      "url": "https://www.twitch.tv/videos/2941175629",
-      "platform": "twitch-vod",
-      "title": "☀️🌴[60FPS] GTA VI playthrough part 8 of ♾️? 🌴 ☀️ No main story rush! PROFESSIONAL RUN",
-      "creator": "Loya",
-      "duration": 33260.0,
-      "views": 97359,
-      "published": "2026-11-26T08:41:27Z",
+    "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW": {
+      "key": "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
+      "url": "https://clips.twitch.tv/VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
+      "platform": "twitch-clip",
+      "title": "Scooter dash to the metro",
+      "creator": "lunity",
+      "duration": 57.0,
+      "views": 52,
+      "published": "2026-12-16T11:42:51Z",
       "rights": "unspecified",
       "anchors": [],
-      "parent": "",
-      "parent_offset": null,
+      "parent": "twitch-vod:2960175772",
+      "parent_offset": 8350.0,
       "recording": false,
-      "recorded": ""
+      "recorded": "2026-12-16T09:24:48Z"
     },
     "twitch-vod:2941322278": {
       "key": "twitch-vod:2941322278",
@@ -825,57 +822,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2959628773": {
-      "key": "twitch-vod:2959628773",
-      "url": "https://www.twitch.tv/videos/2959628773",
+    "twitch-vod:2959866706": {
+      "key": "twitch-vod:2959866706",
+      "url": "https://www.twitch.tv/videos/2959866706",
       "platform": "twitch-vod",
-      "title": "I AM HOME :D ❄️⛄ HANGING -> REACTS -> SILVER PALACE -> GTA VI -> POE2 ❄️⛄ VARIETY GAMER HOLY MOLY ❄️⛄ IT'S ALMOST CHRISTMAS ❄️⛄ @EMIRU247",
-      "creator": "Emiru",
-      "duration": 31371.0,
-      "views": 961654,
-      "published": "2026-12-15T18:21:14Z",
+      "title": "GTA VI JOURNEY CONTINUES! THEN VALO IN HOUSE AT 6PM PT",
+      "creator": "fuslie",
+      "duration": 22070.0,
+      "views": 83192,
+      "published": "2026-12-15T23:16:13Z",
       "rights": "unspecified",
       "anchors": [
-        19813.0,
-        21811.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2959823737": {
-      "key": "twitch-vod:2959823737",
-      "url": "https://www.twitch.tv/videos/2959823737",
-      "platform": "twitch-vod",
-      "title": "Obtaining the best 10 cars to register in GTA 6",
-      "creator": "DarkViperAU",
-      "duration": 16962.0,
-      "views": 27274,
-      "published": "2026-12-15T22:21:28Z",
-      "rights": "unspecified",
-      "anchors": [
-        13302.0,
-        15689.0,
-        6502.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2960124053": {
-      "key": "twitch-vod:2960124053",
-      "url": "https://www.twitch.tv/videos/2960124053",
-      "platform": "twitch-vod",
-      "title": "GRAND THEFT AUTO 6: FIRST TIME PLAYTHROUGH PART 26! (CHAPTER 4 ENDING MISSION!!!! MADNESS / MY WIFI CUT OUT WE'RE BACK TOMORROW AT 9PM PST!)",
-      "creator": "twaimzzz",
-      "duration": 7184.0,
-      "views": 11124,
-      "published": "2026-12-16T05:00:28Z",
-      "rights": "unspecified",
-      "anchors": [
-        2469.0
+        8432.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -970,23 +928,6 @@
       ]
     },
     {
-      "id": "37e98fb83c8025b3bc61",
-      "span": {
-        "source": "twitch-vod:2959823737",
-        "start": 15772.0,
-        "end": 15782.5
-      },
-      "theme": "discovery",
-      "hook": "A menu opens to reveal the full Leonida world map in detail.",
-      "setup": "The player opens the VI menu and accesses the map screen.",
-      "payoff": "The map zooms out to show Leonida counties, Vice City, and protagonist tabs for Jason & Lucia.",
-      "evidence": "The interface shows 'Jason & Lucia' at the top and the map of Leonida.",
-      "score": 87.5,
-      "fingerprint": "8e0f2726252f4e16.16373333733b3c3d.072b0b18181b4bcb",
-      "gta_vi_evidence": "Tabs for Jason & Lucia and the Leonida regional map are visible in the VI menu.",
-      "alternate_cuts": []
-    },
-    {
       "id": "828863f7d2616d354d07",
       "span": {
         "source": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
@@ -1038,20 +979,37 @@
       "alternate_cuts": []
     },
     {
-      "id": "ba29b6b94ae8db045a12",
+      "id": "f3d0b5f113ea9595faf8",
       "span": {
-        "source": "twitch-vod:2960124053",
-        "start": 2413.75,
-        "end": 2426.5
+        "source": "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
+        "start": 0.0,
+        "end": 13.0
+      },
+      "theme": "comedy",
+      "hook": "Lucia rides a mobility scooter on the sidewalk while Raul shouts.",
+      "setup": "Raul says, 'Hurry your ass up,' and Karim asks, 'Found her, she's on a... wheelchair, scooter thing?'",
+      "payoff": "Raul asks, 'How fast that thing go, huh? Two miles an hour?'",
+      "evidence": "Lucia is seen driving a red mobility scooter along the sidewalk past pedestrians and traffic while characters talk over comms.",
+      "score": 85.25,
+      "fingerprint": "f47cf4c5ced6f7f3.3919fc991c3557f7.db9a8c2dfdd971f1",
+      "gta_vi_evidence": "The character models, voice lines from Lucia, Raul, and Karim, and the Vice City environment confirm GTA VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "62566bed73f1dfc94969",
+      "span": {
+        "source": "twitch-vod:2959866706",
+        "start": 8377.0,
+        "end": 8406.33
       },
       "theme": "mission",
-      "hook": "Lucia instructs Jason to help grab bags of marked bills during a bank vault robbery.",
-      "setup": "Lucia walks out of the vault with bags and tells Jason to take some of them.",
-      "payoff": "Lucia collects stacked marked bills inside the vault while alarms and police backup prompts appear.",
-      "evidence": "Lucia is seen picking up marked bills inside a bank vault as security alerts trigger.",
-      "score": 85.17,
-      "fingerprint": "595959795b5b2b78.292929383c34b1a9.2929399995959961",
-      "gta_vi_evidence": "Onscreen character dialogue and UI prompts featuring Lucia and Jason confirm Grand Theft Auto VI gameplay.",
+      "hook": "Lucia approaches a tow truck driver operating near a residential house.",
+      "setup": "Lucia talks to the tow truck driver and then starts a fistfight before opening her weapon wheel.",
+      "payoff": "Lucia equips a heavy pistol and shoots the tow truck driver until he collapses to the ground.",
+      "evidence": "Lucia walks up to the tow truck driver, punches him, opens the weapon wheel to select the heavy pistol, shoots him multiple times, and leaves him lying unconscious on the ground.",
+      "score": 84.0,
+      "fingerprint": "87b787c7c70d4bc9.74ecac94979ad9d2.cad9d49b1f17d7f3",
+      "gta_vi_evidence": "Lucia's character model, interaction prompts such as DEFUSE and WARN, and weapon selection HUD confirm GTA VI gameplay.",
       "alternate_cuts": []
     },
     {
@@ -1174,40 +1132,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "67e5e29e22705a49147c",
-      "span": {
-        "source": "twitch-vod:2959823737",
-        "start": 15630.0,
-        "end": 15648.0
-      },
-      "theme": "discovery",
-      "hook": "The player runs up to a parked Corvette and tries to break in, but it is locked.",
-      "setup": "The player tries to steal several different parked high-end vehicles in a row, finding that none of them can be entered.",
-      "payoff": "The player exclaims that all the cars are fucking inaccessible, highlighting a frustrating vehicle restriction.",
-      "evidence": "The player attempts to break into a black Corvette and a purple supercar, getting prompts to clone key or break in, but fails to enter either.",
-      "score": 82.83,
-      "fingerprint": "b7ddfdf1f9f0f8df.c8ccf79b98edeece.dccdc5889cf0ece4",
-      "gta_vi_evidence": "The radio station UI displays Lucia's Caracara 4x4 when entering the truck.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "9b53328db0cbf1b54182",
-      "span": {
-        "source": "twitch-vod:2959628773",
-        "start": 19758.0,
-        "end": 19778.0
-      },
-      "theme": "mission",
-      "hook": "Streamer wipes tears from her face while controlling characters in a hotel hallway.",
-      "setup": "Jason and Lucia walk down the hotel corridor toward suite 701.",
-      "payoff": "The streamer visibly breaks down in tears while managing the gameplay.",
-      "evidence": "Emiru cries on camera while playing Grand Theft Auto VI in-game characters walk down the hallway.",
-      "score": 80.5,
-      "fingerprint": "8169e8dadb598826.8949e358d8569793.9949e1d8d8569793",
-      "gta_vi_evidence": "Jason and Lucia walking through hotel hallways with objective prompt 'Go to suite 701'.",
-      "alternate_cuts": []
-    },
-    {
       "id": "865434ba63379977d157",
       "span": {
         "source": "twitch-vod:2949040551",
@@ -1222,23 +1146,6 @@
       "score": 80.5,
       "fingerprint": "c843034363636363.c098cfde4e4e787c.f72434385a796968",
       "gta_vi_evidence": "Confirmed Grand Theft Auto VI bar scene featuring NPC crowd reactions and stage lighting authentic to the leak.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "767ad6c649459ee172b0",
-      "span": {
-        "source": "twitch-vod:2941175629",
-        "start": 205.0,
-        "end": 223.0
-      },
-      "theme": "mission",
-      "hook": "Jason hurries up the stairs and enters apartment 201.",
-      "setup": "Jason walks through the apartment hallway toward the kitchen.",
-      "payoff": "Jason approaches Lucia by the window and they share a kiss.",
-      "evidence": "Jason walks into apartment 201, finds Lucia standing by the window on her phone, and kisses her.",
-      "score": 80.5,
-      "fingerprint": "060606040c0784c4.5e4f0c4c5ccd0820.cc4d5c7474656666",
-      "gta_vi_evidence": "Jason walks through VC Heights Apartments, enters apartment 201, approaches Lucia, and kisses her.",
       "alternate_cuts": []
     },
     {
