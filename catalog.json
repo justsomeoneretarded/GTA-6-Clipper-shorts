@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:58:08Z",
+  "generated_at": "2026-12-17T21:37:41Z",
   "scanned": {
-    "e08bce975dee3ca1608b": "2026-12-07T17:19:30Z",
-    "9b1d3b20701cb6636d51": "2026-12-07T17:19:30Z",
-    "b5e20330da6391782a2c": "2026-12-07T17:19:30Z",
-    "e37d5841cd8b623d1590": "2026-12-07T17:21:33Z",
-    "d070e10b3fa0b8f1b62c": "2026-12-07T17:22:27Z",
-    "b52f0e6c1c1fd4ef76d1": "2026-12-07T17:22:45Z",
-    "ee013f22d965d59330cd": "2026-12-07T17:22:52Z",
-    "40dce0975a53d07a64b0": "2026-12-07T17:25:34Z",
-    "0a21e1997153f0d0c0d1": "2026-12-07T17:25:41Z",
-    "f8fd57f3a2027a4c6ca8": "2026-12-07T17:26:01Z",
-    "1ea271e366a8403c4e4b": "2026-12-07T17:26:15Z",
-    "fe8dfdaa6f7130a3ae5e": "2026-12-07T17:28:39Z",
-    "aba690506117dfba6143": "2026-12-07T17:28:54Z",
-    "3b824211eec95609380f": "2026-12-07T17:29:03Z",
-    "8ae2089ac66feab85ab6": "2026-12-07T17:29:20Z",
-    "8b1eeb7d05d3fe85e99c": "2026-12-07T17:29:31Z",
-    "d2a166637c4c2e6cd334": "2026-12-07T17:29:53Z",
-    "b26e682ff93a22f77ba7": "2026-12-07T17:32:17Z",
     "ddff2dc27848e2f0e3c4": "2026-12-08T05:45:16Z",
     "0a031f5bd82c1a74c809": "2026-12-08T05:45:16Z",
     "3e333e781ffd617c95e0": "2026-12-08T05:45:16Z",
@@ -516,7 +498,47 @@
     "376428872cd5b20f45c2": "2026-12-17T11:56:05Z",
     "bad361f15cece0ee2b3c": "2026-12-17T11:56:16Z",
     "70e3b53783b80215837a": "2026-12-17T11:56:24Z",
-    "d00266fc6547fceefe33": "2026-12-17T11:56:31Z"
+    "d00266fc6547fceefe33": "2026-12-17T11:56:31Z",
+    "6e625095d76ce6164b5c": "2026-12-17T21:23:59Z",
+    "c1b6ac375716575fc1c3": "2026-12-17T21:23:59Z",
+    "eb9277b1d57c9aecb8af": "2026-12-17T21:23:59Z",
+    "a30da5123d13717f9b2f": "2026-12-17T21:24:29Z",
+    "93529a3b96d37b9c4edd": "2026-12-17T21:24:29Z",
+    "006c8ce621f468f999b0": "2026-12-17T21:24:29Z",
+    "e6ccdb44ee943890ec95": "2026-12-17T21:25:07Z",
+    "4d3d7620420ff291a47b": "2026-12-17T21:25:36Z",
+    "192323b86cfc5f6b93d6": "2026-12-17T21:25:36Z",
+    "e73e03393fb57c02b9d0": "2026-12-17T21:25:36Z",
+    "e6ffa14f1fa59ebae19e": "2026-12-17T21:26:08Z",
+    "5bf1e94b5a3a0d926301": "2026-12-17T21:26:08Z",
+    "c597c10bc86e6308ef78": "2026-12-17T21:26:08Z",
+    "8ebaf944b8b2c3a8eb28": "2026-12-17T21:26:36Z",
+    "35c0383f54fd67dbde66": "2026-12-17T21:27:17Z",
+    "2e4048d2b3804996d28f": "2026-12-17T21:27:17Z",
+    "0416f8c237a7437d7e01": "2026-12-17T21:27:17Z",
+    "117dc047ae42f352f084": "2026-12-17T21:28:02Z",
+    "d2d3d287d00ba4bb1d56": "2026-12-17T21:28:02Z",
+    "226856ad5c253749ef5c": "2026-12-17T21:28:02Z",
+    "c6dfd32de06b36e91468": "2026-12-17T21:28:23Z",
+    "b09eb4a903396386364b": "2026-12-17T21:28:47Z",
+    "dbbd69db4fc99bef7344": "2026-12-17T21:28:47Z",
+    "bd45bd657f7332f1292b": "2026-12-17T21:28:47Z",
+    "5cf45843f73702c463ea": "2026-12-17T21:29:20Z",
+    "b8948c35d436091c2c66": "2026-12-17T21:29:20Z",
+    "1a423a20d2cf572ad097": "2026-12-17T21:29:20Z",
+    "ee65177255ea41725ee6": "2026-12-17T21:30:24Z",
+    "4580902a71917688e3dd": "2026-12-17T21:30:53Z",
+    "f6de4280a885ed95bec7": "2026-12-17T21:30:53Z",
+    "4f9c73f07f1de0935bc2": "2026-12-17T21:30:53Z",
+    "4f7b0718fa11ef0a1a6c": "2026-12-17T21:31:16Z",
+    "f959755b89e9e17a71f9": "2026-12-17T21:31:16Z",
+    "9ae33224dc25d6325ae2": "2026-12-17T21:31:16Z",
+    "ccb3627479dea26b1696": "2026-12-17T21:31:48Z",
+    "dd799cbde5c85b2e8408": "2026-12-17T21:32:00Z",
+    "b0d01184748de3803a3d": "2026-12-17T21:32:35Z",
+    "9121fe561afdf1a1741c": "2026-12-17T21:32:59Z",
+    "14492ed38e0f6981e568": "2026-12-17T21:34:38Z",
+    "273cd56dbc7360305433": "2026-12-17T21:35:12Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -535,22 +557,6 @@
       "recording": false,
       "recorded": "2026-12-15T01:32:50Z"
     },
-    "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
-      "key": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-      "url": "https://clips.twitch.tv/ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-      "platform": "twitch-clip",
-      "title": "[HAPPY THANKSGIVING!] A GREAT DAY of GTA 6! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
-      "creator": "CohhCarnage",
-      "duration": 30.0,
-      "views": 3,
-      "published": "2026-11-26T15:22:06Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q": {
       "key": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
       "url": "https://clips.twitch.tv/GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
@@ -567,21 +573,21 @@
       "recording": false,
       "recorded": "2026-12-07T04:42:49Z"
     },
-    "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl": {
-      "key": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
-      "url": "https://clips.twitch.tv/HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
+    "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD": {
+      "key": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
+      "url": "https://clips.twitch.tv/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
       "platform": "twitch-clip",
-      "title": "GTA 6 - 100% Walkthrough | Livestream [No Commentary]",
-      "creator": "GTASeriesVideos",
-      "duration": 30.0,
-      "views": 1,
-      "published": "2026-11-26T15:02:05Z",
+      "title": "50 лет разработки",
+      "creator": "LRU_ROSE",
+      "duration": 35.0,
+      "views": 616,
+      "published": "2026-12-17T18:51:41Z",
       "rights": "unspecified",
       "anchors": [],
-      "parent": "",
-      "parent_offset": null,
+      "parent": "twitch-vod:2961278263",
+      "parent_offset": 12426.0,
       "recording": false,
-      "recorded": ""
+      "recorded": "2026-12-17T18:49:45Z"
     },
     "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0": {
       "key": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -615,53 +621,21 @@
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
     },
-    "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE": {
-      "key": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
-      "url": "https://clips.twitch.tv/TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
+    "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3": {
+      "key": "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
+      "url": "https://clips.twitch.tv/ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
       "platform": "twitch-clip",
-      "title": "hello there",
-      "creator": "ironmouse",
-      "duration": 45.0,
-      "views": 21,
-      "published": "2026-11-26T15:42:12Z",
+      "title": "SOS Affenalarm 🤣",
+      "creator": "BauPenner",
+      "duration": 18.0,
+      "views": 429,
+      "published": "2026-12-17T18:55:05Z",
       "rights": "unspecified",
       "anchors": [],
-      "parent": "twitch-vod:2940912874",
-      "parent_offset": 51500.0,
+      "parent": "twitch-vod:2960193386",
+      "parent_offset": 16190.0,
       "recording": false,
-      "recorded": "2026-11-26T15:39:55Z"
-    },
-    "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW": {
-      "key": "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
-      "url": "https://clips.twitch.tv/VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
-      "platform": "twitch-clip",
-      "title": "Scooter dash to the metro",
-      "creator": "lunity",
-      "duration": 57.0,
-      "views": 52,
-      "published": "2026-12-16T11:42:51Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2960175772",
-      "parent_offset": 8350.0,
-      "recording": false,
-      "recorded": "2026-12-16T09:24:48Z"
-    },
-    "twitch-vod:2941322278": {
-      "key": "twitch-vod:2941322278",
-      "url": "https://www.twitch.tv/videos/2941322278",
-      "platform": "twitch-vod",
-      "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH *ALMOST DONE*🔴",
-      "creator": "ohnePixel",
-      "duration": 27670.0,
-      "views": 992500,
-      "published": "2026-11-26T14:00:16Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
+      "recorded": "2026-12-16T12:27:01Z"
     },
     "twitch-vod:2943363734": {
       "key": "twitch-vod:2943363734",
@@ -822,18 +796,20 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2959866706": {
-      "key": "twitch-vod:2959866706",
-      "url": "https://www.twitch.tv/videos/2959866706",
+    "twitch-vod:2961278263": {
+      "key": "twitch-vod:2961278263",
+      "url": "https://www.twitch.tv/videos/2961278263",
       "platform": "twitch-vod",
-      "title": "GTA VI JOURNEY CONTINUES! THEN VALO IN HOUSE AT 6PM PT",
-      "creator": "fuslie",
-      "duration": 22070.0,
-      "views": 83192,
-      "published": "2026-12-15T23:16:13Z",
+      "title": "Чилл - 3 глава🤩🌴 | 2k 60 FPS-PS 5 PRO | !Тг 🌄",
+      "creator": "LRU_ROSE",
+      "duration": 13863.0,
+      "views": 1039,
+      "published": "2026-12-17T15:22:39Z",
       "rights": "unspecified",
       "anchors": [
-        8432.0
+        12426.0,
+        10214.0,
+        2785.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -860,23 +836,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "aad12958afae7dce82bf",
-      "span": {
-        "source": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-        "start": 0.0,
-        "end": 20.0
-      },
-      "theme": "comedy",
-      "hook": "Homeowner panics over unexpected package delivery in her garage.",
-      "setup": "Lucia drops off a box for a nervous homeowner trying to hide her illicit business from her husband.",
-      "payoff": "The homeowner declares she'd rather be shot in the face than have her husband find out.",
-      "evidence": "The entire dialogue exchange from the homeowner asking to put the boxes in quick to her final remark about being shot in the face.",
-      "score": 89.25,
-      "fingerprint": "e1c1e746662cac0c.3302666269600000.9880614362400100",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia delivering a package and interacting with the homeowner.",
-      "alternate_cuts": []
-    },
-    {
       "id": "36d3edef9d3f901f5868",
       "span": {
         "source": "twitch-vod:2943363734",
@@ -894,40 +853,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "8e87f35ff626367eae81",
-      "span": {
-        "source": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
-        "start": 17.5,
-        "end": 29.7
-      },
-      "theme": "chase",
-      "hook": "Lucia fights back against club patrons.",
-      "setup": "Lucia pummels an attacker on the floor and gets grabbed from behind.",
-      "payoff": "Another patron gets knocked down near the speaker stack while someone yells about a bat.",
-      "evidence": "A brawl intensifies near the large speakers with multiple combatants falling.",
-      "score": 87.83,
-      "fingerprint": "4824a4c0c0808092.c64e6f9b98b0324b.f131014145012121",
-      "gta_vi_evidence": "Melee combat animations and UI prompts confirm GTA VI gameplay mechanics.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-clip:HungryBenevolentCattleAMPTropPunch-qZ2RwOAOpoRfYyRl",
-            "start": 0.0,
-            "end": 17.5
-          },
-          "theme": "mission",
-          "hook": "A player holds a phone displaying social media in a crowded nightclub.",
-          "setup": "Lucia walks through a club where patrons are dancing and taunting speakers.",
-          "payoff": "A character is grabbed and knocked down onto the wooden floor in a brawl.",
-          "evidence": "Lucia navigates a club environment and gets into a fistfight.",
-          "score": 84.0,
-          "fingerprint": "4824a4c0c0808092.c64e6f9b98b0324b.f131014145012121",
-          "gta_vi_evidence": "Gameplay shows Lucia in a club setting with characteristic GTA VI HUD elements and dialogue referring to Leonida.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "828863f7d2616d354d07",
       "span": {
         "source": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
@@ -942,6 +867,23 @@
       "score": 87.5,
       "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
       "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "b0e85f99333ade2149da",
+      "span": {
+        "source": "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
+        "start": 0.0,
+        "end": 17.5
+      },
+      "theme": "comedy",
+      "hook": "A man sets a chimpanzee free from a cage with a forklift.",
+      "setup": "The character talks to the caged chimpanzee and removes its hat to welcome it to freedom.",
+      "payoff": "The chimpanzee suddenly screeches and punches the man in the face, causing him to stumble back in shock.",
+      "evidence": "The man opens the cage, interacts with the chimpanzee, takes its hat off, and gets punched in the face.",
+      "score": 87.0,
+      "fingerprint": "7c3923c1d3e6e4cc.5212132300040400.7039292d2d776000",
+      "gta_vi_evidence": "Cinematic cutscene style involving characters and interactive wildlife typical of Grand Theft Auto VI leaks.",
       "alternate_cuts": []
     },
     {
@@ -976,40 +918,6 @@
       "score": 85.75,
       "fingerprint": "e3b1ad99cfcfcfdf.e063020fc45458e8.158506acadb9ddde",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring protagonist Jason playing a football mini-game in a rural mud racing area.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "f3d0b5f113ea9595faf8",
-      "span": {
-        "source": "twitch-clip:VastMagnificentCheeseNotLikeThis-6feEvAxcAhOT7KPW",
-        "start": 0.0,
-        "end": 13.0
-      },
-      "theme": "comedy",
-      "hook": "Lucia rides a mobility scooter on the sidewalk while Raul shouts.",
-      "setup": "Raul says, 'Hurry your ass up,' and Karim asks, 'Found her, she's on a... wheelchair, scooter thing?'",
-      "payoff": "Raul asks, 'How fast that thing go, huh? Two miles an hour?'",
-      "evidence": "Lucia is seen driving a red mobility scooter along the sidewalk past pedestrians and traffic while characters talk over comms.",
-      "score": 85.25,
-      "fingerprint": "f47cf4c5ced6f7f3.3919fc991c3557f7.db9a8c2dfdd971f1",
-      "gta_vi_evidence": "The character models, voice lines from Lucia, Raul, and Karim, and the Vice City environment confirm GTA VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "62566bed73f1dfc94969",
-      "span": {
-        "source": "twitch-vod:2959866706",
-        "start": 8377.0,
-        "end": 8406.33
-      },
-      "theme": "mission",
-      "hook": "Lucia approaches a tow truck driver operating near a residential house.",
-      "setup": "Lucia talks to the tow truck driver and then starts a fistfight before opening her weapon wheel.",
-      "payoff": "Lucia equips a heavy pistol and shoots the tow truck driver until he collapses to the ground.",
-      "evidence": "Lucia walks up to the tow truck driver, punches him, opens the weapon wheel to select the heavy pistol, shoots him multiple times, and leaves him lying unconscious on the ground.",
-      "score": 84.0,
-      "fingerprint": "87b787c7c70d4bc9.74ecac94979ad9d2.cad9d49b1f17d7f3",
-      "gta_vi_evidence": "Lucia's character model, interaction prompts such as DEFUSE and WARN, and weapon selection HUD confirm GTA VI gameplay.",
       "alternate_cuts": []
     },
     {
@@ -1115,20 +1023,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "32aa2a63afec7246d777",
+      "id": "acc33e5215a23ba65e9f",
       "span": {
-        "source": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
+        "source": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
         "start": 0.0,
-        "end": 12.5
+        "end": 35.0
       },
-      "theme": "party",
-      "hook": "Lucia walks out of a room and checks behind a door into a party bedroom.",
-      "setup": "Lucia explores a house party environment, opening doors to see what is happening inside.",
-      "payoff": "A partygoer on the bed turns around and says Hi! to Lucia.",
-      "evidence": "Lucia walking down the hallway, opening a door, and encountering people on the bed who speak.",
-      "score": 83.33,
-      "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
+      "theme": "other",
+      "hook": "Driving at night when the game suddenly crashes.",
+      "setup": "A player is driving a car down a city street at night.",
+      "payoff": "The game crashes to a PlayStation 5 system error screen showing Grand Theft Auto VI.",
+      "evidence": "The car drives down the street before the crash dialog appears.",
+      "score": 82.5,
+      "fingerprint": "ce064e4f17346a42.7e7e3e3f3f3f3333.7e7e3e3f7f393333",
+      "gta_vi_evidence": "Grand Theft Auto VI title on the system error screen and home screen.",
       "alternate_cuts": []
     },
     {
@@ -1146,23 +1054,6 @@
       "score": 80.5,
       "fingerprint": "c843034363636363.c098cfde4e4e787c.f72434385a796968",
       "gta_vi_evidence": "Confirmed Grand Theft Auto VI bar scene featuring NPC crowd reactions and stage lighting authentic to the leak.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "aebef492cfb909265dbb",
-      "span": {
-        "source": "twitch-vod:2941322278",
-        "start": 15333.0,
-        "end": 15346.0
-      },
-      "theme": "mission",
-      "hook": "Jason approaches Lucia standing in the kitchen area.",
-      "setup": "Jason walks across the apartment room toward Lucia.",
-      "payoff": "Jason and Lucia embrace and share dialogue about messing around.",
-      "evidence": "Jason walks over to Lucia and embraces her by the window.",
-      "score": 80.5,
-      "fingerprint": "1c4d8d8d959338b0.c4849496a6a67298.987466424a2a3a92",
-      "gta_vi_evidence": "Confirmed GTA VI protagonist models Jason and Lucia interacting in an apartment.",
       "alternate_cuts": []
     },
     {
