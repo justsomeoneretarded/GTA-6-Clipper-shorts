@@ -1,32 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T21:37:41Z",
+  "generated_at": "2026-12-18T11:38:29Z",
   "scanned": {
-    "ddff2dc27848e2f0e3c4": "2026-12-08T05:45:16Z",
-    "0a031f5bd82c1a74c809": "2026-12-08T05:45:16Z",
-    "3e333e781ffd617c95e0": "2026-12-08T05:45:16Z",
-    "6b4ea45919be2ba7121c": "2026-12-08T05:45:38Z",
-    "cdfb33beaa894152b9aa": "2026-12-08T05:45:38Z",
-    "d12a515282c5b3619e92": "2026-12-08T05:45:38Z",
-    "12ef9fb068f729137bdb": "2026-12-08T05:46:31Z",
-    "c0377452a7e2beb62de6": "2026-12-08T05:46:53Z",
-    "a81a4c3aa3f2b4b42a04": "2026-12-08T05:46:53Z",
-    "97b06ec84de97ceb739a": "2026-12-08T05:46:53Z",
-    "f763642235a6749f2e70": "2026-12-08T05:47:56Z",
-    "03801a1b4a28a6c292c1": "2026-12-08T05:48:07Z",
-    "b26f24520102189aebc3": "2026-12-08T05:48:17Z",
-    "902134851a6ebe72579f": "2026-12-08T05:48:43Z",
-    "4d472ddf3cb576bbbee0": "2026-12-08T05:48:56Z",
-    "b0579e53358892ffe8ba": "2026-12-08T05:49:05Z",
-    "e98636a363aac5c75054": "2026-12-08T05:49:30Z",
-    "57eee928df28491bffc5": "2026-12-08T05:49:55Z",
-    "25d0be9118d6dbe7790b": "2026-12-08T05:50:05Z",
-    "f5c9c3aa788f288c19e0": "2026-12-08T05:50:12Z",
-    "dc7203e22572382d476f": "2026-12-08T05:50:42Z",
-    "26cb4ae305ed43109e49": "2026-12-08T05:50:52Z",
-    "02b9b1ae409bc4862b21": "2026-12-08T05:50:57Z",
-    "ed841278d992c04d1b71": "2026-12-08T05:51:12Z",
-    "286e137963464faaa7ba": "2026-12-08T05:51:31Z",
     "bc8abf166ee84392d361": "2026-12-09T02:48:55Z",
     "bd0518c7a913a3daad37": "2026-12-09T02:48:55Z",
     "d047a1eb9f9c407a05d3": "2026-12-09T02:48:55Z",
@@ -538,7 +513,27 @@
     "b0d01184748de3803a3d": "2026-12-17T21:32:35Z",
     "9121fe561afdf1a1741c": "2026-12-17T21:32:59Z",
     "14492ed38e0f6981e568": "2026-12-17T21:34:38Z",
-    "273cd56dbc7360305433": "2026-12-17T21:35:12Z"
+    "273cd56dbc7360305433": "2026-12-17T21:35:12Z",
+    "8792c5e3126340246704": "2026-12-18T11:29:55Z",
+    "842eb2e003e9500da40e": "2026-12-18T11:29:55Z",
+    "01dd151042899b795a04": "2026-12-18T11:29:55Z",
+    "9f4048bea6f1e61c1669": "2026-12-18T11:30:36Z",
+    "d185a3992a316862c86a": "2026-12-18T11:30:43Z",
+    "562616e841f9d3db2b4f": "2026-12-18T11:30:54Z",
+    "08f756dc54d67fbd6629": "2026-12-18T11:32:36Z",
+    "ae7e0352044c705f0696": "2026-12-18T11:33:03Z",
+    "53d9202abf68637e9de0": "2026-12-18T11:33:10Z",
+    "9408fa3f47b4c379c745": "2026-12-18T11:33:57Z",
+    "cc14ab5b6b56caa5fa90": "2026-12-18T11:34:03Z",
+    "cc2a1ecfac851a3cf07b": "2026-12-18T11:34:11Z",
+    "42babbcc1cb46cdd7b61": "2026-12-18T11:35:10Z",
+    "1c8a583179201002af7f": "2026-12-18T11:35:35Z",
+    "a512eee8f60e1e5866cd": "2026-12-18T11:35:43Z",
+    "a330a7b859bf29b7d017": "2026-12-18T11:35:51Z",
+    "bc721ab8d3c78e5aad43": "2026-12-18T11:36:29Z",
+    "ce54559b9b94800232c7": "2026-12-18T11:36:41Z",
+    "737691b198f12a9b2f9d": "2026-12-18T11:36:51Z",
+    "81919365c7261792605a": "2026-12-18T11:37:21Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -573,21 +568,21 @@
       "recording": false,
       "recorded": "2026-12-07T04:42:49Z"
     },
-    "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD": {
-      "key": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
-      "url": "https://clips.twitch.tv/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
+    "twitch-clip:GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL": {
+      "key": "twitch-clip:GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
+      "url": "https://clips.twitch.tv/GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
       "platform": "twitch-clip",
-      "title": "50 лет разработки",
-      "creator": "LRU_ROSE",
-      "duration": 35.0,
-      "views": 616,
-      "published": "2026-12-17T18:51:41Z",
+      "title": "yeet",
+      "creator": "pokelawls",
+      "duration": 30.0,
+      "views": 355,
+      "published": "2026-12-17T16:43:58Z",
       "rights": "unspecified",
       "anchors": [],
-      "parent": "twitch-vod:2961278263",
-      "parent_offset": 12426.0,
+      "parent": "twitch-vod:2961173258",
+      "parent_offset": 16312.0,
       "recording": false,
-      "recorded": "2026-12-17T18:49:45Z"
+      "recorded": "2026-12-17T16:43:22Z"
     },
     "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0": {
       "key": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -620,22 +615,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3": {
-      "key": "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
-      "url": "https://clips.twitch.tv/ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
-      "platform": "twitch-clip",
-      "title": "SOS Affenalarm 🤣",
-      "creator": "BauPenner",
-      "duration": 18.0,
-      "views": 429,
-      "published": "2026-12-17T18:55:05Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2960193386",
-      "parent_offset": 16190.0,
-      "recording": false,
-      "recorded": "2026-12-16T12:27:01Z"
     },
     "twitch-vod:2943363734": {
       "key": "twitch-vod:2943363734",
@@ -795,26 +774,6 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
-    },
-    "twitch-vod:2961278263": {
-      "key": "twitch-vod:2961278263",
-      "url": "https://www.twitch.tv/videos/2961278263",
-      "platform": "twitch-vod",
-      "title": "Чилл - 3 глава🤩🌴 | 2k 60 FPS-PS 5 PRO | !Тг 🌄",
-      "creator": "LRU_ROSE",
-      "duration": 13863.0,
-      "views": 1039,
-      "published": "2026-12-17T15:22:39Z",
-      "rights": "unspecified",
-      "anchors": [
-        12426.0,
-        10214.0,
-        2785.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     }
   },
   "moments": [
@@ -870,23 +829,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "b0e85f99333ade2149da",
-      "span": {
-        "source": "twitch-clip:ThoughtfulRenownedNeanderthalCopyThis-KQ_ZtC_SlxFz8tk3",
-        "start": 0.0,
-        "end": 17.5
-      },
-      "theme": "comedy",
-      "hook": "A man sets a chimpanzee free from a cage with a forklift.",
-      "setup": "The character talks to the caged chimpanzee and removes its hat to welcome it to freedom.",
-      "payoff": "The chimpanzee suddenly screeches and punches the man in the face, causing him to stumble back in shock.",
-      "evidence": "The man opens the cage, interacts with the chimpanzee, takes its hat off, and gets punched in the face.",
-      "score": 87.0,
-      "fingerprint": "7c3923c1d3e6e4cc.5212132300040400.7039292d2d776000",
-      "gta_vi_evidence": "Cinematic cutscene style involving characters and interactive wildlife typical of Grand Theft Auto VI leaks.",
-      "alternate_cuts": []
-    },
-    {
       "id": "5abb0731334414850873",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -901,6 +843,23 @@
       "score": 86.0,
       "fingerprint": "ec7e7cfcdc5c4c68.ee7d7dbc5c4c6c64.6e7d7deccc4c6c6c",
       "gta_vi_evidence": "Confirmed GTA VI protagonists Lucia and Jason interact in a detailed cutscene inside a residential interior.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "9b9c3881701943b9fc7a",
+      "span": {
+        "source": "twitch-clip:GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
+        "start": 0.0,
+        "end": 22.0
+      },
+      "theme": "stunt",
+      "hook": "Jason pulls out a pistol on a scooter and rides away.",
+      "setup": "The player mounts the electric scooter on the sidewalk.",
+      "payoff": "Jason launches off the roof into a massive air stunt before crashing and triggering the Wasted screen.",
+      "evidence": "Jason rides a scooter, jumps off a roof, crashes into a traffic light pole, and triggers the Wasted screen.",
+      "score": 85.75,
+      "fingerprint": "9425070307036341.60a0102020206624.1f1f6f2f272fc70f",
+      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Jason, electric scooters, and the characteristic Wasted death screen.",
       "alternate_cuts": []
     },
     {
@@ -1020,23 +979,6 @@
       "score": 83.5,
       "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
       "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "acc33e5215a23ba65e9f",
-      "span": {
-        "source": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
-        "start": 0.0,
-        "end": 35.0
-      },
-      "theme": "other",
-      "hook": "Driving at night when the game suddenly crashes.",
-      "setup": "A player is driving a car down a city street at night.",
-      "payoff": "The game crashes to a PlayStation 5 system error screen showing Grand Theft Auto VI.",
-      "evidence": "The car drives down the street before the crash dialog appears.",
-      "score": 82.5,
-      "fingerprint": "ce064e4f17346a42.7e7e3e3f3f3f3333.7e7e3e3f7f393333",
-      "gta_vi_evidence": "Grand Theft Auto VI title on the system error screen and home screen.",
       "alternate_cuts": []
     },
     {
