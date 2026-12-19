@@ -323,18 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "82198ebd8b479998486f",
-      "date": "2026-12-05T14:47:41Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded or roleplay content from another game rather than confirmed Grand Theft Auto VI footage.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2948916715",
-          "start": 1983.5,
-          "end": 1998.5
-        }
-      ]
-    },
-    {
       "id": "60611ba00a6efbcdcacf",
       "date": "2026-12-05T23:31:11Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage shows GTA V gameplay (specifically Director Mode or roleplay setups), not GTA VI."
@@ -662,6 +650,18 @@
           "source": "twitch-vod:2962217769",
           "start": 18620.5,
           "end": 18633.5
+        }
+      ]
+    },
+    {
+      "id": "2c0f0cfafd0fa3c3eb16",
+      "date": "2026-12-19T20:35:45Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded gameplay rather than verified Grand Theft Auto VI, making it ineligible under the scope guidelines.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2962274848",
+          "start": 14367.5,
+          "end": 14387.8
         }
       ]
     }
