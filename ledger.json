@@ -323,23 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "77893eaf52a7200a9d38",
-      "date": "2026-12-05T00:19:00Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses a fan-made mod running in Grand Theft Auto V rather than official GTA VI gameplay, violating the core scope.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2948351411",
-          "start": 9760.0,
-          "end": 9797.0
-        }
-      ]
-    },
-    {
-      "id": "14606e6124fd6c31dd73",
-      "date": "2026-12-05T00:21:17Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The dialogue and interaction between the characters outside the 'Staff Only' room establish an immediate narrative setup, but without a distinct hook or su"
-    },
-    {
       "id": "82198ebd8b479998486f",
       "date": "2026-12-05T14:47:41Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded or roleplay content from another game rather than confirmed Grand Theft Auto VI footage.",
@@ -669,6 +652,18 @@
       "id": "55cf5430abe065fa81b8",
       "date": "2026-12-18T11:39:25Z",
       "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "506b0bbf07fafb7ae741",
+      "date": "2026-12-19T11:06:08Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains gameplay from a game other than GTA VI, making it invalid.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2962217769",
+          "start": 18620.5,
+          "end": 18633.5
+        }
+      ]
     }
   ]
 }
