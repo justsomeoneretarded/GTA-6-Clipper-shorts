@@ -1,48 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T11:05:17Z",
+  "generated_at": "2026-12-19T20:34:58Z",
   "scanned": {
-    "f852984f71e9e2248e29": "2026-12-09T19:10:40Z",
-    "680adf3742f95c39120b": "2026-12-09T19:10:40Z",
-    "364f26eff65ea71bc501": "2026-12-09T19:10:40Z",
-    "8f65c8d85b9dcf2e1d59": "2026-12-09T19:11:12Z",
-    "06c0d42816ae66624db3": "2026-12-09T19:11:12Z",
-    "ecf60a8b39254ef29b55": "2026-12-09T19:11:12Z",
-    "808e59d5121c8aded2db": "2026-12-09T19:12:25Z",
-    "6f344d8e368c262ecc1f": "2026-12-09T19:12:41Z",
-    "d3a8cd4bfb60ebdeda54": "2026-12-09T19:12:41Z",
-    "a2ff803e0c8590cdb7e5": "2026-12-09T19:12:41Z",
-    "9c1121f4334ee2ff941b": "2026-12-09T19:12:56Z",
-    "20b7940609aed7d0c4d1": "2026-12-09T19:12:56Z",
-    "707e3023e45c4b449257": "2026-12-09T19:12:56Z",
-    "8138bbe049ae63659569": "2026-12-09T19:14:13Z",
-    "0fcc11746c742a21c72f": "2026-12-09T19:14:41Z",
-    "ab1e71ec8959d95bf062": "2026-12-09T19:14:41Z",
-    "0b86d889beaf66c7ba6a": "2026-12-09T19:14:41Z",
-    "5e863b3f2abecfded472": "2026-12-09T19:15:03Z",
-    "308b5ab4611ae0bba740": "2026-12-09T19:15:03Z",
-    "04a8f2bef5eb471dbb97": "2026-12-09T19:15:03Z",
-    "97283c8f8ed3fff03581": "2026-12-09T19:15:32Z",
-    "adf865df08b4fe54dca6": "2026-12-09T19:16:07Z",
-    "6b9da93b9666f9d7ac39": "2026-12-09T19:16:07Z",
-    "42b3a7088cdf1ef1dbec": "2026-12-09T19:16:07Z",
-    "a85063a1e45929d15ba5": "2026-12-09T19:16:28Z",
-    "2c64374661b77938528d": "2026-12-09T19:16:28Z",
-    "27fb43069559b2d1c265": "2026-12-09T19:16:28Z",
-    "37c3064a126fb6ff015c": "2026-12-09T19:16:51Z",
-    "c2324b8417aa41e9cc22": "2026-12-09T19:17:14Z",
-    "5698b2f5043817e533da": "2026-12-09T19:17:14Z",
-    "b67000f30ba2eadece37": "2026-12-09T19:17:14Z",
-    "354e30975988fac97888": "2026-12-09T19:17:33Z",
-    "4d77a9d7cad609485f57": "2026-12-09T19:17:33Z",
-    "a1c46e5406e931bf2197": "2026-12-09T19:17:33Z",
-    "de2f98323babff1a1e54": "2026-12-09T19:18:11Z",
-    "f5cf20ac244bfe7b96aa": "2026-12-09T19:18:25Z",
-    "3a23767f3f8db2504e77": "2026-12-09T19:18:25Z",
-    "d539cc2cea5d3bdc67a1": "2026-12-09T19:18:50Z",
-    "612dc8bc21fb217b8e5f": "2026-12-09T19:19:36Z",
-    "5a4c113f6ff39bc05279": "2026-12-09T19:20:21Z",
-    "a67e2b03caf2a8a9dc4d": "2026-12-09T19:23:26Z",
     "2f7c64d6ae99cdd5a91c": "2026-12-10T21:03:51Z",
     "fdc1ea36dbad8272e1ae": "2026-12-10T21:03:51Z",
     "dd7f4eb389cb5114a2d0": "2026-12-10T21:03:51Z",
@@ -577,7 +536,46 @@
     "60156027ff0c6dca2d9b": "2026-12-19T11:02:59Z",
     "e94df9cf45059b410168": "2026-12-19T11:03:23Z",
     "9ad8b940c9af7f6ef276": "2026-12-19T11:03:23Z",
-    "8fe324c535cece33d416": "2026-12-19T11:03:46Z"
+    "8fe324c535cece33d416": "2026-12-19T11:03:46Z",
+    "e535836089f2a302b50e": "2026-12-19T20:23:44Z",
+    "a7dca9c6046de607bb9c": "2026-12-19T20:23:44Z",
+    "225730de72befec53ad7": "2026-12-19T20:23:44Z",
+    "20da9c738860993bf8a7": "2026-12-19T20:24:00Z",
+    "d71007e2d653fa2ebddf": "2026-12-19T20:24:00Z",
+    "dd3977a6f761a09876d2": "2026-12-19T20:24:00Z",
+    "b29a98150be3957c5623": "2026-12-19T20:24:29Z",
+    "2428c475dda06d7df372": "2026-12-19T20:24:50Z",
+    "6c0e512c71170097b429": "2026-12-19T20:24:50Z",
+    "3c9c3c29ee15de75f1ee": "2026-12-19T20:24:50Z",
+    "b751265db589945d5e90": "2026-12-19T20:25:10Z",
+    "86d8c7768d4044c59d87": "2026-12-19T20:25:10Z",
+    "e660d643b1f514855bd9": "2026-12-19T20:25:10Z",
+    "5c6a8969f55d8a5f2189": "2026-12-19T20:25:26Z",
+    "9d8a3551ad2a7d7bd2eb": "2026-12-19T20:25:49Z",
+    "f68aa42dec0d5abc4835": "2026-12-19T20:25:49Z",
+    "2088a39621987652609c": "2026-12-19T20:25:49Z",
+    "de0b91efd1e0717406e7": "2026-12-19T20:26:21Z",
+    "a72d3dfba4234388e743": "2026-12-19T20:26:21Z",
+    "20b8f7817a9fde5ed35e": "2026-12-19T20:26:21Z",
+    "bdfe0e43743b71416d88": "2026-12-19T20:26:43Z",
+    "7d45994a4db1b49b8324": "2026-12-19T20:27:05Z",
+    "2d63cd2514a7affe7ed9": "2026-12-19T20:27:05Z",
+    "2f9dcc01bb414cb6a8ba": "2026-12-19T20:27:05Z",
+    "edb96c983ec535cb2d22": "2026-12-19T20:27:22Z",
+    "f69abac7ca5082812333": "2026-12-19T20:27:22Z",
+    "0bd0db0cfd21aefa2c93": "2026-12-19T20:27:22Z",
+    "23cb6f73dd49aff454b8": "2026-12-19T20:27:47Z",
+    "d52430db00198de3f63b": "2026-12-19T20:28:04Z",
+    "1c8be5eddc5107f829b2": "2026-12-19T20:28:04Z",
+    "5843a1be2aa16e96c9f6": "2026-12-19T20:28:04Z",
+    "af2c31095cd7c7d231ca": "2026-12-19T20:28:28Z",
+    "3ee5c01539f9f41155a3": "2026-12-19T20:28:28Z",
+    "037850e3a66d3adad2f8": "2026-12-19T20:28:51Z",
+    "c7056ddbe043dc373ec0": "2026-12-19T20:29:15Z",
+    "ff42b8bb1b1f99c408f4": "2026-12-19T20:29:37Z",
+    "185b9d8f9dfa072b82a8": "2026-12-19T20:29:58Z",
+    "15e88dbdb5d06a32391f": "2026-12-19T20:30:16Z",
+    "0c8a0c81063f178e0c8e": "2026-12-19T20:31:03Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -643,22 +641,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-vod:2943363734": {
-      "key": "twitch-vod:2943363734",
-      "url": "https://www.twitch.tv/videos/2943363734",
-      "platform": "twitch-vod",
-      "title": "Я НЕ ПРОШЕЛ ГТА 6 НА 101% ПОКАЗЫВАЮ СЕКРЕТНУЮ КАТСЦЕНУ 🔴 !пасхалки !планы",
-      "creator": "bratishkinOFF",
-      "duration": 19590.0,
-      "views": 332605,
-      "published": "2026-11-28T16:14:34Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2947835902": {
       "key": "twitch-vod:2947835902",
@@ -803,18 +785,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2962217769": {
-      "key": "twitch-vod:2962217769",
-      "url": "https://www.twitch.tv/videos/2962217769",
+    "twitch-vod:2962274848": {
+      "key": "twitch-vod:2962274848",
+      "url": "https://www.twitch.tv/videos/2962274848",
       "platform": "twitch-vod",
-      "title": "🔴LIVE - 100% COMPLETION GTA6 GRIND",
-      "creator": "BobbyPoffGaming",
-      "duration": 23070.0,
-      "views": 9418,
-      "published": "2026-12-18T16:50:07Z",
+      "title": "BE MY PASSENGER PRINCESS 💜 GTA VI ARC DAY 11 🤯 🎀 hi i'm shondo! 🍫 !merch",
+      "creator": "fallenshadow",
+      "duration": 30212.0,
+      "views": 28835,
+      "published": "2026-12-18T18:00:43Z",
       "rights": "unspecified",
       "anchors": [
-        18642.0
+        14390.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -838,23 +820,6 @@
       "score": 89.75,
       "fingerprint": "7b0bab9ad2d4e403.868599c4eecac0c8.c5e6a727f3f09070",
       "gta_vi_evidence": "Cutscene featuring GTA VI characters Lucia and Jason in airport worker vests being held at gunpoint by Kordell.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "36d3edef9d3f901f5868",
-      "span": {
-        "source": "twitch-vod:2943363734",
-        "start": 7993.0,
-        "end": 8029.7
-      },
-      "theme": "mission",
-      "hook": "Lucia walks up to room 110 as Jason knocks, leading to an awkward encounter with a naked man holding a pillow.",
-      "setup": "Jason and Lucia enter the room and demand the statuette from the startled couple.",
-      "payoff": "The naked man pulls out a red jewelry box, admiring the statuette before handing it over.",
-      "evidence": "Jason and Lucia confront the couple inside the motel room and retrieve the statuette.",
-      "score": 88.5,
-      "fingerprint": "9fc6c40c0c1c1c1c.7934642a3232f6f6.6466e23a236bd3db",
-      "gta_vi_evidence": "Jason and Lucia interact with the characters in the motel room during a mission.",
       "alternate_cuts": []
     },
     {
@@ -906,23 +871,6 @@
       "score": 85.75,
       "fingerprint": "e3b1ad99cfcfcfdf.e063020fc45458e8.158506acadb9ddde",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring protagonist Jason playing a football mini-game in a rural mud racing area.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "373c116e23a91ac37bed",
-      "span": {
-        "source": "twitch-vod:2962217769",
-        "start": 18620.5,
-        "end": 18633.5
-      },
-      "theme": "mission",
-      "hook": "The motorcycle speeds toward construction cones and traffic on a highway.",
-      "setup": "The player drives a motorcycle on a highway bridge while characters converse.",
-      "payoff": "The motorcycle clips a van at a roadblock, sending both characters flying and triggering the Wasted death screen indicating Lucia died.",
-      "evidence": "The motorcycle hits a van near construction barrels, crashes into the pavement, and displays the Wasted death screen.",
-      "score": 84.0,
-      "fingerprint": "070707035b571704.672763434d4d1706.27b87b064ff9c600",
-      "gta_vi_evidence": "The Wasted death screen displays the text 'LUCIA DIED.' confirming GTA VI.",
       "alternate_cuts": []
     },
     {
@@ -1026,6 +974,40 @@
       "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
       "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
       "alternate_cuts": []
+    },
+    {
+      "id": "c629737cc7f638e7c776",
+      "span": {
+        "source": "twitch-vod:2962274848",
+        "start": 14367.5,
+        "end": 14387.8
+      },
+      "theme": "comedy",
+      "hook": "The streamer asks a direct question about whether the passenger is a furry.",
+      "setup": "The streamer wonders if the passenger is linked to Shadow and contemplates what animal she would be.",
+      "payoff": "The streamer asks 'Would you be a chinchilla or a Rottweiler?' which resolves the comedic buildup.",
+      "evidence": "The streamer asks 'Would you be a chinchilla or a Rottweiler?' while driving a white van through city streets.",
+      "score": 83.0,
+      "fingerprint": "292b6c494f4953f3.9f9a9abb2cab73fb.c74f0b1d0c5b7bf3",
+      "gta_vi_evidence": "The visual interface shows Leonida context, street navigation prompts like 'Turn Right', and gameplay consistent with Grand Theft Auto VI leaks.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-vod:2962274848",
+            "start": 14374.5,
+            "end": 14387.8
+          },
+          "theme": "comedy",
+          "hook": "The streamer exclaims 'I love rotties! Okay! I'm gonna ask.'",
+          "setup": "The streamer decides to confront the passenger about their identity.",
+          "payoff": "The streamer delivers the punchline question 'Would you be a chinchilla or a Rottweiler?'",
+          "evidence": "The streamer states 'Ooh. I love rotties! Okay! I'm gonna ask.' followed by the chinchilla question.",
+          "score": 82.25,
+          "fingerprint": "292b6c494f4953f3.9f9a9abb2cab73fb.c74f0b1d0c5b7bf3",
+          "gta_vi_evidence": "The gameplay features authentic Leonida street signage and mini-map guidance elements characteristic of Grand Theft Auto VI.",
+          "alternate_cuts": []
+        }
+      ]
     },
     {
       "id": "865434ba63379977d157",
