@@ -323,16 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "60611ba00a6efbcdcacf",
-      "date": "2026-12-05T23:31:11Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage shows GTA V gameplay (specifically Director Mode or roleplay setups), not GTA VI."
-    },
-    {
-      "id": "e1541cd36479f8c9e4b0",
-      "date": "2026-12-05T23:33:36Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features leaked gameplay footage and trailer content, but does not depict officially released Grand Theft Auto VI playable gameplay or substantive game discussion, violating the strict scope requireme"
-    },
-    {
       "id": "f797557a767f2d59ccd9",
       "date": "2026-12-06T14:49:21Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The clip uses GTA V mods to simulate GTA VI, which violates the requirement for confirmed official GTA VI gameplay.",
@@ -664,6 +654,21 @@
           "end": 14387.8
         }
       ]
+    },
+    {
+      "id": "cc4f1fd2f21a861e4342",
+      "date": "2026-12-20T11:18:28Z",
+      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit shows sustained GTA VI gameplay of a convertible driving on a highway with clear signage and interior character shots."
+    },
+    {
+      "id": "25a1be8ea09a60831b58",
+      "date": "2026-12-20T11:19:33Z",
+      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures authentic Grand Theft Auto VI gameplay of Lucia and Jason driving in Vice City with clear visual quality and good pacing."
+    },
+    {
+      "id": "7944d0fe7bc98e0d0020",
+      "date": "2026-12-20T11:19:53Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
     }
   ]
 }
