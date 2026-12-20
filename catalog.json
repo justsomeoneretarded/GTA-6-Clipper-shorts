@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T11:17:43Z",
+  "generated_at": "2026-12-20T20:47:15Z",
   "scanned": {
     "2f7c64d6ae99cdd5a91c": "2026-12-10T21:03:51Z",
     "fdc1ea36dbad8272e1ae": "2026-12-10T21:03:51Z",
@@ -614,7 +614,50 @@
     "641c4ff1fbd0c7c7c292": "2026-12-20T11:13:46Z",
     "31da626ea61c7ab1cd7f": "2026-12-20T11:14:11Z",
     "7e0223bea0b5254c8457": "2026-12-20T11:14:36Z",
-    "7ac54d86f874fda9f491": "2026-12-20T11:15:03Z"
+    "7ac54d86f874fda9f491": "2026-12-20T11:15:03Z",
+    "771e498669811c2638de": "2026-12-20T20:38:34Z",
+    "86f2ae3ec9698fb2d9b1": "2026-12-20T20:38:34Z",
+    "72bc955240ec1394b47e": "2026-12-20T20:38:34Z",
+    "dc69c131a157a62e24aa": "2026-12-20T20:39:03Z",
+    "536e58bcc261fe919a9d": "2026-12-20T20:39:03Z",
+    "416898b6680b74540563": "2026-12-20T20:39:03Z",
+    "d242aedd903cabb03a3e": "2026-12-20T20:39:51Z",
+    "91de1c312cd86830c4d3": "2026-12-20T20:40:12Z",
+    "cfd971317b5582b4ebc6": "2026-12-20T20:40:12Z",
+    "c80df086a26a38a2a8d3": "2026-12-20T20:40:12Z",
+    "e3bd2ff9a8783c4ba4c2": "2026-12-20T20:40:39Z",
+    "11631f35f2d8b1dff313": "2026-12-20T20:40:39Z",
+    "517fcd0ba093b7270173": "2026-12-20T20:40:39Z",
+    "8f392aa3ac03075bf6aa": "2026-12-20T20:41:05Z",
+    "069a30d27b80d8db8579": "2026-12-20T20:41:25Z",
+    "801d86be698f83162da9": "2026-12-20T20:41:25Z",
+    "52b074921fefff6b6b10": "2026-12-20T20:41:25Z",
+    "2a22f5238db90a26c217": "2026-12-20T20:41:42Z",
+    "7f33d43f052b6d4c7ac8": "2026-12-20T20:41:42Z",
+    "9c9728140bbf9f806d49": "2026-12-20T20:41:42Z",
+    "71f73177510f988dfab4": "2026-12-20T20:42:09Z",
+    "22069d1878a519f65eea": "2026-12-20T20:42:31Z",
+    "2574ae064b10d0fad658": "2026-12-20T20:42:31Z",
+    "38d2afb6078740844a35": "2026-12-20T20:42:31Z",
+    "c0ab3919650c585ac0b5": "2026-12-20T20:42:54Z",
+    "fb2629278702de99376f": "2026-12-20T20:42:54Z",
+    "ff67b039ced8b980acc5": "2026-12-20T20:42:54Z",
+    "359312cd00564f03fdd9": "2026-12-20T20:43:21Z",
+    "7d167ea77f15c9397c5d": "2026-12-20T20:43:43Z",
+    "d9874347d5d878c19d4b": "2026-12-20T20:43:43Z",
+    "bd58a28f3c72ca55cd82": "2026-12-20T20:43:43Z",
+    "8334e8371cd73199594d": "2026-12-20T20:44:03Z",
+    "df7ba82baab17317cef9": "2026-12-20T20:44:03Z",
+    "6f660a34c729ab8ee238": "2026-12-20T20:44:03Z",
+    "fc1277281e80908c56d9": "2026-12-20T20:44:24Z",
+    "7dd793f09cfa8f437f8b": "2026-12-20T20:44:46Z",
+    "d9f9febf44a0d8194e15": "2026-12-20T20:44:46Z",
+    "ebb086cba8d8902b478a": "2026-12-20T20:44:46Z",
+    "fdff049d6f2446b42bad": "2026-12-20T20:45:06Z",
+    "c83871fccf1695ee805d": "2026-12-20T20:45:06Z",
+    "39d7e5878ae3dcb2ea64": "2026-12-20T20:45:31Z",
+    "4377e06b3464b63f5d31": "2026-12-20T20:46:01Z",
+    "e0a2472e6247fc326b21": "2026-12-20T20:46:22Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -823,24 +866,6 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
-    },
-    "twitch-vod:2962798252": {
-      "key": "twitch-vod:2962798252",
-      "url": "https://www.twitch.tv/videos/2962798252",
-      "platform": "twitch-vod",
-      "title": "❗MAIN ❗MISSION ❗DAY❗ GTA VI ❄️ [Chapter 3 still.....]⛄⛄⛄",
-      "creator": "Peter",
-      "duration": 40970.0,
-      "views": 65649,
-      "published": "2026-12-19T05:12:23Z",
-      "rights": "unspecified",
-      "anchors": [
-        23184.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     }
   },
   "moments": [
@@ -1013,56 +1038,6 @@
       "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
       "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
       "alternate_cuts": []
-    },
-    {
-      "id": "52f498c86c9b22d6a9f0",
-      "span": {
-        "source": "twitch-vod:2962798252",
-        "start": 23129.0,
-        "end": 23149.0
-      },
-      "theme": "driving",
-      "hook": "The convertible drifts wildly across lanes of highway traffic.",
-      "setup": "The player maneuvers the damaged vehicle through freeway traffic.",
-      "payoff": "The car clips the edge of a concrete barrier, smoking and sparking as it scrapes along the highway infrastructure.",
-      "evidence": "The red convertible skids down the highway, clipping a barrier with smoke and sparks at 30 seconds.",
-      "score": 82.75,
-      "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
-      "gta_vi_evidence": "Highway signs for Leonard County and Vio Beach are visible during the sequence.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2962798252",
-            "start": 23131.0,
-            "end": 23149.0
-          },
-          "theme": "driving",
-          "hook": "Smoke billows from the back tires as the red convertible speeds on the highway.",
-          "setup": "The car continues its reckless drive past tanker trucks and construction barrels.",
-          "payoff": "The car scrapes against the concrete highway divider with visible sparks and smoke.",
-          "evidence": "Rear tires smoking, the car sideswipes the barrier around 30 seconds.",
-          "score": 79.75,
-          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
-          "gta_vi_evidence": "The distinctive Vice City style highway environment and character models confirm GTA VI.",
-          "alternate_cuts": []
-        },
-        {
-          "span": {
-            "source": "twitch-vod:2962798252",
-            "start": 23138.0,
-            "end": 23149.0
-          },
-          "theme": "driving",
-          "hook": "An elevated highway perspective shows the convertible drifting around an interchange.",
-          "setup": "The camera pulls back to view the car navigating the elevated expressway.",
-          "payoff": "The car grinds against the side barrier, sending up smoke and debris.",
-          "evidence": "High-angle view transitions to close-up as the vehicle impacts the highway barrier at 30 seconds.",
-          "score": 79.5,
-          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
-          "gta_vi_evidence": "The realistic physics and HD graphics match leaked and official GTA VI material.",
-          "alternate_cuts": []
-        }
-      ]
     },
     {
       "id": "865434ba63379977d157",
