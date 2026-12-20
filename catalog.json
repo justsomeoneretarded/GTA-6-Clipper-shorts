@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T20:34:58Z",
+  "generated_at": "2026-12-20T11:17:43Z",
   "scanned": {
     "2f7c64d6ae99cdd5a91c": "2026-12-10T21:03:51Z",
     "fdc1ea36dbad8272e1ae": "2026-12-10T21:03:51Z",
@@ -575,7 +575,46 @@
     "ff42b8bb1b1f99c408f4": "2026-12-19T20:29:37Z",
     "185b9d8f9dfa072b82a8": "2026-12-19T20:29:58Z",
     "15e88dbdb5d06a32391f": "2026-12-19T20:30:16Z",
-    "0c8a0c81063f178e0c8e": "2026-12-19T20:31:03Z"
+    "0c8a0c81063f178e0c8e": "2026-12-19T20:31:03Z",
+    "a74e87384e74a13b2bea": "2026-12-20T11:05:56Z",
+    "8a09de2df148e2a73106": "2026-12-20T11:05:56Z",
+    "a0914a53f99d16d31d18": "2026-12-20T11:05:56Z",
+    "9cb22f2b11858afe5451": "2026-12-20T11:06:12Z",
+    "55461ed89694322746cf": "2026-12-20T11:06:12Z",
+    "ba2f0cfb3845905fbf09": "2026-12-20T11:06:12Z",
+    "79c4e81acdc8ba86258c": "2026-12-20T11:06:57Z",
+    "125638cc743ad13349fb": "2026-12-20T11:07:20Z",
+    "7085236fd98e8e445f4c": "2026-12-20T11:07:20Z",
+    "fe08ab36fe718f56c114": "2026-12-20T11:07:20Z",
+    "117099cfaf5145e5ae76": "2026-12-20T11:07:40Z",
+    "8801ad3fb3933778c72b": "2026-12-20T11:07:40Z",
+    "2da405162c716785d98e": "2026-12-20T11:07:40Z",
+    "2a6401f972a6d702ca23": "2026-12-20T11:08:06Z",
+    "eaee71732501f14da5ae": "2026-12-20T11:08:41Z",
+    "7fef55821a5378ec2236": "2026-12-20T11:08:41Z",
+    "bb994e742878bb51de01": "2026-12-20T11:08:41Z",
+    "00a0e6756fa470a5efc5": "2026-12-20T11:09:06Z",
+    "a39888cb5f930ceb7137": "2026-12-20T11:09:06Z",
+    "5f68873a019b695aee3a": "2026-12-20T11:09:06Z",
+    "9c3cb539fe8640708b29": "2026-12-20T11:09:33Z",
+    "2b8d6b85ce425bbf4958": "2026-12-20T11:10:01Z",
+    "cf7f2a63852bc990cd7f": "2026-12-20T11:10:01Z",
+    "6c393901b28d9cab644a": "2026-12-20T11:10:01Z",
+    "392d8002c5c0433230cf": "2026-12-20T11:10:25Z",
+    "f19acb09daa92bd512c1": "2026-12-20T11:10:25Z",
+    "c58d4d805cbf298f751c": "2026-12-20T11:10:25Z",
+    "139f238543a26570e0b5": "2026-12-20T11:11:31Z",
+    "239d1ed4c182b3a90922": "2026-12-20T11:11:57Z",
+    "546d5f4e44024dd2c0cb": "2026-12-20T11:11:57Z",
+    "d0353b3e9a191ce9f9b8": "2026-12-20T11:11:57Z",
+    "c9d2a67fe7eb9c3638f2": "2026-12-20T11:12:09Z",
+    "7a6ed143bd1418f22dfa": "2026-12-20T11:12:09Z",
+    "87f8d05a241ee045324e": "2026-12-20T11:12:36Z",
+    "e394abb2afd40a2d3238": "2026-12-20T11:13:00Z",
+    "641c4ff1fbd0c7c7c292": "2026-12-20T11:13:46Z",
+    "31da626ea61c7ab1cd7f": "2026-12-20T11:14:11Z",
+    "7e0223bea0b5254c8457": "2026-12-20T11:14:36Z",
+    "7ac54d86f874fda9f491": "2026-12-20T11:15:03Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -785,18 +824,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2962274848": {
-      "key": "twitch-vod:2962274848",
-      "url": "https://www.twitch.tv/videos/2962274848",
+    "twitch-vod:2962798252": {
+      "key": "twitch-vod:2962798252",
+      "url": "https://www.twitch.tv/videos/2962798252",
       "platform": "twitch-vod",
-      "title": "BE MY PASSENGER PRINCESS 💜 GTA VI ARC DAY 11 🤯 🎀 hi i'm shondo! 🍫 !merch",
-      "creator": "fallenshadow",
-      "duration": 30212.0,
-      "views": 28835,
-      "published": "2026-12-18T18:00:43Z",
+      "title": "❗MAIN ❗MISSION ❗DAY❗ GTA VI ❄️ [Chapter 3 still.....]⛄⛄⛄",
+      "creator": "Peter",
+      "duration": 40970.0,
+      "views": 65649,
+      "published": "2026-12-19T05:12:23Z",
       "rights": "unspecified",
       "anchors": [
-        14390.0
+        23184.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -976,35 +1015,51 @@
       "alternate_cuts": []
     },
     {
-      "id": "c629737cc7f638e7c776",
+      "id": "52f498c86c9b22d6a9f0",
       "span": {
-        "source": "twitch-vod:2962274848",
-        "start": 14367.5,
-        "end": 14387.8
+        "source": "twitch-vod:2962798252",
+        "start": 23129.0,
+        "end": 23149.0
       },
-      "theme": "comedy",
-      "hook": "The streamer asks a direct question about whether the passenger is a furry.",
-      "setup": "The streamer wonders if the passenger is linked to Shadow and contemplates what animal she would be.",
-      "payoff": "The streamer asks 'Would you be a chinchilla or a Rottweiler?' which resolves the comedic buildup.",
-      "evidence": "The streamer asks 'Would you be a chinchilla or a Rottweiler?' while driving a white van through city streets.",
-      "score": 83.0,
-      "fingerprint": "292b6c494f4953f3.9f9a9abb2cab73fb.c74f0b1d0c5b7bf3",
-      "gta_vi_evidence": "The visual interface shows Leonida context, street navigation prompts like 'Turn Right', and gameplay consistent with Grand Theft Auto VI leaks.",
+      "theme": "driving",
+      "hook": "The convertible drifts wildly across lanes of highway traffic.",
+      "setup": "The player maneuvers the damaged vehicle through freeway traffic.",
+      "payoff": "The car clips the edge of a concrete barrier, smoking and sparking as it scrapes along the highway infrastructure.",
+      "evidence": "The red convertible skids down the highway, clipping a barrier with smoke and sparks at 30 seconds.",
+      "score": 82.75,
+      "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+      "gta_vi_evidence": "Highway signs for Leonard County and Vio Beach are visible during the sequence.",
       "alternate_cuts": [
         {
           "span": {
-            "source": "twitch-vod:2962274848",
-            "start": 14374.5,
-            "end": 14387.8
+            "source": "twitch-vod:2962798252",
+            "start": 23131.0,
+            "end": 23149.0
           },
-          "theme": "comedy",
-          "hook": "The streamer exclaims 'I love rotties! Okay! I'm gonna ask.'",
-          "setup": "The streamer decides to confront the passenger about their identity.",
-          "payoff": "The streamer delivers the punchline question 'Would you be a chinchilla or a Rottweiler?'",
-          "evidence": "The streamer states 'Ooh. I love rotties! Okay! I'm gonna ask.' followed by the chinchilla question.",
-          "score": 82.25,
-          "fingerprint": "292b6c494f4953f3.9f9a9abb2cab73fb.c74f0b1d0c5b7bf3",
-          "gta_vi_evidence": "The gameplay features authentic Leonida street signage and mini-map guidance elements characteristic of Grand Theft Auto VI.",
+          "theme": "driving",
+          "hook": "Smoke billows from the back tires as the red convertible speeds on the highway.",
+          "setup": "The car continues its reckless drive past tanker trucks and construction barrels.",
+          "payoff": "The car scrapes against the concrete highway divider with visible sparks and smoke.",
+          "evidence": "Rear tires smoking, the car sideswipes the barrier around 30 seconds.",
+          "score": 79.75,
+          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+          "gta_vi_evidence": "The distinctive Vice City style highway environment and character models confirm GTA VI.",
+          "alternate_cuts": []
+        },
+        {
+          "span": {
+            "source": "twitch-vod:2962798252",
+            "start": 23138.0,
+            "end": 23149.0
+          },
+          "theme": "driving",
+          "hook": "An elevated highway perspective shows the convertible drifting around an interchange.",
+          "setup": "The camera pulls back to view the car navigating the elevated expressway.",
+          "payoff": "The car grinds against the side barrier, sending up smoke and debris.",
+          "evidence": "High-angle view transitions to close-up as the vehicle impacts the highway barrier at 30 seconds.",
+          "score": 79.5,
+          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+          "gta_vi_evidence": "The realistic physics and HD graphics match leaked and official GTA VI material.",
           "alternate_cuts": []
         }
       ]
