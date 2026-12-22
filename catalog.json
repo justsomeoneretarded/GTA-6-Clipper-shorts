@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T23:54:26Z",
+  "generated_at": "2026-12-22T13:09:26Z",
   "scanned": {
     "daee31366de8a8cf7da6": "2026-12-12T20:54:46Z",
     "1beaf2e52fd2e0ff9cb2": "2026-12-12T20:54:46Z",
@@ -610,7 +610,48 @@
     "8ef6696c9fe9cb148f85": "2026-12-21T23:51:52Z",
     "5483f9fb267f0651f37a": "2026-12-21T23:51:52Z",
     "71ef1a7bbf6a2f4ce4c8": "2026-12-21T23:51:52Z",
-    "0ee06a8fd63540e6aff4": "2026-12-21T23:52:07Z"
+    "0ee06a8fd63540e6aff4": "2026-12-21T23:52:07Z",
+    "496a6594023e1686c01e": "2026-12-22T12:51:54Z",
+    "f48842fee769358d5919": "2026-12-22T12:51:54Z",
+    "de8022e49e1171257895": "2026-12-22T12:51:54Z",
+    "37b26b120d33089eb336": "2026-12-22T12:52:18Z",
+    "1e4734e8d1abb45485c6": "2026-12-22T12:52:18Z",
+    "ad5f96576216eb93c4a0": "2026-12-22T12:52:18Z",
+    "6866136abb165983e6e8": "2026-12-22T12:52:49Z",
+    "c33f27d4c76270ce46f8": "2026-12-22T12:53:18Z",
+    "aa52303a682245c5d2c4": "2026-12-22T12:53:18Z",
+    "ba3f7edd174c22d879f5": "2026-12-22T12:53:18Z",
+    "497f063988704403e171": "2026-12-22T12:53:54Z",
+    "ab46f566780b4ade59a8": "2026-12-22T12:53:54Z",
+    "a8afa621eec72132c247": "2026-12-22T12:53:54Z",
+    "6e233fa670b34d0b579f": "2026-12-22T12:54:24Z",
+    "122115b06063cd7c021a": "2026-12-22T12:55:01Z",
+    "65f684e4f655e7d8a577": "2026-12-22T12:55:01Z",
+    "bfb3381c0533f53523e2": "2026-12-22T12:55:01Z",
+    "8cdcb5a39cf6f26f5e05": "2026-12-22T12:55:39Z",
+    "f34e177d082667d89b5e": "2026-12-22T12:55:39Z",
+    "4d5ed897b17a031809e6": "2026-12-22T12:55:39Z",
+    "4bc840a2857a7add509a": "2026-12-22T12:56:05Z",
+    "87e3b328da9177c6d4eb": "2026-12-22T12:56:39Z",
+    "0fdb918f8986ae9cb746": "2026-12-22T12:56:39Z",
+    "172e60c381c2f211ac33": "2026-12-22T12:56:39Z",
+    "fbae34fccb3e38ac8713": "2026-12-22T12:57:07Z",
+    "7706967e7fd33bf3483a": "2026-12-22T12:57:07Z",
+    "18ce9528e282d2b3907c": "2026-12-22T12:57:07Z",
+    "33b099bde80958e24bec": "2026-12-22T12:57:39Z",
+    "92be46c580c412dc51cb": "2026-12-22T12:58:32Z",
+    "3236d50d2993250b9015": "2026-12-22T12:58:32Z",
+    "273325222efeed2e313e": "2026-12-22T12:58:32Z",
+    "8f9c62b1e1f9a2a27204": "2026-12-22T12:59:22Z",
+    "d2387c95367b446237a4": "2026-12-22T12:59:22Z",
+    "a5f0c7fb43f0a73b1b09": "2026-12-22T12:59:22Z",
+    "b794720990e17e63c0e8": "2026-12-22T13:00:31Z",
+    "44c313280623bd7ba2c2": "2026-12-22T13:01:02Z",
+    "8388ca3468f8c55c8afb": "2026-12-22T13:01:02Z",
+    "add6cb0deffee644b1b8": "2026-12-22T13:01:41Z",
+    "961bfe8c075a62013b20": "2026-12-22T13:02:48Z",
+    "44c3acf89eac92e8090b": "2026-12-22T13:03:51Z",
+    "7b2f40d4ef00909e9060": "2026-12-22T13:05:01Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -661,22 +702,6 @@
       "recording": false,
       "recorded": "2026-12-07T06:42:20Z"
     },
-    "twitch-clip:PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9": {
-      "key": "twitch-clip:PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9",
-      "url": "https://clips.twitch.tv/PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9",
-      "platform": "twitch-clip",
-      "title": "🚨GTA 6 IS BACKK | !BALLS !NEW",
-      "creator": "parkenharbor",
-      "duration": 30.0,
-      "views": 777,
-      "published": "2026-12-21T00:18:36Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2964468245",
-      "parent_offset": 2862.0,
-      "recording": false,
-      "recorded": "2026-12-21T00:18:37Z"
-    },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
       "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -692,22 +717,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-clip:TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5": {
-      "key": "twitch-clip:TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5",
-      "url": "https://clips.twitch.tv/TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5",
-      "platform": "twitch-clip",
-      "title": "best car ever",
-      "creator": "dragonboba_vt",
-      "duration": 35.0,
-      "views": 15434,
-      "published": "2026-12-21T19:13:41Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2965135124",
-      "parent_offset": 857.0,
-      "recording": false,
-      "recorded": "2026-12-21T19:12:02Z"
     },
     "twitch-vod:2947835902": {
       "key": "twitch-vod:2947835902",
@@ -852,56 +861,55 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2964168401": {
-      "key": "twitch-vod:2964168401",
-      "url": "https://www.twitch.tv/videos/2964168401",
+    "twitch-vod:2964765093": {
+      "key": "twitch-vod:2964765093",
+      "url": "https://www.twitch.tv/videos/2964765093",
       "platform": "twitch-vod",
-      "title": "GTA VI: EL FINAL 1/2 🥲",
-      "creator": "juansguarnizo",
-      "duration": 25630.0,
-      "views": 147174,
-      "published": "2026-12-20T17:31:13Z",
+      "title": "🎄🎅 FALTAM 4 DIAS ➡️ GTA 6 ➡️ PONTOS NA !loja A DOBRAR ATÉ AO NATAL",
+      "creator": "RicFazeres",
+      "duration": 19991.0,
+      "views": 21204,
+      "published": "2026-12-21T08:21:43Z",
       "rights": "unspecified",
       "anchors": [
-        25582.0,
-        6190.0,
-        23431.0
+        16610.0,
+        19195.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2964468245": {
-      "key": "twitch-vod:2964468245",
-      "url": "https://www.twitch.tv/videos/2964468245",
+    "twitch-vod:2965179981": {
+      "key": "twitch-vod:2965179981",
+      "url": "https://www.twitch.tv/videos/2965179981",
       "platform": "twitch-vod",
-      "title": "🚨GTA 6 IS BACKK | !BALLS !NEW",
-      "creator": "parkenharbor",
-      "duration": 18255.0,
-      "views": 19738,
-      "published": "2026-12-20T23:30:55Z",
+      "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "duration": 17688.0,
+      "views": 137903,
+      "published": "2026-12-21T19:48:18Z",
       "rights": "unspecified",
       "anchors": [
-        2862.0
+        9840.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2965135124": {
-      "key": "twitch-vod:2965135124",
-      "url": "https://www.twitch.tv/videos/2965135124",
+    "twitch-vod:2965247758": {
+      "key": "twitch-vod:2965247758",
+      "url": "https://www.twitch.tv/videos/2965247758",
       "platform": "twitch-vod",
-      "title": "DAY 18 playing GTA. Once a criminal always a criminal...",
-      "creator": "dragonboba_vt",
-      "duration": 9270.0,
-      "views": 7,
-      "published": "2026-12-21T18:57:45Z",
+      "title": "GTA 6 sur PC (Non je déconne!) 😀 | !Appli !LT #259",
+      "creator": "MasterSnakou",
+      "duration": 19430.0,
+      "views": 28648,
+      "published": "2026-12-21T21:06:46Z",
       "rights": "unspecified",
       "anchors": [
-        857.0
+        5583.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -925,6 +933,23 @@
       "score": 89.75,
       "fingerprint": "7b0bab9ad2d4e403.868599c4eecac0c8.c5e6a727f3f09070",
       "gta_vi_evidence": "Cutscene featuring GTA VI characters Lucia and Jason in airport worker vests being held at gunpoint by Kordell.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "f31ee48e1a4358146e34",
+      "span": {
+        "source": "twitch-vod:2964765093",
+        "start": 16541.0,
+        "end": 16577.5
+      },
+      "theme": "mission",
+      "hook": "Vicki yells at Lucia in a messy room about drugs and tells her to get out.",
+      "setup": "Vicki argues with Lucia indoors, then walks outside to a convertible car.",
+      "payoff": "Vicki tells Lucia to get in the convertible car to take a ride downtown.",
+      "evidence": "Vicki and Lucia argue indoors before walking outside to a convertible car where Vicki tells Lucia to get in.",
+      "score": 88.0,
+      "fingerprint": "6c69c9c888888c8e.6c69c9c088888080.a8999180909088cc",
+      "gta_vi_evidence": "On-screen mission objectives in Portuguese ('Sala do quarto de Vicki', 'Entre no carro da Vicki') and the VI logo pause menu confirm Grand Theft Auto VI gameplay.",
       "alternate_cuts": []
     },
     {
@@ -962,23 +987,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "0c099894c8f5177d3048",
-      "span": {
-        "source": "twitch-vod:2964168401",
-        "start": 25511.0,
-        "end": 25522.0
-      },
-      "theme": "mission",
-      "hook": "Jason sets the duffel bag down on the desk for Yasmani.",
-      "setup": "Jason and Lucia visit Yasmani in the office to hand over stolen items.",
-      "payoff": "Yasmani unzips the bag, inspects the items, and calculates the payout as Jason and Lucia complete the trade.",
-      "evidence": "Jason puts the duffel bag on the table and Yasmani opens it.",
-      "score": 85.75,
-      "fingerprint": "c7c7ca9212373d2b.c7c7c6b61e17d983.c7c7c6923e1bd987",
-      "gta_vi_evidence": "Yasmani unzips the duffel bag and item payouts appear on screen.",
-      "alternate_cuts": []
-    },
-    {
       "id": "2ae2bd9f952eaac6f1be",
       "span": {
         "source": "twitch-vod:2949496936",
@@ -996,20 +1004,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "c5d122bf6097e3956f8d",
+      "id": "9ff36af8ff7a8ece6eb6",
       "span": {
-        "source": "twitch-clip:PrettiestSarcasticKeyboardKreygasm-HMe8aZ6vcQ2WJ4r9",
-        "start": 0.0,
-        "end": 28.0
+        "source": "twitch-vod:2965179981",
+        "start": 9908.0,
+        "end": 9935.0
       },
-      "theme": "comedy",
-      "hook": "Lucia asking about their statue while facing a naked man holding a pillow.",
-      "setup": "Lucia and Jason enter a motel room and confront the occupants about a missing item.",
-      "payoff": "The naked man reveals a ring box and the streamer reacts with laughter to the absurd situation.",
-      "evidence": "Lucia asks about the missing statue, leading to a comedic confrontation with Halifax who is naked in the room.",
-      "score": 85.5,
-      "fingerprint": "1030313b31e1f3f3.62628bcbe9cdc5cd.1032316b478699b9",
-      "gta_vi_evidence": "Lucia and Jason's character models and dialogue match leaked Grand Theft Auto VI gameplay scenes.",
+      "theme": "mission",
+      "hook": "Jason and Lucia in a red-lit room wrestling on a bed.",
+      "setup": "Lucia is on top of Jason pinning him down while he struggles.",
+      "payoff": "Lucia gets off the bed, sits on the edge, and tells Jason to relax if he has some time.",
+      "evidence": "Lucia pins Jason on the bed, wrestles him, and then sits up adjusting her gear.",
+      "score": 84.0,
+      "fingerprint": "c647038149616464.c6838b4361656168.493337317167696f",
+      "gta_vi_evidence": "Grand Theft Auto VI cinematic scene featuring Lucia and Jason in the motel room.",
       "alternate_cuts": []
     },
     {
@@ -1132,20 +1140,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "a873765759e965a2bb68",
+      "id": "ed11a23e074dca288bd6",
       "span": {
-        "source": "twitch-clip:TrappedCulturedDelicataSMOrc-Dhb2N_b1wZOzJQw5",
-        "start": 0.0,
-        "end": 35.0
+        "source": "twitch-vod:2965247758",
+        "start": 5584.0,
+        "end": 5598.0
       },
       "theme": "driving",
-      "hook": "Driving a custom pink sports car while discussing car customization and vehicle budgets.",
-      "setup": "The streamer reacts to the car modification costs while driving through the city.",
-      "payoff": "The dialogue continues about spending money on car customization and character interactions.",
-      "evidence": "Driving the pink sports car and conversing with in-game characters about customization choices.",
-      "score": 79.75,
-      "fingerprint": "00080ea6ad11c9c9.120cb41c139999d9.2c8983073371c1c1",
-      "gta_vi_evidence": "Authentic Grand Theft Auto VI graphics, HUD, map design, and character voice lines confirm the game.",
+      "hook": "The player approaches the yellow airboat docked at the wooden pier.",
+      "setup": "The player boards the airboat in the swamp.",
+      "payoff": "The player speeds away through the swamp waterways.",
+      "evidence": "The player boards the airboat and drives away across the water.",
+      "score": 80.25,
+      "fingerprint": "dbdb233a34bd357e.038301811c939ea6.170317176f4ecfce",
+      "gta_vi_evidence": "The airboat vehicle and swamp environment match Grand Theft Auto VI gameplay.",
       "alternate_cuts": []
     },
     {
