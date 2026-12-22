@@ -323,11 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "6557f9a7a62c4d92e7b8",
-      "date": "2026-12-08T05:56:07Z",
-      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures a distinct and recognizable leaked scene from GTA VI with clear character dialogue and natural streamer reactions, providing good engagement and readability."
-    },
-    {
       "id": "820f2146fb49097d700f",
       "date": "2026-12-09T03:00:02Z",
       "reason": "The finished edit lacks a standout payoff supported by the footage. The edit presents authentic leaked GTA VI development footage with Japanese subtitles and a VTuber overlay, providing a clear and engaging look at unreleased content."
@@ -631,6 +626,35 @@
           "source": "twitch-vod:2965135124",
           "start": 857.0,
           "end": 892.0
+        }
+      ]
+    },
+    {
+      "id": "83fbc8877ea9f286fec9",
+      "date": "2026-12-22T13:11:22Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a GTA V mod styled to resemble GTA VI rather than authentic Grand Theft Auto VI gameplay, violating the core scope requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2964765093",
+          "start": 16541.0,
+          "end": 16577.5
+        }
+      ]
+    },
+    {
+      "id": "f1203a53202fdfff2585",
+      "date": "2026-12-22T13:12:32Z",
+      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures a recognizable and high-interest cinematic scene from GTA VI with streamer Shylily reacting live on screen."
+    },
+    {
+      "id": "e30a59934f1e272f90fd",
+      "date": "2026-12-22T13:13:28Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features unverified or fan-made lookalike footage rather than confirmed Grand Theft Auto VI content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2965247758",
+          "start": 5584.0,
+          "end": 5598.0
         }
       ]
     }
