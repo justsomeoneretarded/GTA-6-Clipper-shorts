@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T22:23:38Z",
+  "generated_at": "2026-12-23T12:42:34Z",
   "scanned": {
     "45f4f72694832fc3a25c": "2026-12-13T20:07:47Z",
     "918a909537d6fc838d26": "2026-12-13T20:07:47Z",
@@ -645,9 +645,46 @@
     "fb0ffea9339391ab5a6b": "2026-12-22T22:19:36Z",
     "9626d1d1b2d9811b6bdc": "2026-12-22T22:20:18Z",
     "266f798c69d2cc356d74": "2026-12-22T22:20:46Z",
-    "39d25507a150524579ca": "2026-12-22T22:21:27Z"
+    "39d25507a150524579ca": "2026-12-22T22:21:27Z",
+    "847a8b4b6239fc5e5777": "2026-12-23T12:31:13Z",
+    "d0a36710f18b942c7b74": "2026-12-23T12:31:13Z",
+    "f798a0dadbb9db3670ac": "2026-12-23T12:31:13Z",
+    "0d2c14969aad997fc64f": "2026-12-23T12:32:26Z",
+    "38b5cb7b7cdc50e2ed46": "2026-12-23T12:32:41Z",
+    "e281735836f68824a18a": "2026-12-23T12:32:56Z",
+    "e0f1ba7d1a2dc569be53": "2026-12-23T12:34:19Z",
+    "b5645120941c5c85a4fe": "2026-12-23T12:34:26Z",
+    "013d2a892cd50b7bca28": "2026-12-23T12:34:52Z",
+    "6ff3cddb7fb331e654ae": "2026-12-23T12:34:59Z",
+    "db911310093adfc7daa1": "2026-12-23T12:35:13Z",
+    "c42bf10cd7f0fcebdfd7": "2026-12-23T12:35:23Z",
+    "66c32ec7b9b339a5833f": "2026-12-23T12:35:43Z",
+    "966d8e271ef905fa3147": "2026-12-23T12:36:30Z",
+    "7abd6bf5d0f811916a4c": "2026-12-23T12:36:43Z",
+    "4e94f766a3c561666390": "2026-12-23T12:37:09Z",
+    "3528295d3668a19dbc4f": "2026-12-23T12:37:27Z",
+    "d00680ed73ca27740e08": "2026-12-23T12:37:41Z",
+    "f2aeb56136d2b49f6b09": "2026-12-23T12:37:59Z",
+    "30ef76256f04ebd84b98": "2026-12-23T12:38:16Z",
+    "8ee28230a8101591b94b": "2026-12-23T12:38:58Z"
   },
   "sources": {
+    "twitch-clip:AliveFunKimchi4Head-LuvysrYMg0m2nqdM": {
+      "key": "twitch-clip:AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+      "url": "https://clips.twitch.tv/AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+      "platform": "twitch-clip",
+      "title": "just a normal interaction",
+      "creator": "parkenharbor",
+      "duration": 54.0,
+      "views": 304,
+      "published": "2026-12-23T01:11:43Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2966276984",
+      "parent_offset": 5969.0,
+      "recording": false,
+      "recorded": "2026-12-23T01:10:03Z"
+    },
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
       "key": "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg",
       "url": "https://clips.twitch.tv/BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg",
@@ -679,6 +716,22 @@
       "parent_offset": 7634.0,
       "recording": false,
       "recorded": "2026-12-07T04:42:49Z"
+    },
+    "twitch-clip:KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX": {
+      "key": "twitch-clip:KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
+      "url": "https://clips.twitch.tv/KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
+      "platform": "twitch-clip",
+      "title": "PERRO",
+      "creator": "IlloJuan",
+      "duration": 30.0,
+      "views": 308,
+      "published": "2026-12-22T20:01:27Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2965961011",
+      "parent_offset": 10338.0,
+      "recording": false,
+      "recorded": "2026-12-22T20:01:19Z"
     },
     "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0": {
       "key": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -854,6 +907,26 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2965961011": {
+      "key": "twitch-vod:2965961011",
+      "url": "https://www.twitch.tv/videos/2965961011",
+      "platform": "twitch-vod",
+      "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
+      "creator": "IlloJuan",
+      "duration": 29820.0,
+      "views": 686211,
+      "published": "2026-12-22T17:09:01Z",
+      "rights": "unspecified",
+      "anchors": [
+        15229.0,
+        14652.0,
+        6326.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [
@@ -892,6 +965,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "648396f3e1183fc988c3",
+      "span": {
+        "source": "twitch-vod:2965961011",
+        "start": 15207.3,
+        "end": 15232.0
+      },
+      "theme": "mission",
+      "hook": "Lacey approaches Jason saying '¿Te sientes con suerte, cielo?' as she climbs onto his lap.",
+      "setup": "Lacey sits on Jason's lap in the club while Lucia comments in the background.",
+      "payoff": "Destiny delivers the line about getting on her knees, completing the dialogue exchange.",
+      "evidence": "Lacey approaches Jason, climbs onto his lap, and an extended conversation occurs between Lacey, Jason, and Lucia, culminating in Destiny's line.",
+      "score": 86.5,
+      "fingerprint": "838b81c9c9d11918.8b8991d1d1d10c3c.8b8191d9d1d90c3c",
+      "gta_vi_evidence": "Characters Lacey, Jason, and Lucia interact with on-screen Spanish subtitles and prompts like 'BAR PROPINA' and 'LACEY Y DESTINY'.",
+      "alternate_cuts": []
+    },
+    {
       "id": "5abb0731334414850873",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -923,6 +1013,23 @@
       "score": 85.75,
       "fingerprint": "e3b1ad99cfcfcfdf.e063020fc45458e8.158506acadb9ddde",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring protagonist Jason playing a football mini-game in a rural mud racing area.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "9511c7dd2b9ffb42ccf8",
+      "span": {
+        "source": "twitch-clip:KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX",
+        "start": 12.5,
+        "end": 29.5
+      },
+      "theme": "discovery",
+      "hook": "Jason swims toward a jet ski piloted by a dog.",
+      "setup": "Jason approaches the water vehicle and talks to the dog.",
+      "payoff": "Jason climbs onto the jet ski alongside the dog and speaks dialogue expressing disbelief.",
+      "evidence": "Jason swims up to the jet ski, climbs on, and speaks dialogue to the dog.",
+      "score": 84.5,
+      "fingerprint": "6a727a3a38307074.1e1e0f1b190e0e08.3779391b38303838",
+      "gta_vi_evidence": "Jason climbs onto the jet ski alongside the dog and speaks dialogue expressing disbelief.",
       "alternate_cuts": []
     },
     {
@@ -1025,6 +1132,23 @@
       "score": 83.5,
       "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
       "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "c1bcc53f431ca4919333",
+      "span": {
+        "source": "twitch-clip:AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+        "start": 8.0,
+        "end": 29.5
+      },
+      "theme": "comedy",
+      "hook": "A local approaches Jason on the pull-up bars and interrupts his workout.",
+      "setup": "Jason does pull-up bars while a local man tries to chat with him and take photos.",
+      "payoff": "Jason tells him 'Good luck with the catfishing, bro.' after a brief confrontation.",
+      "evidence": "Jason is doing pull-up exercises on the beach and talks with a local bystander.",
+      "score": 82.25,
+      "fingerprint": "61a706ab9bd9cbdb.0a929693333232b2.7b5cbf2333292126",
+      "gta_vi_evidence": "Jason working out on a beach pull-up bar with on-screen dialogue matching GTA VI leaks and style.",
       "alternate_cuts": []
     },
     {
