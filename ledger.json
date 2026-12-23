@@ -323,11 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "820f2146fb49097d700f",
-      "date": "2026-12-09T03:00:02Z",
-      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit presents authentic leaked GTA VI development footage with Japanese subtitles and a VTuber overlay, providing a clear and engaging look at unreleased content."
-    },
-    {
       "id": "6da0ae26908d1f7e0300",
       "date": "2026-12-09T19:30:14Z",
       "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The character walks toward an open balcony where another NPC is standing outside, creating mild curiosity about what interaction or surprise awaits."
@@ -655,6 +650,42 @@
           "source": "twitch-vod:2965247758",
           "start": 5584.0,
           "end": 5598.0
+        }
+      ]
+    },
+    {
+      "id": "7a2b5906addeaaae4cb6",
+      "date": "2026-12-23T12:43:56Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video does not contain genuine Grand Theft Auto VI gameplay, but rather fan-made lookalike content or mods. Therefore it fails the scope requirements.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2965961011",
+          "start": 15207.3,
+          "end": 15232.0
+        }
+      ]
+    },
+    {
+      "id": "8ff0e3d6b42cd1eef86e",
+      "date": "2026-12-23T12:45:01Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features unofficial or modded content rather than verified Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2965961011",
+          "start": 10350.5,
+          "end": 10367.5
+        }
+      ]
+    },
+    {
+      "id": "157ae8c0594b49a378fc",
+      "date": "2026-12-23T12:46:50Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features fan-made mod or parody content rather than authentic GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2966276984",
+          "start": 5977.0,
+          "end": 5998.5
         }
       ]
     }
