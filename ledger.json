@@ -323,11 +323,6 @@
   ],
   "rejected": [
     {
-      "id": "6da0ae26908d1f7e0300",
-      "date": "2026-12-09T19:30:14Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The character walks toward an open balcony where another NPC is standing outside, creating mild curiosity about what interaction or surprise awaits."
-    },
-    {
       "id": "a0786a8cc4db4fb71719",
       "date": "2026-12-10T21:20:18Z",
       "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures official Grand Theft Auto VI club footage paired with humorous vtuber commentary."
@@ -686,6 +681,35 @@
           "source": "twitch-vod:2966276984",
           "start": 5977.0,
           "end": 5998.5
+        }
+      ]
+    },
+    {
+      "id": "15825389e4ff12a9d584",
+      "date": "2026-12-23T22:15:59Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "cf37f1e02bc9e9b88cdb",
+      "date": "2026-12-23T22:16:32Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features fan-made interface elements and map concepts rather than official Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2965950796",
+          "start": 20604.2,
+          "end": 20616.6
+        }
+      ]
+    },
+    {
+      "id": "708e6ea3595433ed8b09",
+      "date": "2026-12-23T22:17:20Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features fan-made GTA VI mods or roleplay set in another game engine, failing the scope requirement.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2966053996",
+          "start": 26957.75,
+          "end": 26971.5
         }
       ]
     }
