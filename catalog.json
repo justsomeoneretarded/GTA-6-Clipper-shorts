@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T22:15:22Z",
+  "generated_at": "2026-12-24T12:54:48Z",
   "scanned": {
     "005ecc6521084e08673d": "2026-12-14T23:00:26Z",
     "7aefa849ad9182f4c9ac": "2026-12-14T23:00:26Z",
@@ -668,7 +668,50 @@
     "8d63f4b030fd9ae2daf6": "2026-12-23T22:12:12Z",
     "57feed4157f0f0fe7934": "2026-12-23T22:12:12Z",
     "8a08fc97a9ccf9ba44f6": "2026-12-23T22:12:12Z",
-    "c1a29ecdae4eb45e898a": "2026-12-23T22:12:42Z"
+    "c1a29ecdae4eb45e898a": "2026-12-23T22:12:42Z",
+    "22ef6c216beaf7b2c29e": "2026-12-24T12:39:55Z",
+    "188efcae5dfbb7b4d090": "2026-12-24T12:39:55Z",
+    "709dd8619191af417c3c": "2026-12-24T12:39:55Z",
+    "bd94356cd079ecf5439d": "2026-12-24T12:40:29Z",
+    "0f43ea75c8dad87f1625": "2026-12-24T12:40:29Z",
+    "f7968da9d25fea16460b": "2026-12-24T12:40:29Z",
+    "a9cbba99b80531d3d58c": "2026-12-24T12:40:59Z",
+    "c75e58e7e27a8e18e033": "2026-12-24T12:41:45Z",
+    "fe751ff000b06f6d7591": "2026-12-24T12:41:45Z",
+    "8744904ed146d4bd2865": "2026-12-24T12:41:45Z",
+    "7abc0b6586ba52e1d2dc": "2026-12-24T12:42:09Z",
+    "8b38b7185b3499f23cc7": "2026-12-24T12:42:09Z",
+    "58f78999d0e2aea2effa": "2026-12-24T12:42:09Z",
+    "320082eb35355e93b94f": "2026-12-24T12:42:38Z",
+    "3594dd0750dc423aee3b": "2026-12-24T12:43:06Z",
+    "6bbe075f6b6f5ad82b39": "2026-12-24T12:43:06Z",
+    "c8a8fd007a7891531c4f": "2026-12-24T12:43:06Z",
+    "e7ae45f39dc2743bb1c8": "2026-12-24T12:43:34Z",
+    "bbe259bd736aeaf69feb": "2026-12-24T12:43:34Z",
+    "4d23273bf68ee3017576": "2026-12-24T12:43:34Z",
+    "23e334be442e3859fad6": "2026-12-24T12:44:27Z",
+    "755723ddba3ca70bda0e": "2026-12-24T12:45:01Z",
+    "104d53077e040e70e90d": "2026-12-24T12:45:01Z",
+    "6eae6374796151d63b4c": "2026-12-24T12:45:01Z",
+    "2d318264cf0a5253606c": "2026-12-24T12:45:37Z",
+    "8497691ae91971aae9ab": "2026-12-24T12:45:37Z",
+    "f96d56bea260909db06a": "2026-12-24T12:45:37Z",
+    "5be52242ef6085875a3e": "2026-12-24T12:46:05Z",
+    "c64b407e3dbaedcecba3": "2026-12-24T12:46:46Z",
+    "38a05d218f91788e23cd": "2026-12-24T12:46:46Z",
+    "4712ae94722b6707e7a6": "2026-12-24T12:46:46Z",
+    "7e51e4db6de835033a61": "2026-12-24T12:47:09Z",
+    "05d478748317000a2100": "2026-12-24T12:47:09Z",
+    "d0f14c8a22d14d848a0a": "2026-12-24T12:47:09Z",
+    "61473f11a43a2fcf3e14": "2026-12-24T12:47:32Z",
+    "73963b2f061db962f8d2": "2026-12-24T12:47:54Z",
+    "da12e4fa7e9ce82e40ee": "2026-12-24T12:47:54Z",
+    "b0ab92ee2669f2e9abac": "2026-12-24T12:47:54Z",
+    "24908a492b5c9e20208b": "2026-12-24T12:48:15Z",
+    "e9dda28edf30896a28bc": "2026-12-24T12:48:15Z",
+    "937733c9f2f8be46078e": "2026-12-24T12:48:15Z",
+    "0a7fb1c6125def01ade0": "2026-12-24T12:50:52Z",
+    "5ef78df98c435c78a806": "2026-12-24T12:51:25Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -719,6 +762,22 @@
       "recording": false,
       "recorded": "2026-12-07T06:42:20Z"
     },
+    "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b": {
+      "key": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+      "url": "https://clips.twitch.tv/RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+      "platform": "twitch-clip",
+      "title": "Cecila Dondoca ja era ( F )",
+      "creator": "TvgNobrega",
+      "duration": 30.0,
+      "views": 592,
+      "published": "2026-12-23T13:40:23Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2966717801",
+      "parent_offset": 2829.0,
+      "recording": false,
+      "recorded": "2026-12-23T13:39:19Z"
+    },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
       "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -734,24 +793,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-vod:2947835902": {
-      "key": "twitch-vod:2947835902",
-      "url": "https://www.twitch.tv/videos/2947835902",
-      "platform": "twitch-vod",
-      "title": "GTA6 NACH 13 JAHREN STORY & EASTER EGGS !kaufland !prepmymeal !jackpot",
-      "creator": "MontanaBlack88",
-      "duration": 23130.0,
-      "views": 305325,
-      "published": "2026-12-03T07:57:33Z",
-      "rights": "unspecified",
-      "anchors": [
-        21854.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2948343508": {
       "key": "twitch-vod:2948343508",
@@ -878,40 +919,76 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2965950796": {
-      "key": "twitch-vod:2965950796",
-      "url": "https://www.twitch.tv/videos/2965950796",
+    "twitch-vod:2966476680": {
+      "key": "twitch-vod:2966476680",
+      "url": "https://www.twitch.tv/videos/2966476680",
       "platform": "twitch-vod",
-      "title": "Christmas Week! Merry Happy! Still in chapter 3 I think. First time playing a GTA game. (Grand Theft Auto 6 - Stream Nine)",
-      "creator": "andersonjph",
-      "duration": 26946.0,
-      "views": 25947,
-      "published": "2026-12-22T16:57:46Z",
+      "title": "THE END OF MY LUCIA AND JASON....CHAPTER 5 | GTA6 | !sub !prime !discord !youtube",
+      "creator": "muvaellaivy",
+      "duration": 13045.0,
+      "views": 14778,
+      "published": "2026-12-23T03:49:29Z",
       "rights": "unspecified",
       "anchors": [
-        20651.0,
-        23799.0,
-        26674.0
+        1741.0
       ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2966053996": {
-      "key": "twitch-vod:2966053996",
-      "url": "https://www.twitch.tv/videos/2966053996",
+    "twitch-vod:2966581902": {
+      "key": "twitch-vod:2966581902",
+      "url": "https://www.twitch.tv/videos/2966581902",
       "platform": "twitch-vod",
-      "title": "GTA VI (69%) 🌴Chapter 4🌴",
-      "creator": "Cupahnoodle",
-      "duration": 33190.0,
-      "views": 52128,
-      "published": "2026-12-22T19:01:00Z",
+      "title": "🦩On cherche les flamants roses 🦩 ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
+      "creator": "Sackzi",
+      "duration": 39115.0,
+      "views": 32621,
+      "published": "2026-12-23T07:27:59Z",
       "rights": "unspecified",
       "anchors": [
-        26993.0,
-        31960.0,
-        16020.0
+        19672.0,
+        20522.0,
+        28310.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2966717801": {
+      "key": "twitch-vod:2966717801",
+      "url": "https://www.twitch.tv/videos/2966717801",
+      "platform": "twitch-vod",
+      "title": "GTA 6: Nóbrega & Amigos @drgstreamers @rangers @dt3sports @familiaaddams @gods_official @streamverso #noxon @dare_drop",
+      "creator": "TvgNobrega",
+      "duration": 18870.0,
+      "views": 1417,
+      "published": "2026-12-23T12:52:10Z",
+      "rights": "unspecified",
+      "anchors": [
+        2829.0,
+        7083.0,
+        6865.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2967131882": {
+      "key": "twitch-vod:2967131882",
+      "url": "https://www.twitch.tv/videos/2967131882",
+      "platform": "twitch-vod",
+      "title": "Making The Best DUO Lucia/Jason Cosplay Outfits",
+      "creator": "DarkViperAU",
+      "duration": 16694.0,
+      "views": 24926,
+      "published": "2026-12-23T22:02:36Z",
+      "rights": "unspecified",
+      "anchors": [
+        8501.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -938,20 +1015,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "72167fbfebb01dad3a31",
+      "id": "7dbbd3e9cc11ecc615d9",
       "span": {
-        "source": "twitch-vod:2966053996",
-        "start": 26942.25,
-        "end": 26952.5
+        "source": "twitch-vod:2966476680",
+        "start": 1686.0,
+        "end": 1726.0
       },
-      "theme": "comedy",
-      "hook": "Lucia finishes eating her ice cream and suddenly winds up to throw her cone at the window.",
-      "setup": "Lucia and Jason stand together outside the parlor holding ice cream cones after a purchase.",
-      "payoff": "Lucia flings her ice cream cone against the glass window, causing a messy splatter and prompting a hilarious streamer reaction.",
-      "evidence": "Lucia winds up and throws her ice cream cone at the window, shocking Jason and the streamer.",
-      "score": 87.5,
-      "fingerprint": "6b7611511132b2c4.69aba3c121313090.68435391939191c0",
-      "gta_vi_evidence": "Lucia and Jason characters interacting with ice cream items and using the throw mechanic in a GTA VI interior.",
+      "theme": "mission",
+      "hook": "Lucia and Jason maneuver through dense hedges while chatting about the owner and keys.",
+      "setup": "The two characters infiltrate a property at night, sneaking through foliage.",
+      "payoff": "They whisper anxiously in the bushes while security patrols nearby, culminating in a tense exchange about breathing and noise.",
+      "evidence": "Lucia and Jason whisper in the bushes near a mansion window while guards patrol.",
+      "score": 88.5,
+      "fingerprint": "c7070727e7e5e6e6.83038307279797a6.d89d7c64c98caa6c",
+      "gta_vi_evidence": "The graphical fidelity, Vice City architecture, radar HUD, and player interaction prompts ('SMOKE', 'DROP') match Grand Theft Auto VI.",
       "alternate_cuts": []
     },
     {
@@ -969,23 +1046,6 @@
       "score": 87.5,
       "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
       "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "02304ac37bd889f2efb5",
-      "span": {
-        "source": "twitch-vod:2965950796",
-        "start": 20604.2,
-        "end": 20616.6
-      },
-      "theme": "discovery",
-      "hook": "The map zooms out over Vice City revealing massive district details.",
-      "setup": "The player opens the pause menu while driving the red car in Little Cuba.",
-      "payoff": "The map zooms out to show Vice City, Vice Beach, and various missions including Yasmani's Jewelry Jobs.",
-      "evidence": "The map interface opens, zooms out from Little Cuba across Vice City to Vice Beach, and highlights Yasmani's Jewelry Jobs.",
-      "score": 86.0,
-      "fingerprint": "47676e7a79fe1e1e.250d8e1c1b0f0e0e.1d1b8f9edf1b1331",
-      "gta_vi_evidence": "The map menu displays 'JASON & LUCIA', 'VICE CITY', and missions such as 'Yasmani's Jewelry Jobs' with objectives to steal unique pieces of jewelry from three stores.",
       "alternate_cuts": []
     },
     {
@@ -1020,6 +1080,23 @@
       "score": 85.75,
       "fingerprint": "e3b1ad99cfcfcfdf.e063020fc45458e8.158506acadb9ddde",
       "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring protagonist Jason playing a football mini-game in a rural mud racing area.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "58a3ec089b93b2baeefe",
+      "span": {
+        "source": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+        "start": 0.0,
+        "end": 29.75
+      },
+      "theme": "mission",
+      "hook": "Uau, eles devem fazer isso só pra ela.",
+      "setup": "Lucia and another character examine an item in a studio-like room.",
+      "payoff": "A character shoots someone on the floor and claps, ending with a body in blood and a video call.",
+      "evidence": "Characters in conversation inside a studio room, followed by gunfire and a deceased body on the green screen floor.",
+      "score": 85.67,
+      "fingerprint": "03133313931393d3.010108181c0c1c18.0101190c1434d6ce",
+      "gta_vi_evidence": "The character models and cutscene match leaked Grand Theft Auto VI visual style and characters.",
       "alternate_cuts": []
     },
     {
@@ -1091,23 +1168,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "2401f6bb8079d231ee54",
-      "span": {
-        "source": "twitch-vod:2947835902",
-        "start": 21820.0,
-        "end": 21848.0
-      },
-      "theme": "discovery",
-      "hook": "The player opens the weapon and phone camera interface by the pool.",
-      "setup": "The player walks around the villa pool area observing characters and pulls up the phone camera.",
-      "payoff": "The camera gallery reveals close-up shots of characters at the pool.",
-      "evidence": "The player uses the phone camera to zoom in on characters lounging by the pool.",
-      "score": 84.0,
-      "fingerprint": "b3b7d49efcbcfc7c.4ce0e0ca83bc1c74.c840d3b0c9cc4c0c",
-      "gta_vi_evidence": "German UI elements and HUD match leaked GTA VI gameplay features.",
-      "alternate_cuts": []
-    },
-    {
       "id": "c7edddb97f74a00e1488",
       "span": {
         "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -1125,38 +1185,38 @@
       "alternate_cuts": []
     },
     {
-      "id": "dd91397e41f3355432d2",
+      "id": "d6347fa0fa13706ccfdf",
       "span": {
-        "source": "twitch-vod:2966053996",
-        "start": 26957.75,
-        "end": 26971.5
+        "source": "twitch-vod:2966581902",
+        "start": 19721.5,
+        "end": 19734.5
       },
-      "theme": "comedy",
-      "hook": "Lucia approaches the ice cream shop clerk to place an order.",
-      "setup": "Lucia asks for another ice cream and a latte after previously dropping hers.",
-      "payoff": "The clerk crosses her arms with a deadpan response, telling her to 'Call me.'",
-      "evidence": "Lucia stands at the counter while the clerk crosses her arms and speaks.",
+      "theme": "chase",
+      "hook": "Lucia sprints out of the lobby into the sunny street.",
+      "setup": "Lucia exits the Emerald hotel lobby and runs out onto Ocean Beach.",
+      "payoff": "Lucia jumps onto a purple motorcycle and rides away.",
+      "evidence": "Lucia runs past the lobby desk, heads out the glass doors, and hijacks a motorcycle on the street.",
+      "score": 82.83,
+      "fingerprint": "a7c74f0d67b22327.0b8a92faea6a63c4.2c6c69f3614872b4",
+      "gta_vi_evidence": "Ocean Beach street layout and minimap matching GTA VI leaked footage.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "f38135b41d3dc4c2228c",
+      "span": {
+        "source": "twitch-vod:2967131882",
+        "start": 8469.75,
+        "end": 8483.5
+      },
+      "theme": "mission",
+      "hook": "Player opens phone app to book a ride.",
+      "setup": "The player uses the RydeMe app on their phone to select a standard ride and book it.",
+      "payoff": "An NPC driver arrives in a white SUV and pulls up to pick up the player.",
+      "evidence": "Phone screen shows 'RydeMe' app, cost calculation, and confirmation 'Your driver is on the way' as the vehicle arrives.",
       "score": 80.5,
-      "fingerprint": "aeafcfc6ce4e4640.aeafcfce8e4ec6d0.a6afc7c6ce4e4660",
-      "gta_vi_evidence": "The interface displays ORDER and DEFUSE options with character models matching GTA VI protagonist Lucia.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2966053996",
-            "start": 26959.0,
-            "end": 26971.5
-          },
-          "theme": "comedy",
-          "hook": "The clerk reacts to Lucia's repeat order.",
-          "setup": "Lucia explains she is so sorry and needs another one.",
-          "payoff": "The clerk strikes a pose with crossed arms and delivers a deadpan remark.",
-          "evidence": "Lucia facing the clerk inside the ice cream parlor.",
-          "score": 77.5,
-          "fingerprint": "aeafcfc6ce4e4640.aeafcfce8e4ec6d0.a6afc7c6ce4e4660",
-          "gta_vi_evidence": "Action prompts for STAFF MEMBER and interactive dialogue confirm GTA VI mechanics.",
-          "alternate_cuts": []
-        }
-      ]
+      "fingerprint": "0760e56d6965f1f2.a3bb3773727cffe7.d0757dc4ecccd7c7",
+      "gta_vi_evidence": "The smartphone displays 'RydeMe' trip details with Vice City locations and 'Jason & Lucia' appears at the top of the map interface earlier in the source.",
+      "alternate_cuts": []
     },
     {
       "id": "865434ba63379977d157",
