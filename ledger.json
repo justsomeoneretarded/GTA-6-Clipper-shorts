@@ -337,47 +337,6 @@
   ],
   "rejected": [
     {
-      "id": "a0786a8cc4db4fb71719",
-      "date": "2026-12-10T21:20:18Z",
-      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures official Grand Theft Auto VI club footage paired with humorous vtuber commentary."
-    },
-    {
-      "id": "62bf51bbfc36e57aa317",
-      "date": "2026-12-10T21:20:56Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded or unofficial character models and does not qualify as verified Grand Theft Auto VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2954926532",
-          "start": 4136.0,
-          "end": 4147.0
-        }
-      ]
-    },
-    {
-      "id": "aacba86701465114210e",
-      "date": "2026-12-10T21:21:36Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage cannot be verified as authentic Grand Theft Auto VI gameplay and appears to be modded or non-gameplay video content.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2954207908",
-          "start": 11744.0,
-          "end": 11754.0
-        }
-      ]
-    },
-    {
-      "id": "d8458a053d1571b25c81",
-      "date": "2026-12-10T21:22:45Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded GTA V roleplay instead of genuine GTA VI footage.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2954207908",
-          "start": 11723.0,
-          "end": 11734.0
-        }
-      ]
-    },
-    {
       "id": "eb8c961473cccfbd3e21",
       "date": "2026-12-11T22:25:31Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The clip contains Grand Theft Auto V gameplay instead of Grand Theft Auto VI, failing the primary scope requirement.",
@@ -746,6 +705,18 @@
           "source": "twitch-vod:2967131882",
           "start": 8469.75,
           "end": 8483.5
+        }
+      ]
+    },
+    {
+      "id": "71f42cf690d4c52e6f15",
+      "date": "2026-12-24T22:16:32Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains fan-made lookalike content and modified gameplay rather than authentic GTA VI material.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2966961720",
+          "start": 12576.0,
+          "end": 12590.5
         }
       ]
     }
