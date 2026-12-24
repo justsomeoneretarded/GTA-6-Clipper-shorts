@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T12:54:48Z",
+  "generated_at": "2026-12-24T22:15:42Z",
   "scanned": {
     "005ecc6521084e08673d": "2026-12-14T23:00:26Z",
     "7aefa849ad9182f4c9ac": "2026-12-14T23:00:26Z",
@@ -711,7 +711,54 @@
     "e9dda28edf30896a28bc": "2026-12-24T12:48:15Z",
     "937733c9f2f8be46078e": "2026-12-24T12:48:15Z",
     "0a7fb1c6125def01ade0": "2026-12-24T12:50:52Z",
-    "5ef78df98c435c78a806": "2026-12-24T12:51:25Z"
+    "5ef78df98c435c78a806": "2026-12-24T12:51:25Z",
+    "c907de9b6acdba1be9f6": "2026-12-24T22:05:40Z",
+    "0f09f1408fc5e8925769": "2026-12-24T22:05:40Z",
+    "698903c034ec46fb6d81": "2026-12-24T22:05:40Z",
+    "78ec0ecb400858be5fb4": "2026-12-24T22:06:04Z",
+    "455385b35d56f0f68ec8": "2026-12-24T22:06:04Z",
+    "62f6568371cb231ee454": "2026-12-24T22:06:04Z",
+    "9213a42550416474dd5d": "2026-12-24T22:06:26Z",
+    "1c4449814c3b6f931b4b": "2026-12-24T22:06:49Z",
+    "474916d8d045dbbe29a5": "2026-12-24T22:06:49Z",
+    "32cd1518aadbcb787145": "2026-12-24T22:06:49Z",
+    "1ecf5fcd07806ac9fa71": "2026-12-24T22:07:15Z",
+    "b3cf6a58c43d3cb665bc": "2026-12-24T22:07:15Z",
+    "bd754a9ac7a2aaa001bf": "2026-12-24T22:07:15Z",
+    "5eff62b017c1f986ff55": "2026-12-24T22:08:05Z",
+    "6affc5718d984ff901f8": "2026-12-24T22:08:21Z",
+    "ca44ceec356a636f3fb4": "2026-12-24T22:08:21Z",
+    "8fc7fc015e670ff7610c": "2026-12-24T22:08:21Z",
+    "a596f09b1d852e5520cd": "2026-12-24T22:08:36Z",
+    "3ccb1a08293a479136e6": "2026-12-24T22:08:36Z",
+    "38671cd7674136bf7101": "2026-12-24T22:08:36Z",
+    "0bece08d9ff5c27c93f6": "2026-12-24T22:09:23Z",
+    "443b995004c7c35cdee8": "2026-12-24T22:09:41Z",
+    "84bdb40e533c561bc6a2": "2026-12-24T22:09:41Z",
+    "3a3cfedeeaf74f86c2d9": "2026-12-24T22:09:41Z",
+    "d8ad748e313cc24efde8": "2026-12-24T22:10:07Z",
+    "7e1fa16e0f83e77a07c3": "2026-12-24T22:10:07Z",
+    "a3c5fb8df884e7a5f58b": "2026-12-24T22:10:07Z",
+    "6210c5ae7e1c65d29f3c": "2026-12-24T22:10:56Z",
+    "a80e880a729a2c227372": "2026-12-24T22:11:13Z",
+    "561b166094f762673a91": "2026-12-24T22:11:13Z",
+    "8ddea9118d2555f255c8": "2026-12-24T22:11:13Z",
+    "f56d5c9d0c3e03955a96": "2026-12-24T22:11:34Z",
+    "4a7e648d536f3802b427": "2026-12-24T22:11:34Z",
+    "ad8c5d9981bfa1616897": "2026-12-24T22:11:34Z",
+    "f0ec9790a99f83c52475": "2026-12-24T22:12:04Z",
+    "23717ac91b25e4d387fc": "2026-12-24T22:12:28Z",
+    "39bb56ea09ddd84fddee": "2026-12-24T22:12:28Z",
+    "37fb7e382d740a4c7812": "2026-12-24T22:12:28Z",
+    "823890096a1fa4105463": "2026-12-24T22:13:04Z",
+    "7c8fdd5b8396e3c17f41": "2026-12-24T22:13:04Z",
+    "e2dc72bd2e0453078152": "2026-12-24T22:13:04Z",
+    "00ed56dd351505f91142": "2026-12-24T22:13:24Z",
+    "bc760b0f6b5a6b7a9764": "2026-12-24T22:13:52Z",
+    "45f742e5b23007ff397a": "2026-12-24T22:13:52Z",
+    "a09ede749cf2ab7c3979": "2026-12-24T22:13:52Z",
+    "85b0622bffb399c6d5d3": "2026-12-24T22:14:09Z",
+    "714e8656e4e314644f05": "2026-12-24T22:14:09Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -762,22 +809,6 @@
       "recording": false,
       "recorded": "2026-12-07T06:42:20Z"
     },
-    "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b": {
-      "key": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
-      "url": "https://clips.twitch.tv/RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
-      "platform": "twitch-clip",
-      "title": "Cecila Dondoca ja era ( F )",
-      "creator": "TvgNobrega",
-      "duration": 30.0,
-      "views": 592,
-      "published": "2026-12-23T13:40:23Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2966717801",
-      "parent_offset": 2829.0,
-      "recording": false,
-      "recorded": "2026-12-23T13:39:19Z"
-    },
     "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
       "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
       "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
@@ -793,26 +824,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-vod:2948343508": {
-      "key": "twitch-vod:2948343508",
-      "url": "https://www.twitch.tv/videos/2948343508",
-      "platform": "twitch-vod",
-      "title": "GOOD MORNING ⭐❄️ REACTS + DAILIES + VARIETY GAMING ⭐❄️ GTA VI AAISJAOSJIOUFOIFHFDOHIFHOSUH IIUHF UIHUAAAAAAAAFSFFFSFGGGSFSGIIU ⭐❄️ @EMIRU247",
-      "creator": "Emiru",
-      "duration": 22570.0,
-      "views": 622987,
-      "published": "2026-12-03T21:51:34Z",
-      "rights": "unspecified",
-      "anchors": [
-        10574.0,
-        7473.0,
-        13055.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2948916715": {
       "key": "twitch-vod:2948916715",
@@ -937,58 +948,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2966581902": {
-      "key": "twitch-vod:2966581902",
-      "url": "https://www.twitch.tv/videos/2966581902",
+    "twitch-vod:2966961720": {
+      "key": "twitch-vod:2966961720",
+      "url": "https://www.twitch.tv/videos/2966961720",
       "platform": "twitch-vod",
-      "title": "🦩On cherche les flamants roses 🦩 ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
-      "creator": "Sackzi",
-      "duration": 39115.0,
-      "views": 32621,
-      "published": "2026-12-23T07:27:59Z",
+      "title": "🌴GTA VI (60 FPS｜PS5 PRO) | Chapitre 4 - 73% : On avance la mission principale ce soir la team 💪 (J'ai peur) | !recap !youtube !vod !insta",
+      "creator": "Lu_K",
+      "duration": 20043.0,
+      "views": 14449,
+      "published": "2026-12-23T18:43:36Z",
       "rights": "unspecified",
       "anchors": [
-        19672.0,
-        20522.0,
-        28310.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2966717801": {
-      "key": "twitch-vod:2966717801",
-      "url": "https://www.twitch.tv/videos/2966717801",
-      "platform": "twitch-vod",
-      "title": "GTA 6: Nóbrega & Amigos @drgstreamers @rangers @dt3sports @familiaaddams @gods_official @streamverso #noxon @dare_drop",
-      "creator": "TvgNobrega",
-      "duration": 18870.0,
-      "views": 1417,
-      "published": "2026-12-23T12:52:10Z",
-      "rights": "unspecified",
-      "anchors": [
-        2829.0,
-        7083.0,
-        6865.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2967131882": {
-      "key": "twitch-vod:2967131882",
-      "url": "https://www.twitch.tv/videos/2967131882",
-      "platform": "twitch-vod",
-      "title": "Making The Best DUO Lucia/Jason Cosplay Outfits",
-      "creator": "DarkViperAU",
-      "duration": 16694.0,
-      "views": 24926,
-      "published": "2026-12-23T22:02:36Z",
-      "rights": "unspecified",
-      "anchors": [
-        8501.0
+        12605.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1083,23 +1054,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "58a3ec089b93b2baeefe",
-      "span": {
-        "source": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
-        "start": 0.0,
-        "end": 29.75
-      },
-      "theme": "mission",
-      "hook": "Uau, eles devem fazer isso só pra ela.",
-      "setup": "Lucia and another character examine an item in a studio-like room.",
-      "payoff": "A character shoots someone on the floor and claps, ending with a body in blood and a video call.",
-      "evidence": "Characters in conversation inside a studio room, followed by gunfire and a deceased body on the green screen floor.",
-      "score": 85.67,
-      "fingerprint": "03133313931393d3.010108181c0c1c18.0101190c1434d6ce",
-      "gta_vi_evidence": "The character models and cutscene match leaked Grand Theft Auto VI visual style and characters.",
-      "alternate_cuts": []
-    },
-    {
       "id": "101badfbc1f360ef0fee",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -1151,23 +1105,6 @@
       ]
     },
     {
-      "id": "9ef19b23c8ffa2bbd110",
-      "span": {
-        "source": "twitch-vod:2948343508",
-        "start": 10632.0,
-        "end": 10650.5
-      },
-      "theme": "mission",
-      "hook": "Halifax defends himself against a gun-toting protagonist.",
-      "setup": "Halifax tries to reason with the armed characters while held up against a door.",
-      "payoff": "Lucia interrogates him about his identity and Halifax insists they don't question his truth.",
-      "evidence": "Halifax says 'All it needs is a little more time.' and Lucia asks 'Your name isn't Benedict Halifax, is it?'.",
-      "score": 84.0,
-      "fingerprint": "9171e2e3c1c15004.814362eaeac34302.8141f6d662660400",
-      "gta_vi_evidence": "Characters Lucia and Benedict Halifax converse in a confirmed Grand Theft Auto VI cutscene.",
-      "alternate_cuts": []
-    },
-    {
       "id": "c7edddb97f74a00e1488",
       "span": {
         "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -1185,37 +1122,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "d6347fa0fa13706ccfdf",
+      "id": "f3896a6b718f0338ddb9",
       "span": {
-        "source": "twitch-vod:2966581902",
-        "start": 19721.5,
-        "end": 19734.5
-      },
-      "theme": "chase",
-      "hook": "Lucia sprints out of the lobby into the sunny street.",
-      "setup": "Lucia exits the Emerald hotel lobby and runs out onto Ocean Beach.",
-      "payoff": "Lucia jumps onto a purple motorcycle and rides away.",
-      "evidence": "Lucia runs past the lobby desk, heads out the glass doors, and hijacks a motorcycle on the street.",
-      "score": 82.83,
-      "fingerprint": "a7c74f0d67b22327.0b8a92faea6a63c4.2c6c69f3614872b4",
-      "gta_vi_evidence": "Ocean Beach street layout and minimap matching GTA VI leaked footage.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "f38135b41d3dc4c2228c",
-      "span": {
-        "source": "twitch-vod:2967131882",
-        "start": 8469.75,
-        "end": 8483.5
+        "source": "twitch-vod:2966961720",
+        "start": 12576.0,
+        "end": 12590.5
       },
       "theme": "mission",
-      "hook": "Player opens phone app to book a ride.",
-      "setup": "The player uses the RydeMe app on their phone to select a standard ride and book it.",
-      "payoff": "An NPC driver arrives in a white SUV and pulls up to pick up the player.",
-      "evidence": "Phone screen shows 'RydeMe' app, cost calculation, and confirmation 'Your driver is on the way' as the vehicle arrives.",
-      "score": 80.5,
-      "fingerprint": "0760e56d6965f1f2.a3bb3773727cffe7.d0757dc4ecccd7c7",
-      "gta_vi_evidence": "The smartphone displays 'RydeMe' trip details with Vice City locations and 'Jason & Lucia' appears at the top of the map interface earlier in the source.",
+      "hook": "Player draws a gun inside a crowded salon.",
+      "setup": "Jason walks into a salon and pulls a weapon on the employees.",
+      "payoff": "The stylist begs for mercy and the player runs out to a damaged blue car.",
+      "evidence": "The player points a gun inside the salon and runs outside as NPCs react.",
+      "score": 82.0,
+      "fingerprint": "9e4c581851626eee.151327a7e324e727.a7a565c5e664cc09",
+      "gta_vi_evidence": "On-screen text shows 'ELEGY (1990) DE JASON' and French dialogue for the stylist pleading.",
       "alternate_cuts": []
     },
     {
