@@ -319,6 +319,20 @@
         "e2c34b4acac6d6c6.98d87866f2f17675.f0e263cbe7edcdcd"
       ],
       "date": "2026-12-16T01:43:28Z"
+    },
+    {
+      "id": "8061317ec8b2fbd996cd",
+      "ranges": [
+        {
+          "source": "twitch-vod:2966476680",
+          "start": 1686.0,
+          "end": 1726.0
+        }
+      ],
+      "fingerprints": [
+        "c7070727e7e5e6e6.83038307279797a6.d89d7c64c98caa6c"
+      ],
+      "date": "2026-12-24T12:56:49Z"
     }
   ],
   "rejected": [
@@ -710,6 +724,28 @@
           "source": "twitch-vod:2966053996",
           "start": 26957.75,
           "end": 26971.5
+        }
+      ]
+    },
+    {
+      "id": "e39df3a03cf385a29f62",
+      "date": "2026-12-24T12:57:43Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed Two female characters inspecting an item indoors with dialogue in Portuguese generating curiosity about what they are looking at."
+    },
+    {
+      "id": "c5021fd9ba5b850d4d6e",
+      "date": "2026-12-24T12:58:17Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "67f15792704437e3376f",
+      "date": "2026-12-24T12:59:11Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit features GTA V mods rather than authentic Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2967131882",
+          "start": 8469.75,
+          "end": 8483.5
         }
       ]
     }
