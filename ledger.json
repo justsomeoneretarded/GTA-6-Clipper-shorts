@@ -333,6 +333,48 @@
         "c7070727e7e5e6e6.83038307279797a6.d89d7c64c98caa6c"
       ],
       "date": "2026-12-24T12:56:49Z"
+    },
+    {
+      "id": "94115ec710106b82f0d3",
+      "ranges": [
+        {
+          "source": "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
+          "start": 0.0,
+          "end": 21.0
+        }
+      ],
+      "fingerprints": [
+        "feefe7a5e5f1ecec.363774e5e0b4e4c0.6eafafeeebe3e3f2"
+      ],
+      "date": "2026-12-25T12:38:13Z"
+    },
+    {
+      "id": "89303840e06673da2d2a",
+      "ranges": [
+        {
+          "source": "twitch-vod:2968161311",
+          "start": 5385.0,
+          "end": 5408.5
+        }
+      ],
+      "fingerprints": [
+        "0000042426222406.1c9c9cbc9dafaf4f.73737379694c9404"
+      ],
+      "date": "2026-12-25T12:39:03Z"
+    },
+    {
+      "id": "8b856729d42bd87e24be",
+      "ranges": [
+        {
+          "source": "twitch-vod:2967613620",
+          "start": 23138.25,
+          "end": 23162.0
+        }
+      ],
+      "fingerprints": [
+        "2021010802060600.b392636fe97d5950.7353576f5d5d5919"
+      ],
+      "date": "2026-12-25T12:39:50Z"
     }
   ],
   "rejected": [
