@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T12:37:16Z",
+  "generated_at": "2026-12-25T22:14:05Z",
   "scanned": {
     "ede4a9dc7f68bc96c500": "2026-12-16T01:24:51Z",
     "ba17309d2a8e66e7b9a9": "2026-12-16T01:24:51Z",
@@ -750,7 +750,49 @@
     "8ff25f74319b3902495d": "2026-12-25T12:33:56Z",
     "e882b6afffe53774de33": "2026-12-25T12:34:43Z",
     "525685357189e1ddba96": "2026-12-25T12:35:14Z",
-    "affdbf1b990473442cd3": "2026-12-25T12:35:39Z"
+    "affdbf1b990473442cd3": "2026-12-25T12:35:39Z",
+    "b1548aa78f1f6e119cc4": "2026-12-25T22:00:56Z",
+    "0c340f44b496eb3c6b8f": "2026-12-25T22:00:56Z",
+    "2c752ff02fad7641a05d": "2026-12-25T22:00:56Z",
+    "0cc3f15331f3dca7358e": "2026-12-25T22:01:19Z",
+    "c0f21e8c9321af4135e1": "2026-12-25T22:01:19Z",
+    "7aa4583ca265d88f3fad": "2026-12-25T22:01:19Z",
+    "29e05d486ac84003ab24": "2026-12-25T22:02:06Z",
+    "e95a2210a5a6f093a3c6": "2026-12-25T22:02:30Z",
+    "0b43de4f994e0192947e": "2026-12-25T22:02:30Z",
+    "affdef3edc45db500180": "2026-12-25T22:02:30Z",
+    "7a8d4a28a160ee16a7c1": "2026-12-25T22:02:55Z",
+    "1a97b5a5c25cbbca6e8e": "2026-12-25T22:02:55Z",
+    "464150742dcd4cfb071d": "2026-12-25T22:02:55Z",
+    "9404c218a31f77722c71": "2026-12-25T22:03:21Z",
+    "65159b2620f8b51dc77d": "2026-12-25T22:03:57Z",
+    "822e0a03076485424851": "2026-12-25T22:03:57Z",
+    "b78f5ac09f5875fca43d": "2026-12-25T22:03:57Z",
+    "7b04ceb249543f53cfed": "2026-12-25T22:04:24Z",
+    "80dacf8e6f1fdd11b88a": "2026-12-25T22:04:24Z",
+    "69242dc3f9714a27c483": "2026-12-25T22:04:24Z",
+    "8d6cbc52b5e27a093c9c": "2026-12-25T22:05:20Z",
+    "c750293696e1b2dc6237": "2026-12-25T22:07:30Z",
+    "53e9a923fac4b5788285": "2026-12-25T22:07:30Z",
+    "d4fbb29c5cbff282711d": "2026-12-25T22:07:30Z",
+    "f902082c958496cc5b72": "2026-12-25T22:07:48Z",
+    "dc2fd0ec798af06474cf": "2026-12-25T22:07:48Z",
+    "43a53105490aa4668742": "2026-12-25T22:07:48Z",
+    "008ac36c82551ead949f": "2026-12-25T22:08:35Z",
+    "31c766444f2fb13c6e1c": "2026-12-25T22:09:10Z",
+    "e6ce81093852d3fb12fb": "2026-12-25T22:09:10Z",
+    "4cdc096abe474410f6cc": "2026-12-25T22:09:10Z",
+    "15399aa9b1eebf00d54e": "2026-12-25T22:09:27Z",
+    "0be3565fd1e51680b030": "2026-12-25T22:09:27Z",
+    "fc855cd4bdee1c80d907": "2026-12-25T22:09:27Z",
+    "863826d427c79021ae4c": "2026-12-25T22:09:53Z",
+    "4126bd3193a53a44c554": "2026-12-25T22:10:15Z",
+    "b86dbba2091589f1b295": "2026-12-25T22:10:15Z",
+    "7dff991527a03d0d6897": "2026-12-25T22:10:15Z",
+    "98b72958da42499d6d3b": "2026-12-25T22:10:40Z",
+    "f8c784ddff3e55ed0552": "2026-12-25T22:11:28Z",
+    "cb95259b08cc51c2ef76": "2026-12-25T22:11:54Z",
+    "21990e53e440440dd1de": "2026-12-25T22:12:22Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -832,40 +874,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-vod:2948916715": {
-      "key": "twitch-vod:2948916715",
-      "url": "https://www.twitch.tv/videos/2948916715",
-      "platform": "twitch-vod",
-      "title": "GTA 6 - EL ROBO MAS EPICO! #17",
-      "creator": "VEGETTA777",
-      "duration": 11673.0,
-      "views": 110074,
-      "published": "2026-12-04T14:31:04Z",
-      "rights": "unspecified",
-      "anchors": [
-        5376.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2949040551": {
-      "key": "twitch-vod:2949040551",
-      "url": "https://www.twitch.tv/videos/2949040551",
-      "platform": "twitch-vod",
-      "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
-      "creator": "Shylily",
-      "duration": 27234.0,
-      "views": 234137,
-      "published": "2026-12-04T17:23:12Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2949496936": {
       "key": "twitch-vod:2949496936",
@@ -981,11 +989,13 @@
       "title": "MERRY CHRISTMAS EVE PROFESSIONAL MODE TIME | GTA6 | !sub !prime !discord !youtube",
       "creator": "muvaellaivy",
       "duration": 9839.0,
-      "views": 10578,
+      "views": 10820,
       "published": "2026-12-25T02:49:33Z",
       "rights": "unspecified",
       "anchors": [
-        5431.0
+        5431.0,
+        4084.0,
+        9196.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -994,23 +1004,6 @@
     }
   },
   "moments": [
-    {
-      "id": "cc2b276d3a99a64e0ccd",
-      "span": {
-        "source": "twitch-vod:2948916715",
-        "start": 1925.75,
-        "end": 1949.5
-      },
-      "theme": "mission",
-      "hook": "Kordell orders Nate at gunpoint to check the bag, creating immediate tension.",
-      "setup": "Nate opens the duffel bag while Kordell holds him at gunpoint.",
-      "payoff": "Nate discovers protein powder and money missing, and Kordell shoots him.",
-      "evidence": "Kordell forces Nate to check the bag, Nate finds protein powder instead of cash, panics, and is subsequently shot by Kordell.",
-      "score": 89.75,
-      "fingerprint": "7b0bab9ad2d4e403.868599c4eecac0c8.c5e6a727f3f09070",
-      "gta_vi_evidence": "Cutscene featuring GTA VI characters Lucia and Jason in airport worker vests being held at gunpoint by Kordell.",
-      "alternate_cuts": []
-    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1094,6 +1087,23 @@
       "score": 86.5,
       "fingerprint": "0000042426222406.1c9c9cbc9dafaf4f.73737379694c9404",
       "gta_vi_evidence": "Lucia Caminos speaking from the Hamlet Correctional Facility over the prison telephone to Jason.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "9f27c7322e88b90ec72e",
+      "span": {
+        "source": "twitch-vod:2968161311",
+        "start": 4029.0,
+        "end": 4053.5
+      },
+      "theme": "mission",
+      "hook": "Need you with me while I make this delivery.",
+      "setup": "The player drives a boat through a swamp while discussing local dangers and approaching a camp.",
+      "payoff": "An alligator appears in the water right before the mission fails and the pause menu appears.",
+      "evidence": "The player pilots the boat past bridges and islands, talks about crocodiles, approaches a dock, and encounters an alligator at 37 seconds.",
+      "score": 86.0,
+      "fingerprint": "b327071c04161370.ebe7c7bfff9bb379.1f393123091f4ddc",
+      "gta_vi_evidence": "The pause menu at 38.5 seconds displays the Roman numeral VI and 'GONE FISHING'.",
       "alternate_cuts": []
     },
     {
@@ -1213,23 +1223,6 @@
       "score": 81.5,
       "fingerprint": "2021010802060600.b392636fe97d5950.7353576f5d5d5919",
       "gta_vi_evidence": "The pause menu shows the VI logo and Chapter 3 Safe Word.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "865434ba63379977d157",
-      "span": {
-        "source": "twitch-vod:2949040551",
-        "start": 21545.0,
-        "end": 21558.0
-      },
-      "theme": "party",
-      "hook": "A performer steps center stage in a cowboy hat as the crowd cheers.",
-      "setup": "The host takes the mic in front of a neon Ladies Night backdrop.",
-      "payoff": "The performer dances and hypes up the venue while the crowd raises their hands.",
-      "evidence": "The camera pans to the stage where the cowboy-hat-wearing host interacts with the energized bar patrons.",
-      "score": 80.5,
-      "fingerprint": "c843034363636363.c098cfde4e4e787c.f72434385a796968",
-      "gta_vi_evidence": "Confirmed Grand Theft Auto VI bar scene featuring NPC crowd reactions and stage lighting authentic to the leak.",
       "alternate_cuts": []
     },
     {
