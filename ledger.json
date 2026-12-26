@@ -389,21 +389,23 @@
         "86ccccc447179b9c.8e5edcdc6c74909d.8e5edcdc6c74109d"
       ],
       "date": "2026-12-26T12:02:20Z"
+    },
+    {
+      "id": "13bb08b8b40799362214",
+      "ranges": [
+        {
+          "source": "twitch-vod:2969384579",
+          "start": 826.0,
+          "end": 836.1
+        }
+      ],
+      "fingerprints": [
+        "dc7973634140c0c0.9911632161c0c9c0.9b8f4f0f07c7c1c1"
+      ],
+      "date": "2026-12-26T21:12:55Z"
     }
   ],
   "rejected": [
-    {
-      "id": "8419f3d8e52afe3f2b45",
-      "date": "2026-12-12T21:07:55Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains fan-made modded footage and fake UI elements rather than actual Grand Theft Auto VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2956843661",
-          "start": 3604.5,
-          "end": 3627.0
-        }
-      ]
-    },
     {
       "id": "7fb55adef017bf339f09",
       "date": "2026-12-13T20:21:48Z",
@@ -778,6 +780,18 @@
           "source": "twitch-vod:2968588997",
           "start": 3435.0,
           "end": 3457.0
+        }
+      ]
+    },
+    {
+      "id": "3fa0fe35c5c1c349c648",
+      "date": "2026-12-26T21:12:23Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit uses Grand Theft Auto V mods rather than authentic Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2968674310",
+          "start": 4199.0,
+          "end": 4216.0
         }
       ]
     }
