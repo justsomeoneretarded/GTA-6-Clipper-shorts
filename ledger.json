@@ -375,21 +375,23 @@
         "2021010802060600.b392636fe97d5950.7353576f5d5d5919"
       ],
       "date": "2026-12-25T12:39:50Z"
+    },
+    {
+      "id": "898de03f32c01fa3b9c2",
+      "ranges": [
+        {
+          "source": "twitch-clip:CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+          "start": 0.0,
+          "end": 10.0
+        }
+      ],
+      "fingerprints": [
+        "86ccccc447179b9c.8e5edcdc6c74909d.8e5edcdc6c74109d"
+      ],
+      "date": "2026-12-26T12:02:20Z"
     }
   ],
   "rejected": [
-    {
-      "id": "eb8c961473cccfbd3e21",
-      "date": "2026-12-11T22:25:31Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip contains Grand Theft Auto V gameplay instead of Grand Theft Auto VI, failing the primary scope requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2954991757",
-          "start": 9673.5,
-          "end": 9684.0
-        }
-      ]
-    },
     {
       "id": "8419f3d8e52afe3f2b45",
       "date": "2026-12-12T21:07:55Z",
@@ -766,6 +768,18 @@
       "id": "89a4cd77243a92609d3d",
       "date": "2026-12-25T22:15:14Z",
       "reason": "Final editorial review rejected this cut. The edit captures a streamer boasting about fighting an alligator while navigating a boat through swamp waters, but the clip merely cuts to a still alligator in the water at the very end without showing any act"
+    },
+    {
+      "id": "50268c127fa7f2c8278b",
+      "date": "2026-12-26T12:01:48Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video shows modded or roleplay footage rather than confirmed Grand Theft Auto VI gameplay, failing verification standards.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2968588997",
+          "start": 3435.0,
+          "end": 3457.0
+        }
+      ]
     }
   ]
 }
