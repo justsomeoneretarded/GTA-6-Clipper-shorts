@@ -1,80 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T21:11:33Z",
+  "generated_at": "2026-12-27T12:05:45Z",
   "scanned": {
-    "4a27418625f3c2ae4f69": "2026-12-16T23:29:35Z",
-    "cad42f23fc5c0e953a81": "2026-12-16T23:29:35Z",
-    "87519cf2ba66a48543af": "2026-12-16T23:29:35Z",
-    "7b5435ba14fc49eab85a": "2026-12-16T23:29:57Z",
-    "7eaa145279a5ad51cd25": "2026-12-16T23:29:57Z",
-    "2fe01c1d1bf63ab1aa32": "2026-12-16T23:29:57Z",
-    "0e766a200bf741e966a4": "2026-12-16T23:30:56Z",
-    "7c2ce75a79a3fb9238d9": "2026-12-16T23:31:25Z",
-    "014495b0b9ff12c6535b": "2026-12-16T23:31:25Z",
-    "d42af7d19428a025e0ad": "2026-12-16T23:31:25Z",
-    "8babbddb714d7083eb69": "2026-12-16T23:31:44Z",
-    "855304a2bfd5dbcd0d6d": "2026-12-16T23:31:44Z",
-    "4cdd8526da3b03c39e00": "2026-12-16T23:31:44Z",
-    "d0ac30d98fea1afa1338": "2026-12-16T23:32:43Z",
-    "b49bddf6adff56389078": "2026-12-16T23:33:10Z",
-    "7eafc30f6e454b57be66": "2026-12-16T23:33:10Z",
-    "ba952549143a5cc2ce26": "2026-12-16T23:33:10Z",
-    "719277c2b23771ee500f": "2026-12-16T23:33:32Z",
-    "b756cfcd64d3431ca721": "2026-12-16T23:33:32Z",
-    "023ebdc1206acf8d8817": "2026-12-16T23:33:32Z",
-    "e672f0b3650c9c120f14": "2026-12-16T23:34:32Z",
-    "e263312278fd9359f8c7": "2026-12-16T23:34:59Z",
-    "a9ed6f1971db2db1aef5": "2026-12-16T23:34:59Z",
-    "07110108080160c1fe93": "2026-12-16T23:34:59Z",
-    "462312b402165d4dfe5b": "2026-12-16T23:35:31Z",
-    "9bfd1d715b09740846c1": "2026-12-16T23:35:31Z",
-    "eca341743aba864396a7": "2026-12-16T23:35:31Z",
-    "6951f4fa3e709f84eb8d": "2026-12-16T23:36:01Z",
-    "b5991a07e4184a7438e9": "2026-12-16T23:36:33Z",
-    "9db289ed998a6f5f17c4": "2026-12-16T23:36:33Z",
-    "5e0d346cc2151bae55dd": "2026-12-16T23:36:33Z",
-    "1facf98292a6a069a29e": "2026-12-16T23:36:58Z",
-    "234efa089a3fff70f074": "2026-12-16T23:36:58Z",
-    "e1b0f6aaad18aa8cea94": "2026-12-16T23:36:58Z",
-    "4043cf016eb99f267493": "2026-12-16T23:37:29Z",
-    "02491c24ac3dec9e8a92": "2026-12-16T23:37:59Z",
-    "9453baa03ba59cc9cec3": "2026-12-16T23:37:59Z",
-    "610b0fa8ff3ce29dd134": "2026-12-16T23:37:59Z",
-    "451465a2b9d3bd3a3d3c": "2026-12-16T23:38:35Z",
-    "b597770f85e9b9c5ed4e": "2026-12-16T23:38:35Z",
-    "c0987c4b386e53a7d0ff": "2026-12-16T23:38:35Z",
-    "1fc55e1e553297c64f4b": "2026-12-16T23:39:04Z",
-    "771c2c7e5bc0ad933054": "2026-12-16T23:39:21Z",
-    "0073c561bee74abf78c1": "2026-12-16T23:39:21Z",
-    "74bb830411fab6fd664b": "2026-12-16T23:39:54Z",
-    "9b4db56d3623cb7d3e86": "2026-12-17T11:49:31Z",
-    "16e9a2c19b4a3b9c3a6e": "2026-12-17T11:49:31Z",
-    "f27b35b2a038834fd838": "2026-12-17T11:49:31Z",
-    "082d19b143d715949ea9": "2026-12-17T11:49:53Z",
-    "a7717e2a2c50cd827d61": "2026-12-17T11:49:53Z",
-    "bde6652993b81ec45bab": "2026-12-17T11:49:53Z",
-    "c49d8c9eea0cfa1cd135": "2026-12-17T11:50:37Z",
-    "c6923822d87307978276": "2026-12-17T11:50:58Z",
-    "312ccead9b1807709613": "2026-12-17T11:50:58Z",
-    "060f0553c39f6f38ea47": "2026-12-17T11:50:58Z",
-    "bfeb6093291f84bd1086": "2026-12-17T11:51:15Z",
-    "bbedc0b19d85018883ab": "2026-12-17T11:51:15Z",
-    "1c66c7389a2236d58b2d": "2026-12-17T11:51:15Z",
-    "6aa3d14a18a61abaf69d": "2026-12-17T11:51:47Z",
-    "f5800a50897ea97337ed": "2026-12-17T11:52:13Z",
-    "a4f4051bd549d4dc0f02": "2026-12-17T11:52:13Z",
-    "c6019c8420278983e1ee": "2026-12-17T11:52:13Z",
-    "47df00164dd0f1dcb1a4": "2026-12-17T11:52:45Z",
-    "3378b4e07ef0acc777a8": "2026-12-17T11:52:45Z",
-    "3b49652b13ee101a6de2": "2026-12-17T11:52:45Z",
-    "fab791802db02e7c68de": "2026-12-17T11:53:32Z",
-    "4cef4d95276fe3c5de45": "2026-12-17T11:53:57Z",
-    "16778d4573857e5a65f1": "2026-12-17T11:53:57Z",
-    "70f01a69277746ee18fc": "2026-12-17T11:53:57Z",
-    "527b5bf8b532a3abf655": "2026-12-17T11:54:52Z",
-    "c5cb24769175a109d88c": "2026-12-17T11:55:00Z",
-    "a9fc04db0a781fe3b877": "2026-12-17T11:55:09Z",
-    "19002aed8fe4f0bad7fb": "2026-12-17T11:55:36Z",
     "1bb3107abf3a392e445e": "2026-12-17T11:55:52Z",
     "376428872cd5b20f45c2": "2026-12-17T11:56:05Z",
     "bad361f15cece0ee2b3c": "2026-12-17T11:56:16Z",
@@ -796,7 +723,33 @@
     "cdb1137b03c555e4178e": "2026-12-26T21:07:52Z",
     "1aba0a63257c00c062b4": "2026-12-26T21:08:21Z",
     "9e8ef2528366b090dde4": "2026-12-26T21:08:51Z",
-    "c352011f87cfe4b89887": "2026-12-26T21:09:25Z"
+    "c352011f87cfe4b89887": "2026-12-26T21:09:25Z",
+    "c02ef3d21e88b2ce0a62": "2026-12-27T11:56:19Z",
+    "971d47702363690d3dd8": "2026-12-27T11:56:19Z",
+    "f3931895d844bd8140e8": "2026-12-27T11:56:19Z",
+    "2cc2e772fab786708caf": "2026-12-27T11:56:42Z",
+    "966fa31c665fa89844c6": "2026-12-27T11:56:42Z",
+    "c23a6230cfb49c08c87b": "2026-12-27T11:56:42Z",
+    "8399c64478d3d6fddbbe": "2026-12-27T11:57:10Z",
+    "87482d8500002dc127dc": "2026-12-27T11:57:42Z",
+    "ce055fa730cd8cb0eb21": "2026-12-27T11:57:42Z",
+    "3a004afe05097e95ff5c": "2026-12-27T11:57:42Z",
+    "89b50fe273db3996c62b": "2026-12-27T11:58:04Z",
+    "1c3081df4e60f46057e7": "2026-12-27T11:58:04Z",
+    "0b8fffb955039cd39cb6": "2026-12-27T11:58:04Z",
+    "4eb5c740eef8b45da341": "2026-12-27T11:58:43Z",
+    "d06f2a8a62b5ef863d9b": "2026-12-27T11:59:18Z",
+    "dc126ef48ad369048282": "2026-12-27T11:59:24Z",
+    "795df1b6f49f40482150": "2026-12-27T11:59:32Z",
+    "80d9948f52b25f2ef29b": "2026-12-27T11:59:43Z",
+    "5d9d2ce167f679f111ff": "2026-12-27T12:00:01Z",
+    "2e27fda2588ddf4302f8": "2026-12-27T12:00:20Z",
+    "52be8938ba7c2f05a7a6": "2026-12-27T12:00:55Z",
+    "6285b54b595739ff18e4": "2026-12-27T12:01:02Z",
+    "4d6bc27998f95b26c080": "2026-12-27T12:01:10Z",
+    "1a71899cc579fbe2dd04": "2026-12-27T12:01:20Z",
+    "c5644c79a77bec4ea1ec": "2026-12-27T12:01:32Z",
+    "fba3ec4ce0bf80abb208": "2026-12-27T12:02:02Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -879,40 +832,37 @@
       "recording": false,
       "recorded": "2026-12-25T10:20:22Z"
     },
-    "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04": {
-      "key": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
-      "url": "https://clips.twitch.tv/SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
+    "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt": {
+      "key": "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+      "url": "https://clips.twitch.tv/StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
       "platform": "twitch-clip",
-      "title": "mais 1",
-      "creator": "EdPlayer1",
-      "duration": 30.0,
-      "views": 2,
-      "published": "2026-12-06T18:10:18Z",
+      "title": "baby dodo",
+      "creator": "Elina",
+      "duration": 60.0,
+      "views": 169,
+      "published": "2026-12-26T22:57:53Z",
       "rights": "unspecified",
       "anchors": [],
-      "parent": "twitch-vod:2950643825",
-      "parent_offset": 3730.0,
-      "recording": false,
-      "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-vod:2950643825": {
-      "key": "twitch-vod:2950643825",
-      "url": "https://www.twitch.tv/videos/2950643825",
-      "platform": "twitch-vod",
-      "title": "🎮 GTA 6, Capítulo 3: bora pra live!",
-      "creator": "EdPlayer1",
-      "duration": 12283.0,
-      "views": 13,
-      "published": "2026-12-06T02:24:36Z",
-      "rights": "unspecified",
-      "anchors": [
-        3730.0,
-        8657.0
-      ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-clip:TacitCogentLEDAMPTropPunch-QGkdgP-5Bm2u7eDw": {
+      "key": "twitch-clip:TacitCogentLEDAMPTropPunch-QGkdgP-5Bm2u7eDw",
+      "url": "https://clips.twitch.tv/TacitCogentLEDAMPTropPunch-QGkdgP-5Bm2u7eDw",
+      "platform": "twitch-clip",
+      "title": "this is why you shouldn't put boats on autopilot",
+      "creator": "Ramez05",
+      "duration": 40.0,
+      "views": 2,
+      "published": "2026-12-27T05:02:59Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2969938671",
+      "parent_offset": 4614.0,
+      "recording": false,
+      "recorded": "2026-12-27T05:01:40Z"
     },
     "twitch-vod:2951665012": {
       "key": "twitch-vod:2951665012",
@@ -1006,20 +956,19 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2968674310": {
-      "key": "twitch-vod:2968674310",
-      "url": "https://www.twitch.tv/videos/2968674310",
+    "twitch-vod:2969300942": {
+      "key": "twitch-vod:2969300942",
+      "url": "https://www.twitch.tv/videos/2969300942",
       "platform": "twitch-vod",
-      "title": "UNE BADDIES QUI SLAY SUR GTA 6",
-      "creator": "KandiCabri",
-      "duration": 11250.0,
-      "views": 25170,
-      "published": "2026-12-25T19:30:20Z",
+      "title": "1 GAME OF CS2 - More main story GTA6 | !steelseries !giveaway #ad !csmoney 😱😳🔴",
+      "creator": "dorozea",
+      "duration": 22580.0,
+      "views": 51910,
+      "published": "2026-12-26T14:01:24Z",
       "rights": "unspecified",
       "anchors": [
-        4219.0,
-        5169.0,
-        6336.0
+        12732.0,
+        12960.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1033,7 +982,7 @@
       "title": "【GTA VI】stream ends when i panic #kfp #キアライブ #kfp #キアライブ",
       "creator": "kiara",
       "duration": 1631.0,
-      "views": 4893,
+      "views": 5015,
       "published": "2026-12-26T16:06:46Z",
       "rights": "unspecified",
       "anchors": [
@@ -1045,9 +994,63 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2969938671": {
+      "key": "twitch-vod:2969938671",
+      "url": "https://www.twitch.tv/videos/2969938671",
+      "platform": "twitch-vod",
+      "title": "Ch. 1✅2nd Playthrough🟥NEW !giveaway🟥Grand Theft Auto VI Gameplay",
+      "creator": "Ramez05",
+      "duration": 29401,
+      "views": 8,
+      "published": "2026-12-27T03:44:46Z",
+      "rights": "unspecified",
+      "anchors": [
+        4614.0,
+        10424.0,
+        29281
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": true,
+      "recorded": ""
     }
   },
   "moments": [
+    {
+      "id": "c213417c0c4f7b7b2a0f",
+      "span": {
+        "source": "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+        "start": 25.5,
+        "end": 36.5
+      },
+      "theme": "comedy",
+      "hook": "An older bearded man addresses a hatched bird creature on a dashboard.",
+      "setup": "The man approaches the hatched bird and leans in close to welcome it.",
+      "payoff": "The bird attacks his finger, resulting in bloody hands and a comical fall.",
+      "evidence": "The man approaches, gets bitten on the finger, screams, and falls over furniture.",
+      "score": 90.0,
+      "fingerprint": "90105fd9ac58d8b3.723095151418141a.e8ebebf9b1305812",
+      "gta_vi_evidence": "Official Grand Theft Auto VI cinematic sequence featuring recognizable characters.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+            "start": 16.5,
+            "end": 36.5
+          },
+          "theme": "comedy",
+          "hook": "A strange hairless bird stands in an RV with two characters watching.",
+          "setup": "The camera pans across an RV interior where a man and woman observe the unusual bird.",
+          "payoff": "The man tries to interact with the bird, gets bitten, and tumbles backward in panic.",
+          "evidence": "Full sequence showing the bird in the RV, the man approaching it, getting bitten, and falling backward.",
+          "score": 82.5,
+          "fingerprint": "90105fd9ac58d8b3.723095151418141a.e8ebebf9b1305812",
+          "gta_vi_evidence": "Official Grand Theft Auto VI cinematic characters in the Leonida setting.",
+          "alternate_cuts": []
+        }
+      ]
+    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1134,23 +1137,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "75de434c3efc9154d6df",
-      "span": {
-        "source": "twitch-vod:2968674310",
-        "start": 4199.0,
-        "end": 4216.0
-      },
-      "theme": "chase",
-      "hook": "Lucia runs across the street and ambushes a motorcyclist.",
-      "setup": "Lucia pulls a man off his motorcycle and rides away briefly before falling.",
-      "payoff": "The NPC retaliates by pulling a firearm, shooting the player, and running them over with a truck.",
-      "evidence": "Lucia sprints across the intersection, pulls the biker off the vehicle, mounts the bike, crashes, gets back up, confronts the armed NPC, and gets shot and run over by a truck.",
-      "score": 86.0,
-      "fingerprint": "9909a9d9cac2d2f2.2e0d8927337271c1.60ade1f4f6b2f0f8",
-      "gta_vi_evidence": "Lucia character model, Vice City-style hud elements, and distinctive graphics engine confirm Grand Theft Auto VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
       "id": "5abb0731334414850873",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -1185,40 +1171,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "59a3eec73186b4bc73b2",
-      "span": {
-        "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
-        "start": 12.0,
-        "end": 29.5
-      },
-      "theme": "mission",
-      "hook": "Lucia walks out of the container into the port at night.",
-      "setup": "Lucia searches containers and receives an urgent alert about a tracker in motion.",
-      "payoff": "A shipping container labeled SCOOP is hoisted into the air by a crane while characters react.",
-      "evidence": "Lucia exits the container, hears about a moving tracker, and watches the container lift into the air.",
-      "score": 84.0,
-      "fingerprint": "80c9c8c8ccdc9c98.6133333139313109.0c08a82830303c3a",
-      "gta_vi_evidence": "Lucia character model, port setting at night, and dialogue regarding a tracker and container movement.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-clip:SeductiveAlluringCaribouRitzMitz-cwjM0rZ1K0DpSB04",
-            "start": 16.5,
-            "end": 29.5
-          },
-          "theme": "mission",
-          "hook": "Lucia steps out of the container looking around the port.",
-          "setup": "Lucia speaks about where something could be hidden before getting an urgent call.",
-          "payoff": "The container is hoisted up into the air by a crane.",
-          "evidence": "Lucia steps out, receives the tracker warning, and watches the container lift.",
-          "score": 82.0,
-          "fingerprint": "80c9c8c8ccdc9c98.6133333139313109.0c08a82830303c3a",
-          "gta_vi_evidence": "Lucia character model and dialogue about a moving tracker.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "c7edddb97f74a00e1488",
       "span": {
         "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
@@ -1233,6 +1185,23 @@
       "score": 83.5,
       "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
       "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "08965cb59151020f7685",
+      "span": {
+        "source": "twitch-clip:TacitCogentLEDAMPTropPunch-QGkdgP-5Bm2u7eDw",
+        "start": 16.0,
+        "end": 35.0
+      },
+      "theme": "stunt",
+      "hook": "The player tries to jump from a moving boat onto a larger vessel at sea.",
+      "setup": "The player maneuvers a small boat toward a larger ship, climbs out of the driver seat, and jumps.",
+      "payoff": "The player misses the jump, falls into the ocean, and watches the boat drift away into the sunset.",
+      "evidence": "The player jumps from the boat at 23.5 seconds, falls into the water, and watches the boat float away while reacting with laughter.",
+      "score": 83.0,
+      "fingerprint": "f1f0f8f8323371e2.e0e0e05b72fcedee.fdbfb7fdfaf1fdca",
+      "gta_vi_evidence": "Map and menu UI at the top displays 'JASON & LUCIA' and character switching icons are visible throughout.",
       "alternate_cuts": []
     },
     {
@@ -1267,6 +1236,23 @@
       "score": 82.0,
       "fingerprint": "86ccccc447179b9c.8e5edcdc6c74909d.8e5edcdc6c74109d",
       "gta_vi_evidence": "The main screen shows VI branding and menu text for Chapter 4 during the pool scene.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "9bfb0706dcfab26960dc",
+      "span": {
+        "source": "twitch-vod:2969300942",
+        "start": 12792.0,
+        "end": 12818.0
+      },
+      "theme": "mission",
+      "hook": "The character stops applying lotion and receives direction to push in tighter.",
+      "setup": "The player is rubbing lotion on Sasha by the pool while receiving prompts.",
+      "payoff": "The camera pans around as another character interrupts and demands their turn.",
+      "evidence": "Character movements, camera prompts, and dialogue by the pool.",
+      "score": 81.75,
+      "fingerprint": "6969653213585c7e.7b73e7b41a185972.6b6d6d3033515476",
+      "gta_vi_evidence": "On-screen prompt Spread lotion on Sasha and HUD elements confirming GTA VI gameplay.",
       "alternate_cuts": []
     },
     {
