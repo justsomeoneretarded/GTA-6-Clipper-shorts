@@ -794,6 +794,40 @@
           "end": 4216.0
         }
       ]
+    },
+    {
+      "id": "70a51d46d9becdf345a3",
+      "date": "2026-12-27T12:06:40Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is a fake fan-made concept trailer or cinematic using generated or non-official assets, not actual verified Grand Theft Auto VI gameplay or official cinematic sequences from Rockstar Games."
+    },
+    {
+      "id": "9f665540d69cef3161cf",
+      "date": "2026-12-27T12:07:30Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "12957c0ab38998f3a624",
+      "date": "2026-12-27T12:08:43Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses unofficial fan-made content or mods, failing the strict requirement for confirmed GTA VI footage.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2969300942",
+          "start": 12792.0,
+          "end": 12818.0
+        }
+      ]
+    },
+    {
+      "id": "738328f27db464c226c3",
+      "date": "2026-12-27T12:09:46Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip contains fan-made or unofficial non-GTA VI renders and does not meet the verification scope.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+          "start": 16.5,
+          "end": 36.5
+        }
+      ]
     }
   ]
 }
