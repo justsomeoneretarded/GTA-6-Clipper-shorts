@@ -407,23 +407,6 @@
   ],
   "rejected": [
     {
-      "id": "7fb55adef017bf339f09",
-      "date": "2026-12-13T20:21:48Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features modded GTA V rather than genuine GTA VI gameplay, making the subject invalid.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2957058753",
-          "start": 4641.0,
-          "end": 4653.0
-        }
-      ]
-    },
-    {
-      "id": "a4801fcf299514ebda74",
-      "date": "2026-12-13T20:22:43Z",
-      "reason": "The finished edit lacks a standout payoff supported by the footage. The edit captures a complete gameplay interaction with mission objectives and dialogue that confirms genuine GTA VI content, delivered clearly with streamer reaction."
-    },
-    {
       "id": "66b04059c12ecba89b6e",
       "date": "2026-12-14T23:12:13Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains Grand Theft Auto V mods or roleplay instead of genuine GTA VI gameplay.",
@@ -826,6 +809,42 @@
           "source": "twitch-clip:StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
           "start": 16.5,
           "end": 36.5
+        }
+      ]
+    },
+    {
+      "id": "5e2f32e636402bff9662",
+      "date": "2026-12-27T21:41:29Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit showcases a GTA V roleplay server rather than genuine Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2969755018",
+          "start": 6358.0,
+          "end": 6368.0
+        }
+      ]
+    },
+    {
+      "id": "9947b06bf3c44466ebb2",
+      "date": "2026-12-27T21:42:50Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded gameplay with third-party elements rather than verified Grand Theft Auto VI game content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2969948640",
+          "start": 5217.0,
+          "end": 5250.5
+        }
+      ]
+    },
+    {
+      "id": "71d45b5bcf6fef37360b",
+      "date": "2026-12-27T21:43:22Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features GTA V gameplay instead of Grand Theft Auto VI.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2969696399",
+          "start": 10023.75,
+          "end": 10034.0
         }
       ]
     }
