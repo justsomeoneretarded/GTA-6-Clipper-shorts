@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T21:40:57Z",
+  "generated_at": "2026-12-28T14:45:56Z",
   "scanned": {
-    "4580902a71917688e3dd": "2026-12-17T21:30:53Z",
-    "f6de4280a885ed95bec7": "2026-12-17T21:30:53Z",
-    "4f9c73f07f1de0935bc2": "2026-12-17T21:30:53Z",
-    "4f7b0718fa11ef0a1a6c": "2026-12-17T21:31:16Z",
-    "f959755b89e9e17a71f9": "2026-12-17T21:31:16Z",
-    "9ae33224dc25d6325ae2": "2026-12-17T21:31:16Z",
-    "ccb3627479dea26b1696": "2026-12-17T21:31:48Z",
-    "dd799cbde5c85b2e8408": "2026-12-17T21:32:00Z",
-    "b0d01184748de3803a3d": "2026-12-17T21:32:35Z",
-    "9121fe561afdf1a1741c": "2026-12-17T21:32:59Z",
-    "14492ed38e0f6981e568": "2026-12-17T21:34:38Z",
-    "273cd56dbc7360305433": "2026-12-17T21:35:12Z",
-    "8792c5e3126340246704": "2026-12-18T11:29:55Z",
-    "842eb2e003e9500da40e": "2026-12-18T11:29:55Z",
-    "01dd151042899b795a04": "2026-12-18T11:29:55Z",
-    "9f4048bea6f1e61c1669": "2026-12-18T11:30:36Z",
-    "d185a3992a316862c86a": "2026-12-18T11:30:43Z",
-    "562616e841f9d3db2b4f": "2026-12-18T11:30:54Z",
-    "08f756dc54d67fbd6629": "2026-12-18T11:32:36Z",
-    "ae7e0352044c705f0696": "2026-12-18T11:33:03Z",
-    "53d9202abf68637e9de0": "2026-12-18T11:33:10Z",
-    "9408fa3f47b4c379c745": "2026-12-18T11:33:57Z",
-    "cc14ab5b6b56caa5fa90": "2026-12-18T11:34:03Z",
-    "cc2a1ecfac851a3cf07b": "2026-12-18T11:34:11Z",
-    "42babbcc1cb46cdd7b61": "2026-12-18T11:35:10Z",
-    "1c8a583179201002af7f": "2026-12-18T11:35:35Z",
-    "a512eee8f60e1e5866cd": "2026-12-18T11:35:43Z",
-    "a330a7b859bf29b7d017": "2026-12-18T11:35:51Z",
-    "bc721ab8d3c78e5aad43": "2026-12-18T11:36:29Z",
-    "ce54559b9b94800232c7": "2026-12-18T11:36:41Z",
-    "737691b198f12a9b2f9d": "2026-12-18T11:36:51Z",
-    "81919365c7261792605a": "2026-12-18T11:37:21Z",
     "e933db83a363c3cafaeb": "2026-12-18T21:15:41Z",
     "39fb51c950ad83be0fd7": "2026-12-18T21:15:41Z",
     "319d54abbc88a015e953": "2026-12-18T21:15:41Z",
@@ -761,9 +729,50 @@
     "3159ac4914acaa888ed0": "2026-12-27T21:38:07Z",
     "ce1d03f392803b25f17f": "2026-12-27T21:38:17Z",
     "faac1b97f0e5c05bfe48": "2026-12-27T21:38:17Z",
-    "e8d9c4092fc3ac831fcb": "2026-12-27T21:38:36Z"
+    "e8d9c4092fc3ac831fcb": "2026-12-27T21:38:36Z",
+    "80732ec694e94071ab5a": "2026-12-28T14:37:25Z",
+    "49e741297fa3df1fa4d5": "2026-12-28T14:37:25Z",
+    "cf4f60637fac42583dc8": "2026-12-28T14:37:25Z",
+    "88bfbcc16a13193e9330": "2026-12-28T14:37:57Z",
+    "8ebf2128b1bc72a95a46": "2026-12-28T14:37:57Z",
+    "290283c725c36539d450": "2026-12-28T14:37:57Z",
+    "5a0aa69a2ec9ce2a168a": "2026-12-28T14:38:36Z",
+    "06c9f262d641eec29005": "2026-12-28T14:39:01Z",
+    "62bcb39e52075c70c0c4": "2026-12-28T14:39:01Z",
+    "6dea104459b045c13a9c": "2026-12-28T14:39:01Z",
+    "90d0cf20119c0ed3257c": "2026-12-28T14:39:50Z",
+    "0c6587402b570ff054a6": "2026-12-28T14:40:03Z",
+    "67e8789fee35d66aa1e1": "2026-12-28T14:40:15Z",
+    "598a0c3460d078582428": "2026-12-28T14:40:51Z",
+    "8e84dd19ba6b7b9f2f99": "2026-12-28T14:41:07Z",
+    "2e5dd185f199ea583273": "2026-12-28T14:41:15Z",
+    "e6d8f4bca4b3e3bc1515": "2026-12-28T14:41:29Z",
+    "c2afc9cf570360838f7d": "2026-12-28T14:41:38Z",
+    "43124d145b09032bdacb": "2026-12-28T14:41:49Z",
+    "a08f46b25cb361cbbd0f": "2026-12-28T14:42:03Z",
+    "78a5468615f9458b971b": "2026-12-28T14:42:36Z",
+    "a7851643c42472f830af": "2026-12-28T14:42:46Z",
+    "db81f0d35ae1b74bb72b": "2026-12-28T14:42:57Z",
+    "b4e048537a6fdd8bfb7b": "2026-12-28T14:43:05Z",
+    "b313dd0f3f4d9833b74f": "2026-12-28T14:43:13Z"
   },
   "sources": {
+    "twitch-clip:AmazingSarcasticRingFailFish-YzaaSmpMBfI_77q2": {
+      "key": "twitch-clip:AmazingSarcasticRingFailFish-YzaaSmpMBfI_77q2",
+      "url": "https://clips.twitch.tv/AmazingSarcasticRingFailFish-YzaaSmpMBfI_77q2",
+      "platform": "twitch-clip",
+      "title": "люся-каратэ",
+      "creator": "LRU_ROSE",
+      "duration": 46.0,
+      "views": 494,
+      "published": "2026-12-27T16:01:11Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2970290102",
+      "parent_offset": 2851.0,
+      "recording": false,
+      "recorded": "2026-12-27T15:59:55Z"
+    },
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
       "key": "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg",
       "url": "https://clips.twitch.tv/BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg",
@@ -796,38 +805,6 @@
       "recording": false,
       "recorded": "2026-12-25T18:45:30Z"
     },
-    "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q": {
-      "key": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
-      "url": "https://clips.twitch.tv/GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
-      "platform": "twitch-clip",
-      "title": "AHHHH!",
-      "creator": "Samwitch",
-      "duration": 60.0,
-      "views": 649,
-      "published": "2026-12-07T09:27:18Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2951665012",
-      "parent_offset": 7634.0,
-      "recording": false,
-      "recorded": "2026-12-07T04:42:49Z"
-    },
-    "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0": {
-      "key": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
-      "url": "https://clips.twitch.tv/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
-      "platform": "twitch-clip",
-      "title": "fight",
-      "creator": "Samwitch",
-      "duration": 60.0,
-      "views": 415,
-      "published": "2026-12-07T06:42:37Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2951665012",
-      "parent_offset": 14805.0,
-      "recording": false,
-      "recorded": "2026-12-07T06:42:20Z"
-    },
     "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr": {
       "key": "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
       "url": "https://clips.twitch.tv/RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
@@ -843,26 +820,6 @@
       "parent_offset": 15360.0,
       "recording": false,
       "recorded": "2026-12-25T10:20:22Z"
-    },
-    "twitch-vod:2951665012": {
-      "key": "twitch-vod:2951665012",
-      "url": "https://www.twitch.tv/videos/2951665012",
-      "platform": "twitch-vod",
-      "title": "Getting distracted by everything in GTA6 while we try and progress the main plot (CHAPTER 3) !finna #ad",
-      "creator": "Samwitch",
-      "duration": 20593.0,
-      "views": 25610,
-      "published": "2026-12-07T02:35:35Z",
-      "rights": "unspecified",
-      "anchors": [
-        14754.0,
-        7634.0,
-        14884.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2953104888": {
       "key": "twitch-vod:2953104888",
@@ -956,54 +913,20 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2969696399": {
-      "key": "twitch-vod:2969696399",
-      "url": "https://www.twitch.tv/videos/2969696399",
+    "twitch-vod:2970290102": {
+      "key": "twitch-vod:2970290102",
+      "url": "https://www.twitch.tv/videos/2970290102",
       "platform": "twitch-vod",
-      "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
-      "creator": "DarkViperAU",
-      "duration": 12734.0,
-      "views": 22440,
-      "published": "2026-12-26T22:23:08Z",
+      "title": "Подготовка к Национальному банку - 3 глава 59%🤩🌴 | 2k 60 FPS-PS 5 PRO | !Тг 🌄",
+      "creator": "LRU_ROSE",
+      "duration": 11317.0,
+      "views": 80850,
+      "published": "2026-12-27T15:12:24Z",
       "rights": "unspecified",
       "anchors": [
-        10013.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2969755018": {
-      "key": "twitch-vod:2969755018",
-      "url": "https://www.twitch.tv/videos/2969755018",
-      "platform": "twitch-vod",
-      "title": "GTA VI STARTING CHAPTER 2 !!! + opening pokemon cards",
-      "creator": "PrimatePaige",
-      "duration": 26230.0,
-      "views": 59724,
-      "published": "2026-12-26T23:39:15Z",
-      "rights": "unspecified",
-      "anchors": [
-        6377.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2969948640": {
-      "key": "twitch-vod:2969948640",
-      "url": "https://www.twitch.tv/videos/2969948640",
-      "platform": "twitch-vod",
-      "title": "🌴🌴GTA6 CAMPAIGN WHERE I WILL LISTEN TO JASON'S AMAZING CHARACTER DEVELOPMENT.... okay.🌴🌴",
-      "creator": "Terroriser",
-      "duration": 19890.0,
-      "views": 17522,
-      "published": "2026-12-27T04:00:04Z",
-      "rights": "unspecified",
-      "anchors": [
-        5260.0
+        6684.0,
+        6974.0,
+        6234.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1064,23 +987,6 @@
       ]
     },
     {
-      "id": "828863f7d2616d354d07",
-      "span": {
-        "source": "twitch-clip:GiftedPuzzledPeachBabyRage-P-9xYuE4ZKfV3y0q",
-        "start": 0.0,
-        "end": 22.25
-      },
-      "theme": "comedy",
-      "hook": "Jason and Lucia enter a motel room where a naked man holding a pillow is standing on the bed.",
-      "setup": "Lucia and Jason demand to know where their statue is, while the naked man insists there is no bronze and that his bag contains a gift from Annabelle.",
-      "payoff": "The naked man opens a red box containing a ring, exclaiming 'Oh my, Darling, it is too much.'",
-      "evidence": "Jason and Lucia confront the naked man in the motel room and demand to know what is in the bag.",
-      "score": 87.5,
-      "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
-      "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
       "id": "56763b54d2f0c9d1b42a",
       "span": {
         "source": "twitch-vod:2968161311",
@@ -1115,56 +1021,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "dffe21cc7201e0f03277",
-      "span": {
-        "source": "twitch-vod:2969755018",
-        "start": 6358.0,
-        "end": 6368.0
-      },
-      "theme": "mission",
-      "hook": "Lucia enters the back room and draws her weapon as enemies react.",
-      "setup": "Lucia runs into the back room where suspects are gathered.",
-      "payoff": "Lucia draws her pistol and engages in a shootout, eliminating the enemies.",
-      "evidence": "Lucia draws her pistol and fires at the enemies in the smoke-filled room.",
-      "score": 85.5,
-      "fingerprint": "7c7a363cbcbcbc7c.ce4dc5e727a76fe7.8686cfdbdb8f8b4f",
-      "gta_vi_evidence": "Lucia fires her pistol and eliminates enemies during a back room encounter.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2969755018",
-            "start": 6359.0,
-            "end": 6369.0
-          },
-          "theme": "mission",
-          "hook": "Gunfire erupts immediately as Lucia enters the room.",
-          "setup": "Lucia opens the door to confront the suspects inside.",
-          "payoff": "A tense shootout occurs, leaving enemies dead on the checkered floor.",
-          "evidence": "Lucia shoots and kills the armed men inside the room.",
-          "score": 82.0,
-          "fingerprint": "7c7a363cbcbcbc7c.ce4dc5e727a76fe7.8686cfdbdb8f8b4f",
-          "gta_vi_evidence": "Lucia shoots and kills the armed men in the back room.",
-          "alternate_cuts": []
-        },
-        {
-          "span": {
-            "source": "twitch-vod:2969755018",
-            "start": 6360.5,
-            "end": 6370.5
-          },
-          "theme": "mission",
-          "hook": "Lucia pulls out her weapon and opens fire inside the grow room.",
-          "setup": "Lucia approaches the armed suspects in the dimly lit back room.",
-          "payoff": "Lucia wins the gunfight and stands over the fallen enemies.",
-          "evidence": "Lucia dispatches the enemies with her firearm.",
-          "score": 82.0,
-          "fingerprint": "7c7a363cbcbcbc7c.ce4dc5e727a76fe7.8686cfdbdb8f8b4f",
-          "gta_vi_evidence": "Lucia eliminates the armed suspects with gunfire.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "101badfbc1f360ef0fee",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -1182,37 +1038,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "c7edddb97f74a00e1488",
+      "id": "343a177980d9c2a0a3b0",
       "span": {
-        "source": "twitch-clip:MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
+        "source": "twitch-clip:AmazingSarcasticRingFailFish-YzaaSmpMBfI_77q2",
         "start": 0.0,
-        "end": 14.0
-      },
-      "theme": "party",
-      "hook": "A man rubs oil onto a woman's back by a pool while a streamer watches in surprise.",
-      "setup": "A character is applying suntan lotion to a woman lying on a lounger.",
-      "payoff": "Another woman suddenly kicks up from her lounger and yells stop, interrupting the scene.",
-      "evidence": "Man applying lotion by the pool followed by a woman sitting up and kicking her legs up.",
-      "score": 83.5,
-      "fingerprint": "6d6d6e3313555c7e.69696b3313505c7a.6d696a3313585c76",
-      "gta_vi_evidence": "Authentic Grand Theft Auto VI pool party cutscene graphics and character models.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "602dfee8c671e45f84be",
-      "span": {
-        "source": "twitch-vod:2969948640",
-        "start": 5217.0,
-        "end": 5250.5
+        "end": 16.0
       },
       "theme": "mission",
-      "hook": "Jason starts a fistfight by the pool after prompt says Punch Rodney.",
-      "setup": "Jason is instructed to punch Rodney during a pool scene.",
-      "payoff": "Jason successfully lands a final blow, knocking Rodney out onto the grass.",
-      "evidence": "Jason and Rodney exchange punches until Rodney gets knocked onto the grass.",
+      "hook": "Dancers on a convertible outside a neon-lit hotel immediately draw attention.",
+      "setup": "The player character exits a vehicle amidst a crowd dancing outside the Ocean View Hotel.",
+      "payoff": "The character instantly knocks down an NPC who gets in the way.",
+      "evidence": "A pedestrian is punched to the ground on the street.",
       "score": 82.0,
-      "fingerprint": "f7f2183d3feb6b67.6998149d996969c8.cdce4c69efb5b786",
-      "gta_vi_evidence": "Mission objective prompts on screen read Punch Rodney and Knock out Rodney.",
+      "fingerprint": "5c0e6c4c50301460.0a194d51d9151100.07e54965c55d8180",
+      "gta_vi_evidence": "Visuals match official Grand Theft Auto VI trailer footage of Vice City nightlife and character models.",
       "alternate_cuts": []
     },
     {
@@ -1264,23 +1103,6 @@
       "score": 81.5,
       "fingerprint": "2021010802060600.b392636fe97d5950.7353576f5d5d5919",
       "gta_vi_evidence": "The pause menu shows the VI logo and Chapter 3 Safe Word.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "3d39bbd77b26d698b461",
-      "span": {
-        "source": "twitch-vod:2969696399",
-        "start": 10023.75,
-        "end": 10034.0
-      },
-      "theme": "discovery",
-      "hook": "An overhead map transition swoops down to a high-rise terrace overlooking the beach.",
-      "setup": "The player triggers an overhead camera transition from the marina dock.",
-      "payoff": "The camera cuts to Jason overlooking the beach from a high-rise terrace.",
-      "evidence": "The overhead transition pans across Vice City and lands on a character standing on a balcony.",
-      "score": 80.5,
-      "fingerprint": "0fb3e3cbe161e7a1.6131199d196d65e5.6131199d196d65c5",
-      "gta_vi_evidence": "The menu shows 'JASON & LUCIA' and the map displays Vice City locations unique to GTA VI.",
       "alternate_cuts": []
     },
     {
