@@ -403,33 +403,23 @@
         "dc7973634140c0c0.9911632161c0c9c0.9b8f4f0f07c7c1c1"
       ],
       "date": "2026-12-26T21:12:55Z"
+    },
+    {
+      "id": "b47769717df8fa229960",
+      "ranges": [
+        {
+          "source": "twitch-vod:2970424278",
+          "start": 26516.0,
+          "end": 26530.5
+        }
+      ],
+      "fingerprints": [
+        "3e8e8e4e6ee6ecac.df1b5b5f47e6c444.8c8c8cdd9e9e98d8"
+      ],
+      "date": "2026-12-29T01:37:26Z"
     }
   ],
   "rejected": [
-    {
-      "id": "66b04059c12ecba89b6e",
-      "date": "2026-12-14T23:12:13Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains Grand Theft Auto V mods or roleplay instead of genuine GTA VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2958213987",
-          "start": 13771.0,
-          "end": 13783.0
-        }
-      ]
-    },
-    {
-      "id": "5d650994f43d15275dcd",
-      "date": "2026-12-14T23:13:12Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features GTA V gameplay with mods rather than genuine Grand Theft Auto VI, so it fails the content scope requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2958167730",
-          "start": 4641.0,
-          "end": 4673.5
-        }
-      ]
-    },
     {
       "id": "45ac8890dad209f27962",
       "date": "2026-12-16T01:41:04Z",
@@ -852,6 +842,30 @@
       "id": "1e7dd53d4010e1624f4f",
       "date": "2026-12-28T14:47:44Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The clip lacks verified Grand Theft Auto VI gameplay confirmation and consists of unverified nightlife scenes with a streamer reacting."
+    },
+    {
+      "id": "7943b6d6f8543b698074",
+      "date": "2026-12-29T01:38:13Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip relies on modded Grand Theft Auto V content rather than genuine Grand Theft Auto VI footage.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2970424278",
+          "start": 26481.5,
+          "end": 26498.0
+        }
+      ]
+    },
+    {
+      "id": "29fcb945b476050c293b",
+      "date": "2026-12-29T01:38:44Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video does not contain confirmed Grand Theft Auto VI footage or valid UI elements matching the brief, utilizing material from another driving game.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2970790631",
+          "start": 11341.8,
+          "end": 11355.8
+        }
+      ]
     }
   ]
 }
