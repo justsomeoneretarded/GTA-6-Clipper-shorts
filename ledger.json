@@ -417,6 +417,20 @@
         "3e8e8e4e6ee6ecac.df1b5b5f47e6c444.8c8c8cdd9e9e98d8"
       ],
       "date": "2026-12-29T01:37:26Z"
+    },
+    {
+      "id": "087fd00f98a5eefab54b",
+      "ranges": [
+        {
+          "source": "twitch-clip:ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+          "start": 5.0,
+          "end": 29.3
+        }
+      ],
+      "fingerprints": [
+        "5c0c6a9ab4b467a7.2b4fcc9d9c0f4f9f.4809d5dd8b172b4b"
+      ],
+      "date": "2026-12-29T13:55:48Z"
     }
   ],
   "rejected": [
@@ -864,6 +878,42 @@
           "source": "twitch-vod:2970790631",
           "start": 11341.8,
           "end": 11355.8
+        }
+      ]
+    },
+    {
+      "id": "86eeca60aa58f527a69d",
+      "date": "2026-12-29T13:54:53Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains fan-made modded gameplay and does not feature genuine Grand Theft Auto VI content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2971219516",
+          "start": 15656.0,
+          "end": 15671.75
+        }
+      ]
+    },
+    {
+      "id": "8e2f3d59311689186407",
+      "date": "2026-12-29T13:56:52Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a GTA V mod/roleplay session rather than official Grand Theft Auto VI gameplay, failing the subject scope.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2971779839",
+          "start": 4948.0,
+          "end": 4974.5
+        }
+      ]
+    },
+    {
+      "id": "533699c9b2ff495771a3",
+      "date": "2026-12-29T13:58:26Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V mods and custom character models rather than official Grand Theft Auto VI content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2971614633",
+          "start": 2184.0,
+          "end": 2201.5
         }
       ]
     }
