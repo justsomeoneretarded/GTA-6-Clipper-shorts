@@ -1,52 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T01:36:39Z",
+  "generated_at": "2026-12-29T13:54:08Z",
   "scanned": {
-    "8296dfbf2e8804a677a8": "2026-12-19T10:54:56Z",
-    "eee274e978af3de3f927": "2026-12-19T10:54:56Z",
-    "ebb3951d68a37e11ab99": "2026-12-19T10:54:56Z",
-    "39805613211ff31c13f1": "2026-12-19T10:55:15Z",
-    "1d1445253eab55d79a63": "2026-12-19T10:55:15Z",
-    "2770892dbd9f1779292b": "2026-12-19T10:55:15Z",
-    "a7d54b0f8140530c248f": "2026-12-19T10:55:37Z",
-    "ea30ac1c0922835bd995": "2026-12-19T10:56:05Z",
-    "3c6b2afaa29f2882069b": "2026-12-19T10:56:05Z",
-    "b903ba748d7b0dce075b": "2026-12-19T10:56:05Z",
-    "2299808d030c5a76da61": "2026-12-19T10:56:24Z",
-    "b8a4f490188bf4ca5d4c": "2026-12-19T10:56:24Z",
-    "fac512e688a0571ad863": "2026-12-19T10:56:24Z",
-    "2ace90b8a0ec9f65593d": "2026-12-19T10:57:09Z",
-    "fecd3de0988dd1158e45": "2026-12-19T10:57:27Z",
-    "37ccd8d9c695c162762a": "2026-12-19T10:57:27Z",
-    "abf1591a69b7d633d7dc": "2026-12-19T10:57:27Z",
-    "f950c95c5b36fd33f4a8": "2026-12-19T10:57:45Z",
-    "3f6fa5ec9fac07b0e252": "2026-12-19T10:57:45Z",
-    "946bd6ff9c5d769c3d6d": "2026-12-19T10:57:45Z",
-    "e57f66176e1b03eba6df": "2026-12-19T10:58:33Z",
-    "a467e4e34d9481f79e25": "2026-12-19T10:58:58Z",
-    "dc26b1059e8d81f2834c": "2026-12-19T10:58:58Z",
-    "7669c01f04acc4b1c1cd": "2026-12-19T10:58:58Z",
-    "6c4a304336858a7f7823": "2026-12-19T10:59:24Z",
-    "89cd58ba261ff0e77e50": "2026-12-19T10:59:24Z",
-    "f7e2cb8248c8c7f4c4c5": "2026-12-19T10:59:24Z",
-    "be89aac9d0bab1693bc3": "2026-12-19T10:59:48Z",
-    "cb995681fb4a4afa93d2": "2026-12-19T11:00:09Z",
-    "2d2245aa6a36a26170a8": "2026-12-19T11:00:09Z",
-    "18dac1be15d141138bf8": "2026-12-19T11:00:09Z",
-    "9ae370714bee580b8685": "2026-12-19T11:00:49Z",
-    "73f942f8f05f645a35b3": "2026-12-19T11:00:49Z",
-    "80cb887b6858b6031a75": "2026-12-19T11:00:49Z",
-    "7a2e83fd127b08b169c4": "2026-12-19T11:01:15Z",
-    "9bef2ddb12e1e39c63cf": "2026-12-19T11:01:44Z",
-    "363d73a73a2831a8f209": "2026-12-19T11:01:44Z",
-    "f42c632fa7fbf20d1984": "2026-12-19T11:01:44Z",
-    "eb110ebcf704437a0e17": "2026-12-19T11:02:30Z",
-    "7c677ef9688e9d49f49b": "2026-12-19T11:02:30Z",
-    "e01d92825a56d524249b": "2026-12-19T11:02:30Z",
-    "60156027ff0c6dca2d9b": "2026-12-19T11:02:59Z",
-    "e94df9cf45059b410168": "2026-12-19T11:03:23Z",
-    "9ad8b940c9af7f6ef276": "2026-12-19T11:03:23Z",
-    "8fe324c535cece33d416": "2026-12-19T11:03:46Z",
     "e535836089f2a302b50e": "2026-12-19T20:23:44Z",
     "a7dca9c6046de607bb9c": "2026-12-19T20:23:44Z",
     "225730de72befec53ad7": "2026-12-19T20:23:44Z",
@@ -759,7 +714,26 @@
     "f30566b6fccd9adfac95": "2026-12-29T01:34:42Z",
     "3ea0c551cee344803886": "2026-12-29T01:34:42Z",
     "60ffd5efbb27357b6e6b": "2026-12-29T01:34:42Z",
-    "c9e5cd2a87c4d7640f42": "2026-12-29T01:34:51Z"
+    "c9e5cd2a87c4d7640f42": "2026-12-29T01:34:51Z",
+    "ab992ec78f7bc852ce26": "2026-12-29T13:47:22Z",
+    "f91abf76082613f756d2": "2026-12-29T13:47:30Z",
+    "e5053b4e1c15d9a277b8": "2026-12-29T13:47:34Z",
+    "64393945f8d37772ae3a": "2026-12-29T13:47:41Z",
+    "9722ed5de985e81d920f": "2026-12-29T13:47:49Z",
+    "9409ab3bc27ee2dc18d3": "2026-12-29T13:47:57Z",
+    "7d34e565a3f7eaf39671": "2026-12-29T13:48:39Z",
+    "ccf0e7fd35c99af22aca": "2026-12-29T13:48:54Z",
+    "b3b1b11f2cffee625466": "2026-12-29T13:49:04Z",
+    "e85138786877c5bb1be4": "2026-12-29T13:49:11Z",
+    "1e9c4a5dbcfcca6cc14e": "2026-12-29T13:49:49Z",
+    "f7a2879e4af46d9b7989": "2026-12-29T13:50:07Z",
+    "9454927fcd190173d996": "2026-12-29T13:50:22Z",
+    "73c970ea108e3e87db44": "2026-12-29T13:50:58Z",
+    "6071f69267d19ff25ad2": "2026-12-29T13:51:18Z",
+    "642dc95fa8c83f6d32d7": "2026-12-29T13:51:32Z",
+    "c76498f9fd3495e34bd6": "2026-12-29T13:51:46Z",
+    "4d26733f9ef5c64fe6e5": "2026-12-29T13:52:09Z",
+    "cbc836979034d744c0b7": "2026-12-29T13:52:20Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -794,6 +768,54 @@
       "recording": false,
       "recorded": "2026-12-25T18:45:30Z"
     },
+    "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw": {
+      "key": "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
+      "url": "https://clips.twitch.tv/HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
+      "platform": "twitch-clip",
+      "title": "im not a crashout tho 🫤",
+      "creator": "muvaellaivy",
+      "duration": 30.0,
+      "views": 176,
+      "published": "2026-12-29T03:29:04Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2971779839",
+      "parent_offset": 4948.0,
+      "recording": false,
+      "recorded": "2026-12-29T03:26:58Z"
+    },
+    "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A": {
+      "key": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
+      "url": "https://clips.twitch.tv/PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
+      "platform": "twitch-clip",
+      "title": "Too excited",
+      "creator": "NoraExplorer",
+      "duration": 42.0,
+      "views": 167,
+      "published": "2026-12-28T20:40:49Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2971219516",
+      "parent_offset": 15640.0,
+      "recording": false,
+      "recorded": "2026-12-28T19:18:52Z"
+    },
+    "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P": {
+      "key": "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
+      "url": "https://clips.twitch.tv/PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
+      "platform": "twitch-clip",
+      "title": "持論だが、躾に一番効くのは「痛み」だと思う【GTA6】",
+      "creator": "たいじ_たいちゃんねる",
+      "duration": 60.0,
+      "views": 549,
+      "published": "2026-12-28T23:25:36Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2971614633",
+      "parent_offset": 2184.0,
+      "recording": false,
+      "recorded": "2026-12-28T23:25:37Z"
+    },
     "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr": {
       "key": "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
       "url": "https://clips.twitch.tv/RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
@@ -809,6 +831,22 @@
       "parent_offset": 15360.0,
       "recording": false,
       "recorded": "2026-12-25T10:20:22Z"
+    },
+    "twitch-clip:ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm": {
+      "key": "twitch-clip:ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+      "url": "https://clips.twitch.tv/ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+      "platform": "twitch-clip",
+      "title": "Granny",
+      "creator": "NolzWanted",
+      "duration": 30.0,
+      "views": 203,
+      "published": "2026-12-29T00:40:55Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2971670986",
+      "parent_offset": 2627.0,
+      "recording": false,
+      "recorded": "2026-12-29T00:40:34Z"
     },
     "twitch-vod:2953104888": {
       "key": "twitch-vod:2953104888",
@@ -920,18 +958,38 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2970790631": {
-      "key": "twitch-vod:2970790631",
-      "url": "https://www.twitch.tv/videos/2970790631",
+    "twitch-vod:2971670986": {
+      "key": "twitch-vod:2971670986",
+      "url": "https://www.twitch.tv/videos/2971670986",
       "platform": "twitch-vod",
-      "title": "[73%] CHAPTER 4 BUT SIDE QUESTING/EASTER EGG HUNTING IN GTA 6 🌴 PS5 Pro 🌴 !youtube",
-      "creator": "krysttl",
-      "duration": 19680.0,
-      "views": 21511,
-      "published": "2026-12-28T01:15:15Z",
+      "title": "GTA 6 BUT I Have ONLY 1 HP!",
+      "creator": "NolzWanted",
+      "duration": 7400.0,
+      "views": 96,
+      "published": "2026-12-28T23:56:47Z",
       "rights": "unspecified",
       "anchors": [
-        11366.0
+        7349.0,
+        1649.0,
+        2627.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2971779839": {
+      "key": "twitch-vod:2971779839",
+      "url": "https://www.twitch.tv/videos/2971779839",
+      "platform": "twitch-vod",
+      "title": "YOUR E KITTEN HAS ARRIVED MEOW | GTA6 | !sub !prime !discord !youtube",
+      "creator": "muvaellaivy",
+      "duration": 6325.0,
+      "views": 8096,
+      "published": "2026-12-29T02:04:30Z",
+      "rights": "unspecified",
+      "anchors": [
+        4948.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -940,6 +998,40 @@
     }
   },
   "moments": [
+    {
+      "id": "b4930255b7bdf36e4de0",
+      "span": {
+        "source": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
+        "start": 16.0,
+        "end": 31.75
+      },
+      "theme": "chase",
+      "hook": "Lucia panics asking 'Where we supposed to go?' as sparks shower the car.",
+      "setup": "The vehicle navigates the winding multi-story rooftop parking deck while being targeted.",
+      "payoff": "The car plummets off the building into a fiery crash ending in 'Wasted'.",
+      "evidence": "Intense driving action with debris flying and the vehicle spinning out over the city skyline before the crash.",
+      "score": 90.5,
+      "fingerprint": "5c330f083a780981.4023020a4a183181.cc310612929a1999",
+      "gta_vi_evidence": "Subtitles showing Lucia and Jason's dialogue and the 'Evade the helicopter' UI prompt.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
+            "start": 14.75,
+            "end": 31.75
+          },
+          "theme": "chase",
+          "hook": "The car accelerates down the rooftop ramp under helicopter fire.",
+          "setup": "Jason and Lucia drive away from the burning building while the objective instructs them to evade the helicopter.",
+          "payoff": "The car crashes off the edge of the building and triggers the Wasted screen.",
+          "evidence": "The car drives along the open-air rooftop parking structure, sparks fly from gunfire, and the screen cuts to the red 'Wasted' text after the vehicle goes airborne off the edge.",
+          "score": 85.75,
+          "fingerprint": "5c330f083a780981.4023020a4a183181.cc310612929a1999",
+          "gta_vi_evidence": "Characters Lucia and Jason talking in the car ('Jason: I'm thinkin', just keep your foot on the gas!') and the 'Evade the helicopter' mission prompt confirm GTA VI.",
+          "alternate_cuts": []
+        }
+      ]
+    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1043,6 +1135,40 @@
       "alternate_cuts": []
     },
     {
+      "id": "378881a48150a43f928d",
+      "span": {
+        "source": "twitch-clip:ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+        "start": 5.0,
+        "end": 29.3
+      },
+      "theme": "chase",
+      "hook": "She's mad!",
+      "setup": "The player spots an elderly woman crossing the street and reacts as she turns hostile.",
+      "payoff": "The player runs away while narrating in disbelief as the elderly woman chases them down the street at remarkable speed.",
+      "evidence": "The player narrates the chase from 5 seconds to 29 seconds as the elderly woman sprint-follows them down the road.",
+      "score": 85.67,
+      "fingerprint": "5c0c6a9ab4b467a7.2b4fcc9d9c0f4f9f.4809d5dd8b172b4b",
+      "gta_vi_evidence": "The footage displays authentic GTA VI Vice City environments, pedestrian AI behavior, and camera options.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "8b1cd92cd921b3e18b2f",
+      "span": {
+        "source": "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
+        "start": 0.0,
+        "end": 26.5
+      },
+      "theme": "mission",
+      "hook": "Lucia enters Ramon's Groceries, setting up a store robbery.",
+      "setup": "Lucia walks through the store aisles, approaches the counter, and draws her weapon.",
+      "payoff": "Lucia pulls out a gun, points it at the clerk, and starts attacking customers who react in panic.",
+      "evidence": "Lucia walks into the store, pulls out a sidearm at 14.8 seconds, targets the clerk, and punches fleeing customers.",
+      "score": 85.33,
+      "fingerprint": "e0a0303210101090.f8d81864709c3010.2c0c0c2c384ccd1f",
+      "gta_vi_evidence": "The distinct character model of Lucia, the UI layout, and Ramon's Groceries setting confirm Grand Theft Auto VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
       "id": "101badfbc1f360ef0fee",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -1111,20 +1237,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "3cdd2ea0609780693949",
+      "id": "2072d7163d4dc4989ab1",
       "span": {
-        "source": "twitch-vod:2970424278",
-        "start": 26481.5,
-        "end": 26498.0
+        "source": "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
+        "start": 0.0,
+        "end": 17.5
       },
       "theme": "mission",
-      "hook": "Jason pulls up in a custom sports car and steps out while NPCs converse.",
-      "setup": "Jason exits his vehicle outside the apartment complex and walks past lounging residents.",
-      "payoff": "Jason enters the lobby, walks past the mailboxes, and listens to dialogue about the neighborhood.",
-      "evidence": "Jason parks the car, gets out, walks into the VC Heights building, and navigates past mailboxes while characters talk.",
-      "score": 79.5,
-      "fingerprint": "328e9c84b55989c8.3c6c4d6943e49494.f272353535351d95",
-      "gta_vi_evidence": "Jason walking inside VC Heights apartments with on-screen dialogue and Vice City architectural design.",
+      "hook": "Lucia stands at the convenience store counter confronting the clerk.",
+      "setup": "The player interacts with the cash register and the clerk reacts angrily.",
+      "payoff": "Lucia strikes the clerk, runs outside, and drives away on a yellow dirt bike.",
+      "evidence": "Lucia hits the clerk and escapes on a Sanchez motorcycle.",
+      "score": 80.5,
+      "fingerprint": "636f3962f2f4dcc8.cc6a2948481b30e8.97951c9c98d391a8",
+      "gta_vi_evidence": "Lucia character model and Vice City convenience store robbery gameplay.",
       "alternate_cuts": []
     },
     {
@@ -1142,23 +1268,6 @@
       "score": 78.5,
       "fingerprint": "e2c34b4acac6d6c6.98d87866f2f17675.f0e263cbe7edcdcd",
       "gta_vi_evidence": "Lucia and Jason appear in the cutscene dialogue sequence.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "c8d564443f5eb2d723d4",
-      "span": {
-        "source": "twitch-vod:2970790631",
-        "start": 11341.8,
-        "end": 11355.8
-      },
-      "theme": "driving",
-      "hook": "Driving back toward the tunnel",
-      "setup": "The player approaches the tunnel entrance where NPCs are standing by a vehicle.",
-      "payoff": "The player reverses the car into the NPC, knocking them down.",
-      "evidence": "The car backs up and knocks down the NPC standing near the tunnel at 38 seconds.",
-      "score": 78.0,
-      "fingerprint": "ecb8704e0d1de9c1.0670703f6de9e1c1.5682b0f8ed7169c1",
-      "gta_vi_evidence": "UI element displays 'Pfister Lucia's Growler'",
       "alternate_cuts": []
     }
   ],
