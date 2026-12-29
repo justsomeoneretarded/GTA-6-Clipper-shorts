@@ -1,46 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T13:54:08Z",
+  "generated_at": "2026-12-29T22:58:57Z",
   "scanned": {
-    "e535836089f2a302b50e": "2026-12-19T20:23:44Z",
-    "a7dca9c6046de607bb9c": "2026-12-19T20:23:44Z",
-    "225730de72befec53ad7": "2026-12-19T20:23:44Z",
-    "20da9c738860993bf8a7": "2026-12-19T20:24:00Z",
-    "d71007e2d653fa2ebddf": "2026-12-19T20:24:00Z",
-    "dd3977a6f761a09876d2": "2026-12-19T20:24:00Z",
-    "b29a98150be3957c5623": "2026-12-19T20:24:29Z",
-    "2428c475dda06d7df372": "2026-12-19T20:24:50Z",
-    "6c0e512c71170097b429": "2026-12-19T20:24:50Z",
-    "3c9c3c29ee15de75f1ee": "2026-12-19T20:24:50Z",
-    "b751265db589945d5e90": "2026-12-19T20:25:10Z",
-    "86d8c7768d4044c59d87": "2026-12-19T20:25:10Z",
-    "e660d643b1f514855bd9": "2026-12-19T20:25:10Z",
-    "5c6a8969f55d8a5f2189": "2026-12-19T20:25:26Z",
-    "9d8a3551ad2a7d7bd2eb": "2026-12-19T20:25:49Z",
-    "f68aa42dec0d5abc4835": "2026-12-19T20:25:49Z",
-    "2088a39621987652609c": "2026-12-19T20:25:49Z",
-    "de0b91efd1e0717406e7": "2026-12-19T20:26:21Z",
-    "a72d3dfba4234388e743": "2026-12-19T20:26:21Z",
-    "20b8f7817a9fde5ed35e": "2026-12-19T20:26:21Z",
-    "bdfe0e43743b71416d88": "2026-12-19T20:26:43Z",
-    "7d45994a4db1b49b8324": "2026-12-19T20:27:05Z",
-    "2d63cd2514a7affe7ed9": "2026-12-19T20:27:05Z",
-    "2f9dcc01bb414cb6a8ba": "2026-12-19T20:27:05Z",
-    "edb96c983ec535cb2d22": "2026-12-19T20:27:22Z",
-    "f69abac7ca5082812333": "2026-12-19T20:27:22Z",
-    "0bd0db0cfd21aefa2c93": "2026-12-19T20:27:22Z",
-    "23cb6f73dd49aff454b8": "2026-12-19T20:27:47Z",
-    "d52430db00198de3f63b": "2026-12-19T20:28:04Z",
-    "1c8be5eddc5107f829b2": "2026-12-19T20:28:04Z",
-    "5843a1be2aa16e96c9f6": "2026-12-19T20:28:04Z",
-    "af2c31095cd7c7d231ca": "2026-12-19T20:28:28Z",
-    "3ee5c01539f9f41155a3": "2026-12-19T20:28:28Z",
-    "037850e3a66d3adad2f8": "2026-12-19T20:28:51Z",
-    "c7056ddbe043dc373ec0": "2026-12-19T20:29:15Z",
-    "ff42b8bb1b1f99c408f4": "2026-12-19T20:29:37Z",
-    "185b9d8f9dfa072b82a8": "2026-12-19T20:29:58Z",
-    "15e88dbdb5d06a32391f": "2026-12-19T20:30:16Z",
-    "0c8a0c81063f178e0c8e": "2026-12-19T20:31:03Z",
     "a74e87384e74a13b2bea": "2026-12-20T11:05:56Z",
     "8a09de2df148e2a73106": "2026-12-20T11:05:56Z",
     "a0914a53f99d16d31d18": "2026-12-20T11:05:56Z",
@@ -733,7 +694,49 @@
     "642dc95fa8c83f6d32d7": "2026-12-29T13:51:32Z",
     "c76498f9fd3495e34bd6": "2026-12-29T13:51:46Z",
     "4d26733f9ef5c64fe6e5": "2026-12-29T13:52:09Z",
-    "cbc836979034d744c0b7": "2026-12-29T13:52:20Z"
+    "cbc836979034d744c0b7": "2026-12-29T13:52:20Z",
+    "b29dde30282907f2dfda": "2026-12-29T22:46:10Z",
+    "36319589dfc170f0dc58": "2026-12-29T22:46:10Z",
+    "de0e87e34d7b3803bb5b": "2026-12-29T22:46:10Z",
+    "b29db6b178ca515b6441": "2026-12-29T22:46:34Z",
+    "78b497cdafbbc8d3efb0": "2026-12-29T22:46:34Z",
+    "9d7158cda4483043e59b": "2026-12-29T22:46:34Z",
+    "4bdfa03dee40f01f0463": "2026-12-29T22:47:22Z",
+    "aacdcca482672fd97728": "2026-12-29T22:47:48Z",
+    "b6cc762b92715a0f3dd5": "2026-12-29T22:47:48Z",
+    "1d4466eb221569882980": "2026-12-29T22:47:48Z",
+    "06f765dc7c82da8a35ea": "2026-12-29T22:48:19Z",
+    "b5ebf8e2b6d931965fd1": "2026-12-29T22:48:19Z",
+    "de3fe01d5ab04385b8f1": "2026-12-29T22:48:19Z",
+    "a0cf19932ccdc5853c13": "2026-12-29T22:48:46Z",
+    "d98f7dd513b79392612f": "2026-12-29T22:49:17Z",
+    "3d793b60d738b3dc09d4": "2026-12-29T22:49:17Z",
+    "4012a690813125229f71": "2026-12-29T22:49:17Z",
+    "7c4a43e5ac561d75f4a7": "2026-12-29T22:49:55Z",
+    "230d4d4c761ba104df90": "2026-12-29T22:49:55Z",
+    "587e88b364f15d6a8716": "2026-12-29T22:49:55Z",
+    "bb2f0aedb65395c3f7c8": "2026-12-29T22:50:24Z",
+    "53b0a4499c3fbfb9684c": "2026-12-29T22:50:46Z",
+    "b9b6590f7b37ffb2e330": "2026-12-29T22:50:46Z",
+    "6f3a65eb4c386dc66db0": "2026-12-29T22:50:46Z",
+    "f269380239cfc64a778e": "2026-12-29T22:51:14Z",
+    "4752cdb2b6424c2925a0": "2026-12-29T22:51:14Z",
+    "29b28d9e889ad5c24292": "2026-12-29T22:51:14Z",
+    "a549c64a6ada4932c33d": "2026-12-29T22:52:02Z",
+    "e721a65f186b8b3dc737": "2026-12-29T22:52:24Z",
+    "cffa4561af15c1d73b2f": "2026-12-29T22:52:24Z",
+    "4dff0b3a19d46d1df260": "2026-12-29T22:52:24Z",
+    "939a01770e715d92c199": "2026-12-29T22:52:52Z",
+    "edb84829514478918d22": "2026-12-29T22:52:52Z",
+    "c8c02f9ea925f8cbb0b6": "2026-12-29T22:52:52Z",
+    "e3724058d932dc7a63ef": "2026-12-29T22:53:20Z",
+    "3122a4e0a7ee26bb026f": "2026-12-29T22:53:49Z",
+    "b68011ec6772c008ff93": "2026-12-29T22:53:49Z",
+    "3e054e07589287fc43f6": "2026-12-29T22:53:49Z",
+    "0bc0082b436f7bdb9507": "2026-12-29T22:54:04Z",
+    "a9d4d4c20e1c332383dd": "2026-12-29T22:54:29Z",
+    "00694fb6ae3f7520c9dd": "2026-12-29T22:54:54Z",
+    "9daedc05a440e169eca4": "2026-12-29T22:55:23Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -768,54 +771,6 @@
       "recording": false,
       "recorded": "2026-12-25T18:45:30Z"
     },
-    "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw": {
-      "key": "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
-      "url": "https://clips.twitch.tv/HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
-      "platform": "twitch-clip",
-      "title": "im not a crashout tho 🫤",
-      "creator": "muvaellaivy",
-      "duration": 30.0,
-      "views": 176,
-      "published": "2026-12-29T03:29:04Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2971779839",
-      "parent_offset": 4948.0,
-      "recording": false,
-      "recorded": "2026-12-29T03:26:58Z"
-    },
-    "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A": {
-      "key": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
-      "url": "https://clips.twitch.tv/PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
-      "platform": "twitch-clip",
-      "title": "Too excited",
-      "creator": "NoraExplorer",
-      "duration": 42.0,
-      "views": 167,
-      "published": "2026-12-28T20:40:49Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2971219516",
-      "parent_offset": 15640.0,
-      "recording": false,
-      "recorded": "2026-12-28T19:18:52Z"
-    },
-    "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P": {
-      "key": "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
-      "url": "https://clips.twitch.tv/PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
-      "platform": "twitch-clip",
-      "title": "持論だが、躾に一番効くのは「痛み」だと思う【GTA6】",
-      "creator": "たいじ_たいちゃんねる",
-      "duration": 60.0,
-      "views": 549,
-      "published": "2026-12-28T23:25:36Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2971614633",
-      "parent_offset": 2184.0,
-      "recording": false,
-      "recorded": "2026-12-28T23:25:37Z"
-    },
     "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr": {
       "key": "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
       "url": "https://clips.twitch.tv/RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
@@ -839,7 +794,7 @@
       "title": "Granny",
       "creator": "NolzWanted",
       "duration": 30.0,
-      "views": 203,
+      "views": 267,
       "published": "2026-12-29T00:40:55Z",
       "rights": "unspecified",
       "anchors": [],
@@ -847,22 +802,6 @@
       "parent_offset": 2627.0,
       "recording": false,
       "recorded": "2026-12-29T00:40:34Z"
-    },
-    "twitch-vod:2953104888": {
-      "key": "twitch-vod:2953104888",
-      "url": "https://www.twitch.tv/videos/2953104888",
-      "platform": "twitch-vod",
-      "title": "🦐 GTA 6 - MORE STRIPPERS! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
-      "creator": "Shylily",
-      "duration": 20311.0,
-      "views": 164305,
-      "published": "2026-12-08T19:04:15Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2966476680": {
       "key": "twitch-vod:2966476680",
@@ -947,11 +886,29 @@
       "title": "On the twelfth stream of GTA6, my true love gave to me, an ending to chapter three",
       "creator": "andersonjph",
       "duration": 26715.0,
-      "views": 23719,
+      "views": 23939,
       "published": "2026-12-27T18:03:38Z",
       "rights": "unspecified",
+      "anchors": [],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2971393820": {
+      "key": "twitch-vod:2971393820",
+      "url": "https://www.twitch.tv/videos/2971393820",
+      "platform": "twitch-vod",
+      "title": "GTA VI - WE'RE BACK! Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
+      "creator": "SheriffEli",
+      "duration": 28162.0,
+      "views": 12349,
+      "published": "2026-12-28T18:40:17Z",
+      "rights": "unspecified",
       "anchors": [
-        26512.0
+        26114.0,
+        27922.0,
+        26329.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -965,31 +922,13 @@
       "title": "GTA 6 BUT I Have ONLY 1 HP!",
       "creator": "NolzWanted",
       "duration": 7400.0,
-      "views": 96,
+      "views": 97,
       "published": "2026-12-28T23:56:47Z",
       "rights": "unspecified",
       "anchors": [
         7349.0,
         1649.0,
-        2627.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2971779839": {
-      "key": "twitch-vod:2971779839",
-      "url": "https://www.twitch.tv/videos/2971779839",
-      "platform": "twitch-vod",
-      "title": "YOUR E KITTEN HAS ARRIVED MEOW | GTA6 | !sub !prime !discord !youtube",
-      "creator": "muvaellaivy",
-      "duration": 6325.0,
-      "views": 8096,
-      "published": "2026-12-29T02:04:30Z",
-      "rights": "unspecified",
-      "anchors": [
-        4948.0
+        1490.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -998,40 +937,6 @@
     }
   },
   "moments": [
-    {
-      "id": "b4930255b7bdf36e4de0",
-      "span": {
-        "source": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
-        "start": 16.0,
-        "end": 31.75
-      },
-      "theme": "chase",
-      "hook": "Lucia panics asking 'Where we supposed to go?' as sparks shower the car.",
-      "setup": "The vehicle navigates the winding multi-story rooftop parking deck while being targeted.",
-      "payoff": "The car plummets off the building into a fiery crash ending in 'Wasted'.",
-      "evidence": "Intense driving action with debris flying and the vehicle spinning out over the city skyline before the crash.",
-      "score": 90.5,
-      "fingerprint": "5c330f083a780981.4023020a4a183181.cc310612929a1999",
-      "gta_vi_evidence": "Subtitles showing Lucia and Jason's dialogue and the 'Evade the helicopter' UI prompt.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-clip:PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
-            "start": 14.75,
-            "end": 31.75
-          },
-          "theme": "chase",
-          "hook": "The car accelerates down the rooftop ramp under helicopter fire.",
-          "setup": "Jason and Lucia drive away from the burning building while the objective instructs them to evade the helicopter.",
-          "payoff": "The car crashes off the edge of the building and triggers the Wasted screen.",
-          "evidence": "The car drives along the open-air rooftop parking structure, sparks fly from gunfire, and the screen cuts to the red 'Wasted' text after the vehicle goes airborne off the edge.",
-          "score": 85.75,
-          "fingerprint": "5c330f083a780981.4023020a4a183181.cc310612929a1999",
-          "gta_vi_evidence": "Characters Lucia and Jason talking in the car ('Jason: I'm thinkin', just keep your foot on the gas!') and the 'Evade the helicopter' mission prompt confirm GTA VI.",
-          "alternate_cuts": []
-        }
-      ]
-    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1118,23 +1023,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "5abb0731334414850873",
-      "span": {
-        "source": "twitch-vod:2953104888",
-        "start": 7827.0,
-        "end": 7855.0
-      },
-      "theme": "mission",
-      "hook": "Lucia approaches Jason on the couch and passionately leans in for a close interaction.",
-      "setup": "Lucia climbs onto Jason's lap and they talk intimately about escaping and laying low.",
-      "payoff": "Both characters suddenly break apart in shock as an unexpected event interrupts them.",
-      "evidence": "Lucia and Jason kiss on the couch and discuss plans before being abruptly interrupted.",
-      "score": 86.0,
-      "fingerprint": "ec7e7cfcdc5c4c68.ee7d7dbc5c4c6c64.6e7d7deccc4c6c6c",
-      "gta_vi_evidence": "Confirmed GTA VI protagonists Lucia and Jason interact in a detailed cutscene inside a residential interior.",
-      "alternate_cuts": []
-    },
-    {
       "id": "378881a48150a43f928d",
       "span": {
         "source": "twitch-clip:ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
@@ -1152,37 +1040,37 @@
       "alternate_cuts": []
     },
     {
-      "id": "8b1cd92cd921b3e18b2f",
+      "id": "d3ecad55a523943bbdb5",
       "span": {
-        "source": "twitch-clip:HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
-        "start": 0.0,
-        "end": 26.5
+        "source": "twitch-vod:2971393820",
+        "start": 26093.0,
+        "end": 26103.5
       },
       "theme": "mission",
-      "hook": "Lucia enters Ramon's Groceries, setting up a store robbery.",
-      "setup": "Lucia walks through the store aisles, approaches the counter, and draws her weapon.",
-      "payoff": "Lucia pulls out a gun, points it at the clerk, and starts attacking customers who react in panic.",
-      "evidence": "Lucia walks into the store, pulls out a sidearm at 14.8 seconds, targets the clerk, and punches fleeing customers.",
-      "score": 85.33,
-      "fingerprint": "e0a0303210101090.f8d81864709c3010.2c0c0c2c384ccd1f",
-      "gta_vi_evidence": "The distinct character model of Lucia, the UI layout, and Ramon's Groceries setting confirm Grand Theft Auto VI gameplay.",
+      "hook": "The player approaches a parked police cruiser and officer.",
+      "setup": "The player runs toward a police car where officers are standing by.",
+      "payoff": "The player punches the officer, knocking him down against the cruiser bumper, then brawls with a backup cop.",
+      "evidence": "The player sprints toward the police vehicle at 14.5 seconds and strikes the officer at 16.2 seconds.",
+      "score": 84.0,
+      "fingerprint": "f9d9e567e5676f25.efcfbdadaeedec79.756fcfebe9eba97b",
+      "gta_vi_evidence": "The realistic physics, NPC clothing, Key Lento directional sign, and detailed police cruiser model confirm Grand Theft Auto VI gameplay.",
       "alternate_cuts": []
     },
     {
-      "id": "101badfbc1f360ef0fee",
+      "id": "d5bb12f9752627804cab",
       "span": {
-        "source": "twitch-vod:2953104888",
-        "start": 7873.0,
-        "end": 7901.0
+        "source": "twitch-vod:2971393820",
+        "start": 26117.0,
+        "end": 26128.0
       },
-      "theme": "mission",
-      "hook": "Lucia answers the door to find an unexpected visitor on the phone.",
-      "setup": "Lucia answers the door while someone is on the phone saying, 'I don't know. A lady and... a bodyguard?'",
-      "payoff": "Valentina enters the apartment and greets Jason and Lucia, saying, 'Jason, Lucia! Valentina. Can't stay long, pleasure to meet you.'",
-      "evidence": "Lucia opens the door to Valentina and her bodyguard.",
-      "score": 84.0,
-      "fingerprint": "c20222434a424262.c38393d3535353e3.f87d3d3d6d7f666c",
-      "gta_vi_evidence": "Grand Theft Auto VI cutscene dialogue and character models of Lucia, Jason, and Valentina.",
+      "theme": "stunt",
+      "hook": "The player approaches a marked Key Lento police cruiser parked on the street.",
+      "setup": "The player walks up to the driver's side of the Key Lento police cruiser.",
+      "payoff": "The player smashes the window, gets inside, starts the vehicle with flashing lights, and drives off.",
+      "evidence": "The player walks up to the white Key Lento police car, strikes the window, enters the driver seat, and drives away down the street with lights flashing.",
+      "score": 83.25,
+      "fingerprint": "999b1d7ced7d5d4e.79d9d4e7e7273b7f.f8f8d0c6f31f6f7e",
+      "gta_vi_evidence": "The vehicle is clearly marked Key Lento Police, featuring specific regional branding corresponding to GTA VI locations.",
       "alternate_cuts": []
     },
     {
@@ -1234,23 +1122,6 @@
       "score": 81.5,
       "fingerprint": "2021010802060600.b392636fe97d5950.7353576f5d5d5919",
       "gta_vi_evidence": "The pause menu shows the VI logo and Chapter 3 Safe Word.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "2072d7163d4dc4989ab1",
-      "span": {
-        "source": "twitch-clip:PlumpInquisitiveManateeDatSheffy-rUILRZPPhCMiGn8P",
-        "start": 0.0,
-        "end": 17.5
-      },
-      "theme": "mission",
-      "hook": "Lucia stands at the convenience store counter confronting the clerk.",
-      "setup": "The player interacts with the cash register and the clerk reacts angrily.",
-      "payoff": "Lucia strikes the clerk, runs outside, and drives away on a yellow dirt bike.",
-      "evidence": "Lucia hits the clerk and escapes on a Sanchez motorcycle.",
-      "score": 80.5,
-      "fingerprint": "636f3962f2f4dcc8.cc6a2948481b30e8.97951c9c98d391a8",
-      "gta_vi_evidence": "Lucia character model and Vice City convenience store robbery gameplay.",
       "alternate_cuts": []
     },
     {
