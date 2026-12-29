@@ -916,6 +916,30 @@
           "end": 2201.5
         }
       ]
+    },
+    {
+      "id": "4dab1c65429983370eae",
+      "date": "2026-12-29T22:59:39Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses a modded version of Grand Theft Auto V rather than authentic GTA VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2971393820",
+          "start": 26093.0,
+          "end": 26103.5
+        }
+      ]
+    },
+    {
+      "id": "cac511d480871d410e26",
+      "date": "2026-12-29T23:00:12Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features GTA V modded gameplay instead of authentic GTA VI content.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2971393820",
+          "start": 26117.0,
+          "end": 26128.0
+        }
+      ]
     }
   ]
 }
