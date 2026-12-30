@@ -435,30 +435,6 @@
   ],
   "rejected": [
     {
-      "id": "45ac8890dad209f27962",
-      "date": "2026-12-16T01:41:04Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip uses fan-made or modded content resembling GTA V instead of official Grand Theft Auto VI gameplay, which does not meet the strict verification requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2958213987",
-          "start": 7301.0,
-          "end": 7313.0
-        }
-      ]
-    },
-    {
-      "id": "9d2847ef0a5dfc6f71a5",
-      "date": "2026-12-16T01:42:43Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded or fan-made non-official gameplay rather than authentic GTA VI content.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2958962101",
-          "start": 9809.0,
-          "end": 9852.0
-        }
-      ]
-    },
-    {
       "id": "85530f9c4d0d572be3b3",
       "date": "2026-12-16T16:36:33Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video lacks authentic GTA VI gameplay and presents uncertain fan-made or concept menu footage."
@@ -938,6 +914,30 @@
           "source": "twitch-vod:2971393820",
           "start": 26117.0,
           "end": 26128.0
+        }
+      ]
+    },
+    {
+      "id": "053a38d7230634d92e03",
+      "date": "2026-12-30T13:11:51Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is unverified fan-made content/mod rather than official Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2972068604",
+          "start": 9927.0,
+          "end": 9939.5
+        }
+      ]
+    },
+    {
+      "id": "5d561a2ad2fe640b02fa",
+      "date": "2026-12-30T13:12:33Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features a fan-made recreation or mod (indicated by blocky character models and distinct asset style) rather than official GTA VI gameplay or a substantive discussion, so it fails the scope requirem",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2972769311",
+          "start": 13299.333,
+          "end": 13315.453
         }
       ]
     }
