@@ -431,14 +431,23 @@
         "5c0c6a9ab4b467a7.2b4fcc9d9c0f4f9f.4809d5dd8b172b4b"
       ],
       "date": "2026-12-29T13:55:48Z"
+    },
+    {
+      "id": "5a74d951449325a4f134",
+      "ranges": [
+        {
+          "source": "twitch-vod:2972834113",
+          "start": 3271.0,
+          "end": 3288.33
+        }
+      ],
+      "fingerprints": [
+        "000020aac0406031.0000660e04000809.008080e6e4e04001"
+      ],
+      "date": "2026-12-30T23:09:09Z"
     }
   ],
   "rejected": [
-    {
-      "id": "85530f9c4d0d572be3b3",
-      "date": "2026-12-16T16:36:33Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video lacks authentic GTA VI gameplay and presents uncertain fan-made or concept menu footage."
-    },
     {
       "id": "5cbb8f5c9cffd6b64c19",
       "date": "2026-12-16T23:43:49Z",
@@ -938,6 +947,35 @@
           "source": "twitch-vod:2972769311",
           "start": 13299.333,
           "end": 13315.453
+        }
+      ]
+    },
+    {
+      "id": "c2600889976d50cf5a0a",
+      "date": "2026-12-30T23:08:25Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains roleplay mods on GTA V rather than genuine Grand Theft Auto VI gameplay, and lacks a compelling standalone payoff.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2972834113",
+          "start": 3380.667,
+          "end": 3402.337
+        }
+      ]
+    },
+    {
+      "id": "bb35809005b04c611a2b",
+      "date": "2026-12-30T23:09:52Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "59f99370917985551942",
+      "date": "2026-12-30T23:10:46Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features third-party roleplay or modded content rather than official Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2972668047",
+          "start": 2420.0,
+          "end": 2443.5
         }
       ]
     }
