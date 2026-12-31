@@ -449,71 +449,6 @@
   ],
   "rejected": [
     {
-      "id": "5cbb8f5c9cffd6b64c19",
-      "date": "2026-12-16T23:43:49Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features fan-made concept menus and map interfaces rather than genuine Grand Theft Auto VI gameplay."
-    },
-    {
-      "id": "f39e6255692233c64c31",
-      "date": "2026-12-16T23:44:30Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V modded gameplay instead of real Grand Theft Auto VI footage, violating the core scope requirement.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2960124053",
-          "start": 2413.75,
-          "end": 2426.5
-        }
-      ]
-    },
-    {
-      "id": "17287428bf2483bd9966",
-      "date": "2026-12-16T23:45:33Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit uses modded GTA V gameplay rather than genuine Grand Theft Auto VI footage.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2959823737",
-          "start": 15630.0,
-          "end": 15648.0
-        }
-      ]
-    },
-    {
-      "id": "8ab6d845680b23ebf513",
-      "date": "2026-12-16T23:46:33Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features a streamer reacting to spicy mustard while playing an unverified modded game rather than genuine Grand Theft Auto VI content, lacking substantive game subject matter and a proper payoff.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2959628773",
-          "start": 19758.0,
-          "end": 19778.0
-        }
-      ]
-    },
-    {
-      "id": "efebb9e8d6a6253e002d",
-      "date": "2026-12-17T11:58:46Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded roleplay footage rather than authentic GTA VI gameplay, making it fail the scope requirements.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2960175772",
-          "start": 8350.0,
-          "end": 8363.0
-        }
-      ]
-    },
-    {
-      "id": "e364bc1999573a27539c",
-      "date": "2026-12-17T11:59:53Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features modded GTA V content rather than official GTA VI gameplay.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2959866706",
-          "start": 8377.0,
-          "end": 8406.33
-        }
-      ]
-    },
-    {
       "id": "012e8719d58dd2e04bc2",
       "date": "2026-12-17T21:39:20Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage displays Grand Theft Auto V roleplay/mods rather than official Grand Theft Auto VI gameplay.",
@@ -976,6 +911,23 @@
           "source": "twitch-vod:2972668047",
           "start": 2420.0,
           "end": 2443.5
+        }
+      ]
+    },
+    {
+      "id": "5bd8dbb6242dba79f72f",
+      "date": "2026-12-31T13:37:35Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue."
+    },
+    {
+      "id": "a16c5794b363c04ce366",
+      "date": "2026-12-31T13:38:31Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video utilizes fan-made or modded content rather than verified official Grand Theft Auto VI gameplay.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2973136242",
+          "start": 14645.0,
+          "end": 14665.0
         }
       ]
     }
