@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T23:07:14Z",
+  "generated_at": "2026-12-31T13:36:21Z",
   "scanned": {
     "34c5c1c1c26b91b6fa28": "2026-12-21T23:42:27Z",
     "de5f0edb18120610aab0": "2026-12-21T23:42:27Z",
@@ -713,7 +713,49 @@
     "caba3d5040eaea13561a": "2026-12-30T23:00:41Z",
     "04342604edbf149930a1": "2026-12-30T23:01:14Z",
     "af4d57b3e9e7363b15c7": "2026-12-30T23:01:54Z",
-    "9334f5a04a0bf2ca0886": "2026-12-30T23:02:41Z"
+    "9334f5a04a0bf2ca0886": "2026-12-30T23:02:41Z",
+    "93f2bd09169b38bd7939": "2026-12-31T13:19:10Z",
+    "e57c84d90bf3f6f41ce1": "2026-12-31T13:19:10Z",
+    "e84ec0dc1751090a5b2a": "2026-12-31T13:19:10Z",
+    "514535b6d798f2303cb9": "2026-12-31T13:19:36Z",
+    "ccb047850a504a048031": "2026-12-31T13:19:36Z",
+    "b1557c61dbc44f6c81a3": "2026-12-31T13:19:36Z",
+    "092f1c85a98b9ceb3a43": "2026-12-31T13:20:37Z",
+    "28ea3fd5d7a50da56ea4": "2026-12-31T13:21:03Z",
+    "7c0f1261ee2f5cd7d1fc": "2026-12-31T13:21:03Z",
+    "ac2a9822010438640aed": "2026-12-31T13:21:03Z",
+    "09b7de0e63f89630dfb4": "2026-12-31T13:21:34Z",
+    "0ba3ea6faae92a5bf0cd": "2026-12-31T13:21:34Z",
+    "a7c67c56652f07c79570": "2026-12-31T13:21:34Z",
+    "c848503b10bdd2631966": "2026-12-31T13:22:10Z",
+    "99e8387f068cfb50466d": "2026-12-31T13:22:41Z",
+    "b9d87b9d1be0069e5c27": "2026-12-31T13:22:41Z",
+    "3c334564e1c07753a9fd": "2026-12-31T13:22:41Z",
+    "e17a87738797907814ba": "2026-12-31T13:23:10Z",
+    "24c73eb356306688718c": "2026-12-31T13:23:10Z",
+    "22f4e8d55494424a6659": "2026-12-31T13:23:10Z",
+    "830901f3e9c5722c313d": "2026-12-31T13:24:17Z",
+    "b10c1b11c4932c48e4bf": "2026-12-31T13:25:02Z",
+    "e66f8c603f5458842ecb": "2026-12-31T13:25:02Z",
+    "ae71d4e3404ecbf17c3f": "2026-12-31T13:25:02Z",
+    "da8836062ee1a936c659": "2026-12-31T13:26:02Z",
+    "62c9cec16daaf77d546d": "2026-12-31T13:26:02Z",
+    "3615d6480309eeb0d44d": "2026-12-31T13:26:02Z",
+    "581d51ad54e0970d3ec6": "2026-12-31T13:27:10Z",
+    "699c434b4698ad94d97d": "2026-12-31T13:28:06Z",
+    "c2ff6c57e2c196af4099": "2026-12-31T13:28:06Z",
+    "262ef7bc4f3efb40ce8c": "2026-12-31T13:28:06Z",
+    "eb49619e47c7fc0e2900": "2026-12-31T13:28:38Z",
+    "f93de06d89bb29b1f484": "2026-12-31T13:28:38Z",
+    "32a3b94f8a6aa3bebc8c": "2026-12-31T13:28:38Z",
+    "7de50281e05b9284a09f": "2026-12-31T13:29:05Z",
+    "68cc027189f57dc7300e": "2026-12-31T13:29:40Z",
+    "bf1237925b6b284a4045": "2026-12-31T13:29:40Z",
+    "4c817e5cb7b91dfc5c50": "2026-12-31T13:29:40Z",
+    "d69eb69582c89ad7e01f": "2026-12-31T13:29:54Z",
+    "153ba811e42139f688d3": "2026-12-31T13:30:28Z",
+    "0f86e35941d5c58f7cc3": "2026-12-31T13:30:59Z",
+    "075f14a54bed478b371d": "2026-12-31T13:31:30Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -892,25 +934,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2972668047": {
-      "key": "twitch-vod:2972668047",
-      "url": "https://www.twitch.tv/videos/2972668047",
-      "platform": "twitch-vod",
-      "title": "CHAPTER 2 GTA 6 LOL | !snap !yt !degen",
-      "creator": "aircool",
-      "duration": 22419.0,
-      "views": 9146,
-      "published": "2026-12-30T00:44:00Z",
-      "rights": "unspecified",
-      "anchors": [
-        2466.0,
-        6566.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2972834113": {
       "key": "twitch-vod:2972834113",
       "url": "https://www.twitch.tv/videos/2972834113",
@@ -929,26 +952,45 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2973136242": {
+      "key": "twitch-vod:2973136242",
+      "url": "https://www.twitch.tv/videos/2973136242",
+      "platform": "twitch-vod",
+      "title": "LET'S PLAY GTA 6 | !FREESUB",
+      "creator": "ChloeLock",
+      "duration": 17480.0,
+      "views": 8908,
+      "published": "2026-12-30T14:45:13Z",
+      "rights": "unspecified",
+      "anchors": [
+        14700.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2973363408": {
+      "key": "twitch-vod:2973363408",
+      "url": "https://www.twitch.tv/videos/2973363408",
+      "platform": "twitch-vod",
+      "title": "GTAVI w/Sabaku #24 [PS5PRO] CAPITOLO 3",
+      "creator": "Sabaku_no_Sutoriimaa",
+      "duration": 12245.0,
+      "views": 22911,
+      "published": "2026-12-30T19:32:01Z",
+      "rights": "unspecified",
+      "anchors": [
+        6142.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [
-    {
-      "id": "d6a2abd5b6fb79f10bdd",
-      "span": {
-        "source": "twitch-vod:2972834113",
-        "start": 3380.667,
-        "end": 3402.337
-      },
-      "theme": "mission",
-      "hook": "Lucia tries to pull Jason out of a burning, overturned car while shouting his name.",
-      "setup": "Lucia attempts to rescue Jason from the wreckage as flames engulf the vehicle.",
-      "payoff": "Jason crawls out of the burning car, tells Lucia to take the money and run, and says his final goodbye.",
-      "evidence": "Lucia struggles to pull Jason out from the flipped car, followed by dramatic dialogue and Jason walking away as the car burns.",
-      "score": 88.5,
-      "fingerprint": "4016130787717041.1b12050705090000.1a11070704100001",
-      "gta_vi_evidence": "High-fidelity character models of Jason and Lucia in a next-gen engine interacting near a custom sports car matching GTA VI leaks.",
-      "alternate_cuts": []
-    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1069,6 +1111,73 @@
       "alternate_cuts": []
     },
     {
+      "id": "331269c5769f071b4b25",
+      "span": {
+        "source": "twitch-vod:2973363408",
+        "start": 6215.0,
+        "end": 6236.75
+      },
+      "theme": "discovery",
+      "hook": "The player runs past Crimson Palms Condominiums toward an entrance.",
+      "setup": "The player navigates around the building exterior and finds the door marked with a warning sign.",
+      "payoff": "The player opens the door, steps inside into darkness, and stops to look around.",
+      "evidence": "The character approaches the building entrance, enters the doorway, and looks into the dark interior.",
+      "score": 83.0,
+      "fingerprint": "f0f85426a7666563.9d1d142667677367.f8b8dd4c686f27e7",
+      "gta_vi_evidence": "The exterior features Crimson Palms Condominiums signage with detailed environment textures.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "b4ba010a0a1c52a7e846",
+      "span": {
+        "source": "twitch-vod:2973136242",
+        "start": 14645.0,
+        "end": 14665.0
+      },
+      "theme": "chase",
+      "hook": "The player navigates a tense police chase while towing a safe through evening traffic.",
+      "setup": "The player is driving a truck towing a safe and trying to evade VCPD police cars.",
+      "payoff": "The player careens off-road into Deep Roots cemetery, driving through headstones.",
+      "evidence": "Driving through traffic while being chased by police and turning into a cemetery past a Deep Roots sign.",
+      "score": 82.5,
+      "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
+      "gta_vi_evidence": "VCPD police vehicle pursuit, objective to deliver the safe to Felipe, and HD minimap.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-vod:2973136242",
+            "start": 14654.0,
+            "end": 14665.0
+          },
+          "theme": "chase",
+          "hook": "The player crosses a bridge while under intense police pressure.",
+          "setup": "The vehicle crosses a bridge and speeds down the road toward a cemetery escape route.",
+          "payoff": "The player turns off the road into the cemetery, avoiding oncoming obstacles.",
+          "evidence": "Crosses bridge and enters Deep Roots cemetery.",
+          "score": 79.0,
+          "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
+          "gta_vi_evidence": "Mission objective text and VCPD police chase.",
+          "alternate_cuts": []
+        },
+        {
+          "span": {
+            "source": "twitch-vod:2973136242",
+            "start": 14649.0,
+            "end": 14665.0
+          },
+          "theme": "chase",
+          "hook": "The player spots a group of cyclists right in front of the truck during a high-speed chase.",
+          "setup": "The driver navigates through town with police right behind.",
+          "payoff": "The vehicle narrowly avoids cyclists and turns into the cemetery.",
+          "evidence": "Dodging cyclists on the road before entering Deep Roots cemetery.",
+          "score": 78.0,
+          "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
+          "gta_vi_evidence": "VCPD police chase and modern UI elements.",
+          "alternate_cuts": []
+        }
+      ]
+    },
+    {
       "id": "5f6470cee231b2a64c42",
       "span": {
         "source": "twitch-vod:2969384579",
@@ -1117,40 +1226,6 @@
       "score": 81.5,
       "fingerprint": "2021010802060600.b392636fe97d5950.7353576f5d5d5919",
       "gta_vi_evidence": "The pause menu shows the VI logo and Chapter 3 Safe Word.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "4e8cad34728e9c05c66c",
-      "span": {
-        "source": "twitch-vod:2972668047",
-        "start": 2465.25,
-        "end": 2486.75
-      },
-      "theme": "mission",
-      "hook": "Hey, Dre! Tell them Dinez leave those dancers alone, bro, ain't we got shit to do?",
-      "setup": "The character walks upstairs into the studio party room and confronts Dre and staff about leaving the dancers alone.",
-      "payoff": "Dre responds with 'Uh, you look like staff. Gimme a fucking break! I saw how you two were. Money don't buy that!'",
-      "evidence": "A character confronts Dr. Dre and staff inside the recording studio party about their behavior towards the dancers.",
-      "score": 81.33,
-      "fingerprint": "1918856470c0d0c0.040504626ac2c3c3.331a084c6cc00000",
-      "gta_vi_evidence": "The cameo of Dr. Dre and dialogue involving record producer mechanics inside a GTA title.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "8496607fde4d9d0f391e",
-      "span": {
-        "source": "twitch-vod:2972668047",
-        "start": 2420.0,
-        "end": 2443.5
-      },
-      "theme": "party",
-      "hook": "The player furiously throws large stacks of money onto the stage.",
-      "setup": "The player stands near the glowing stage inside the club tossing cash.",
-      "payoff": "The player finishes making it rain and walks away as the cash balance lowers.",
-      "evidence": "The player continuously uses the 'THROW MONEY' interaction while standing next to dancers.",
-      "score": 80.5,
-      "fingerprint": "cad4b83e3efaeaae.5833084840620a02.c8c4b66d41401020",
-      "gta_vi_evidence": "On-screen button prompt says 'THROW MONEY' and UI matches leaked GTA VI gameplay HUD elements.",
       "alternate_cuts": []
     },
     {
