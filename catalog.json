@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T13:36:21Z",
+  "generated_at": "2026-12-31T22:53:23Z",
   "scanned": {
     "34c5c1c1c26b91b6fa28": "2026-12-21T23:42:27Z",
     "de5f0edb18120610aab0": "2026-12-21T23:42:27Z",
@@ -755,7 +755,53 @@
     "d69eb69582c89ad7e01f": "2026-12-31T13:29:54Z",
     "153ba811e42139f688d3": "2026-12-31T13:30:28Z",
     "0f86e35941d5c58f7cc3": "2026-12-31T13:30:59Z",
-    "075f14a54bed478b371d": "2026-12-31T13:31:30Z"
+    "075f14a54bed478b371d": "2026-12-31T13:31:30Z",
+    "dbdc5ca346151ddf5cca": "2026-12-31T22:44:11Z",
+    "c1af2a42c8b04815e799": "2026-12-31T22:44:11Z",
+    "5c486327974ddb3f474d": "2026-12-31T22:44:11Z",
+    "f71bd827ade74da1820c": "2026-12-31T22:44:27Z",
+    "c2e84db60f437db327d0": "2026-12-31T22:44:27Z",
+    "cce9b57f5d3531014d16": "2026-12-31T22:44:27Z",
+    "b2e865325b70999f0cb1": "2026-12-31T22:44:47Z",
+    "854bfebb17908a6b4d0d": "2026-12-31T22:45:00Z",
+    "87c7cc9425c5b62a9096": "2026-12-31T22:45:00Z",
+    "33901f841e80758d2114": "2026-12-31T22:45:00Z",
+    "206db451ed8211960040": "2026-12-31T22:45:15Z",
+    "cc5ffb63737a12e50e04": "2026-12-31T22:45:15Z",
+    "b01065ed0bf46445fb18": "2026-12-31T22:45:15Z",
+    "176eaf9640a8e8187d03": "2026-12-31T22:45:54Z",
+    "d8c01f14d192a8249767": "2026-12-31T22:46:19Z",
+    "b86625c2cbf9efd70119": "2026-12-31T22:46:19Z",
+    "7d968e21deff74d0d870": "2026-12-31T22:46:19Z",
+    "46d1bdf742513e7adba3": "2026-12-31T22:46:47Z",
+    "6c1c14662daab35b4bb3": "2026-12-31T22:46:47Z",
+    "c054466f0f814753ffc9": "2026-12-31T22:46:47Z",
+    "89250bbe55df1be0b8b3": "2026-12-31T22:47:11Z",
+    "23fc0396c833bfea96f0": "2026-12-31T22:47:25Z",
+    "b34b4c6d1a857664019e": "2026-12-31T22:47:25Z",
+    "0aa98b1a792750dbd5e7": "2026-12-31T22:47:25Z",
+    "6453f3c6d9de9fb2d8b2": "2026-12-31T22:47:45Z",
+    "47021afdb375c4df4429": "2026-12-31T22:47:45Z",
+    "84befaede69abd6f5c49": "2026-12-31T22:47:45Z",
+    "beeda482cdac4442629e": "2026-12-31T22:48:06Z",
+    "9e80a1d4593134c83dbb": "2026-12-31T22:48:24Z",
+    "53c336c2304e0522b404": "2026-12-31T22:48:24Z",
+    "5a91811207aeb1c2bbb4": "2026-12-31T22:48:24Z",
+    "60d60a758a097d5dea08": "2026-12-31T22:48:45Z",
+    "dac1fbd60bfc5cc4257b": "2026-12-31T22:48:45Z",
+    "21728802365381b139c2": "2026-12-31T22:48:45Z",
+    "ab5b0223ad2693aa8cac": "2026-12-31T22:49:30Z",
+    "3d24e75cf91a896838fd": "2026-12-31T22:49:53Z",
+    "2a78b46f3561e7f7d062": "2026-12-31T22:49:53Z",
+    "84f93a65a2ec85a99496": "2026-12-31T22:49:53Z",
+    "423bc93d8d71ff9e3437": "2026-12-31T22:50:19Z",
+    "0e44af910f4801314a1f": "2026-12-31T22:50:19Z",
+    "f4d429f288daf8de8540": "2026-12-31T22:50:19Z",
+    "b2191a4b67add9e237d3": "2026-12-31T22:50:57Z",
+    "62013efebdb480103ab6": "2026-12-31T22:51:20Z",
+    "db50afb501b7ca3c1583": "2026-12-31T22:51:20Z",
+    "e2ba22209731af6e025a": "2026-12-31T22:51:20Z",
+    "4513799e2657e475f471": "2026-12-31T22:51:43Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -953,36 +999,18 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2973136242": {
-      "key": "twitch-vod:2973136242",
-      "url": "https://www.twitch.tv/videos/2973136242",
+    "twitch-vod:2973685143": {
+      "key": "twitch-vod:2973685143",
+      "url": "https://www.twitch.tv/videos/2973685143",
       "platform": "twitch-vod",
-      "title": "LET'S PLAY GTA 6 | !FREESUB",
-      "creator": "ChloeLock",
-      "duration": 17480.0,
-      "views": 8908,
-      "published": "2026-12-30T14:45:13Z",
+      "title": "Vinesauce Best Games of 2026, Switch 2 Sport Resort, GTA VI",
+      "creator": "Vinesauce",
+      "duration": 18969.0,
+      "views": 58158,
+      "published": "2026-12-31T01:49:40Z",
       "rights": "unspecified",
       "anchors": [
-        14700.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2973363408": {
-      "key": "twitch-vod:2973363408",
-      "url": "https://www.twitch.tv/videos/2973363408",
-      "platform": "twitch-vod",
-      "title": "GTAVI w/Sabaku #24 [PS5PRO] CAPITOLO 3",
-      "creator": "Sabaku_no_Sutoriimaa",
-      "duration": 12245.0,
-      "views": 22911,
-      "published": "2026-12-30T19:32:01Z",
-      "rights": "unspecified",
-      "anchors": [
-        6142.0
+        13404.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1111,73 +1139,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "331269c5769f071b4b25",
-      "span": {
-        "source": "twitch-vod:2973363408",
-        "start": 6215.0,
-        "end": 6236.75
-      },
-      "theme": "discovery",
-      "hook": "The player runs past Crimson Palms Condominiums toward an entrance.",
-      "setup": "The player navigates around the building exterior and finds the door marked with a warning sign.",
-      "payoff": "The player opens the door, steps inside into darkness, and stops to look around.",
-      "evidence": "The character approaches the building entrance, enters the doorway, and looks into the dark interior.",
-      "score": 83.0,
-      "fingerprint": "f0f85426a7666563.9d1d142667677367.f8b8dd4c686f27e7",
-      "gta_vi_evidence": "The exterior features Crimson Palms Condominiums signage with detailed environment textures.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "b4ba010a0a1c52a7e846",
-      "span": {
-        "source": "twitch-vod:2973136242",
-        "start": 14645.0,
-        "end": 14665.0
-      },
-      "theme": "chase",
-      "hook": "The player navigates a tense police chase while towing a safe through evening traffic.",
-      "setup": "The player is driving a truck towing a safe and trying to evade VCPD police cars.",
-      "payoff": "The player careens off-road into Deep Roots cemetery, driving through headstones.",
-      "evidence": "Driving through traffic while being chased by police and turning into a cemetery past a Deep Roots sign.",
-      "score": 82.5,
-      "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
-      "gta_vi_evidence": "VCPD police vehicle pursuit, objective to deliver the safe to Felipe, and HD minimap.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2973136242",
-            "start": 14654.0,
-            "end": 14665.0
-          },
-          "theme": "chase",
-          "hook": "The player crosses a bridge while under intense police pressure.",
-          "setup": "The vehicle crosses a bridge and speeds down the road toward a cemetery escape route.",
-          "payoff": "The player turns off the road into the cemetery, avoiding oncoming obstacles.",
-          "evidence": "Crosses bridge and enters Deep Roots cemetery.",
-          "score": 79.0,
-          "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
-          "gta_vi_evidence": "Mission objective text and VCPD police chase.",
-          "alternate_cuts": []
-        },
-        {
-          "span": {
-            "source": "twitch-vod:2973136242",
-            "start": 14649.0,
-            "end": 14665.0
-          },
-          "theme": "chase",
-          "hook": "The player spots a group of cyclists right in front of the truck during a high-speed chase.",
-          "setup": "The driver navigates through town with police right behind.",
-          "payoff": "The vehicle narrowly avoids cyclists and turns into the cemetery.",
-          "evidence": "Dodging cyclists on the road before entering Deep Roots cemetery.",
-          "score": 78.0,
-          "fingerprint": "4b4bccd6d7948ee0.0727d8d7f32440c0.7cb0c8dcd61a5acc",
-          "gta_vi_evidence": "VCPD police chase and modern UI elements.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "5f6470cee231b2a64c42",
       "span": {
         "source": "twitch-vod:2969384579",
@@ -1243,6 +1204,23 @@
       "score": 78.5,
       "fingerprint": "e2c34b4acac6d6c6.98d87866f2f17675.f0e263cbe7edcdcd",
       "gta_vi_evidence": "Lucia and Jason appear in the cutscene dialogue sequence.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "2f1e5882bda7dfd15337",
+      "span": {
+        "source": "twitch-vod:2973685143",
+        "start": 13384.0,
+        "end": 13411.0
+      },
+      "theme": "chase",
+      "hook": "Utility truck driving along the bridge.",
+      "setup": "The truck navigates the city streets.",
+      "payoff": "The truck tips over sideways near an intersection bridge as sirens wail.",
+      "evidence": "The truck drives past buildings and tips over near the bridge intersection.",
+      "score": 74.5,
+      "fingerprint": "1c9ce2673e3736fc.f6f6ee4e0f2f38fa.0b0f1f0f2f274687",
+      "gta_vi_evidence": "Unique GTA VI mini-map and high-fidelity Miami-inspired environment.",
       "alternate_cuts": []
     }
   ],
