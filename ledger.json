@@ -445,14 +445,37 @@
         "000020aac0406031.0000660e04000809.008080e6e4e04001"
       ],
       "date": "2026-12-30T23:09:09Z"
+    },
+    {
+      "id": "b89c276f013f4aa5b701",
+      "ranges": [
+        {
+          "source": "twitch-vod:2974400080",
+          "start": 9404.0,
+          "end": 9416.0
+        }
+      ],
+      "fingerprints": [
+        "2ba96534b131b232.77b4ad2a30290e2c.3535351414213119"
+      ],
+      "date": "2027-01-01T14:21:01Z"
+    },
+    {
+      "id": "56ba06f61beecbeb0089",
+      "ranges": [
+        {
+          "source": "twitch-clip:ClumsyHonestDuckRiPepperonis-GQJccl3rMv1naHTS",
+          "start": 0.0,
+          "end": 21.0
+        }
+      ],
+      "fingerprints": [
+        "70747171715010d1.7070717171545879.c0484849b9985879"
+      ],
+      "date": "2027-01-01T14:21:58Z"
     }
   ],
   "rejected": [
-    {
-      "id": "55cf5430abe065fa81b8",
-      "date": "2026-12-18T11:39:25Z",
-      "reason": "The opening alone did not give a new viewer a reason to continue."
-    },
     {
       "id": "506b0bbf07fafb7ae741",
       "date": "2026-12-19T11:06:08Z",
