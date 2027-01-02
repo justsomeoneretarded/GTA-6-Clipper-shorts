@@ -473,21 +473,23 @@
         "70747171715010d1.7070717171545879.c0484849b9985879"
       ],
       "date": "2027-01-01T14:21:58Z"
+    },
+    {
+      "id": "8d66f2ffb943d0162621",
+      "ranges": [
+        {
+          "source": "twitch-clip:CrepuscularSucculentNoodleWholeWheat-qsuGWiN_m46jFr52",
+          "start": 0.0,
+          "end": 16.0
+        }
+      ],
+      "fingerprints": [
+        "0c2626deff37d6cf.171730f6d71e777f.262f6fefe7170707"
+      ],
+      "date": "2027-01-02T12:41:17Z"
     }
   ],
   "rejected": [
-    {
-      "id": "506b0bbf07fafb7ae741",
-      "date": "2026-12-19T11:06:08Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains gameplay from a game other than GTA VI, making it invalid.",
-      "other_game_ranges": [
-        {
-          "source": "twitch-vod:2962217769",
-          "start": 18620.5,
-          "end": 18633.5
-        }
-      ]
-    },
     {
       "id": "2c0f0cfafd0fa3c3eb16",
       "date": "2026-12-19T20:35:45Z",
@@ -946,6 +948,23 @@
           "source": "twitch-vod:2973685143",
           "start": 13384.0,
           "end": 13411.0
+        }
+      ]
+    },
+    {
+      "id": "cfb73b723bd54c52b97e",
+      "date": "2027-01-02T12:40:32Z",
+      "reason": "The opening alone did not give a new viewer a reason to continue. Review observed The player attempts to open a door while a bald character stands nearby, creating mild tension to see if the door unlocks or leads somewhere interesting."
+    },
+    {
+      "id": "ea90b7c30f771ae26071",
+      "date": "2027-01-02T12:42:34Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features third-party modded GTA V content rather than official Grand Theft Auto VI footage, failing the required scope.",
+      "other_game_ranges": [
+        {
+          "source": "twitch-vod:2975337650",
+          "start": 6405.0,
+          "end": 6425.0
         }
       ]
     }
