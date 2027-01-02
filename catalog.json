@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T23:01:38Z",
+  "generated_at": "2027-01-02T12:39:21Z",
   "scanned": {
     "847a8b4b6239fc5e5777": "2026-12-23T12:31:13Z",
     "d0a36710f18b942c7b74": "2026-12-23T12:31:13Z",
@@ -751,7 +751,50 @@
     "31a73b3a0bd52313bc1b": "2027-01-01T22:58:07Z",
     "d161f28f3cb40c3e5ca9": "2027-01-01T22:58:32Z",
     "08593858f228e75f7fe9": "2027-01-01T22:58:57Z",
-    "d228fd2fb09ddc8bed20": "2027-01-01T22:59:42Z"
+    "d228fd2fb09ddc8bed20": "2027-01-01T22:59:42Z",
+    "ee155b56997f22f098a8": "2027-01-02T12:27:49Z",
+    "1ff94dec3a39fb34607c": "2027-01-02T12:27:49Z",
+    "670e1cc14f3073181173": "2027-01-02T12:27:49Z",
+    "422570714ef405332987": "2027-01-02T12:28:12Z",
+    "01dd7bb7bf0e57810bb5": "2027-01-02T12:28:12Z",
+    "fa8638e7d752c91bd955": "2027-01-02T12:28:12Z",
+    "bc91ddda082acfe1962b": "2027-01-02T12:28:58Z",
+    "c09b658a3d3f60ce854c": "2027-01-02T12:29:16Z",
+    "dc75fc2da87b955009c2": "2027-01-02T12:29:16Z",
+    "ab5912d70ca55a5fb511": "2027-01-02T12:29:16Z",
+    "ad95df7ca1b79041e544": "2027-01-02T12:29:46Z",
+    "cf0d52f40b3cc094d7e1": "2027-01-02T12:29:46Z",
+    "5ce492a5542f08d4e8ca": "2027-01-02T12:29:46Z",
+    "273e87e7b4c6efa45347": "2027-01-02T12:30:14Z",
+    "e0e2c75ab8ffa18a62c4": "2027-01-02T12:30:36Z",
+    "d6b5e454862cc302f575": "2027-01-02T12:30:36Z",
+    "2e96c1d3317e682f7a1f": "2027-01-02T12:30:36Z",
+    "a976fcae40b35c40cbb4": "2027-01-02T12:31:14Z",
+    "3e2ebbaaf0cefbbc3be1": "2027-01-02T12:31:14Z",
+    "ea0d855b39c820ca685c": "2027-01-02T12:31:14Z",
+    "0efe80f19d14373b5a3d": "2027-01-02T12:31:45Z",
+    "527bd3b06a503c923b61": "2027-01-02T12:32:14Z",
+    "81a0a7717c893893fd2a": "2027-01-02T12:32:14Z",
+    "e78b9984cd8916475799": "2027-01-02T12:32:14Z",
+    "6c08242bab2053f4bf54": "2027-01-02T12:32:41Z",
+    "ac99666e237ab1be738e": "2027-01-02T12:32:41Z",
+    "4b654b9018d488160705": "2027-01-02T12:32:41Z",
+    "981ce9775cc6e33144dd": "2027-01-02T12:33:06Z",
+    "fb0b125c86c5495af377": "2027-01-02T12:33:27Z",
+    "9a702ebc05c464cdfa4c": "2027-01-02T12:33:27Z",
+    "279ec469d2ee63592738": "2027-01-02T12:33:27Z",
+    "6b7d90109875e89deafe": "2027-01-02T12:33:47Z",
+    "08a725c29d1fab507fd8": "2027-01-02T12:33:47Z",
+    "08a313cc38bc7703c88e": "2027-01-02T12:33:47Z",
+    "0535902fe12b877bc588": "2027-01-02T12:34:16Z",
+    "bf2bc34c87c568c98091": "2027-01-02T12:34:53Z",
+    "d4ed8aa80f4a2fb6bf74": "2027-01-02T12:34:53Z",
+    "4ad2a09691b754184da7": "2027-01-02T12:34:53Z",
+    "3e37a393dfc0010f482b": "2027-01-02T12:35:07Z",
+    "df8915e9b8555581ca4c": "2027-01-02T12:35:07Z",
+    "178aeb757e3c351c1c06": "2027-01-02T12:35:34Z",
+    "79456a33a99de1ba5b92": "2027-01-02T12:36:00Z",
+    "fbd59415403e6ba254b2": "2027-01-02T12:36:43Z"
   },
   "sources": {
     "twitch-clip:BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": {
@@ -801,6 +844,22 @@
       "parent_offset": 12976.0,
       "recording": false,
       "recorded": "2026-12-25T18:45:30Z"
+    },
+    "twitch-clip:CrepuscularSucculentNoodleWholeWheat-qsuGWiN_m46jFr52": {
+      "key": "twitch-clip:CrepuscularSucculentNoodleWholeWheat-qsuGWiN_m46jFr52",
+      "url": "https://clips.twitch.tv/CrepuscularSucculentNoodleWholeWheat-qsuGWiN_m46jFr52",
+      "platform": "twitch-clip",
+      "title": "Ouch ça doit faire mal",
+      "creator": "Yann",
+      "duration": 45.0,
+      "views": 10,
+      "published": "2027-01-02T11:13:10Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2975753348",
+      "parent_offset": 1503.0,
+      "recording": false,
+      "recorded": "2027-01-02T11:10:29Z"
     },
     "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr": {
       "key": "twitch-clip:RealInspiringDragonThunBeast-RiTCqCZIZU_nOtZr",
@@ -983,9 +1042,83 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2975285812": {
+      "key": "twitch-vod:2975285812",
+      "url": "https://www.twitch.tv/videos/2975285812",
+      "platform": "twitch-vod",
+      "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
+      "creator": "DarkViperAU",
+      "duration": 15324.0,
+      "views": 24601,
+      "published": "2027-01-01T22:02:51Z",
+      "rights": "unspecified",
+      "anchors": [
+        12086.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2975337650": {
+      "key": "twitch-vod:2975337650",
+      "url": "https://www.twitch.tv/videos/2975337650",
+      "platform": "twitch-vod",
+      "title": "Happy New Year | 1st Stream of the year | Gta 6 | Let's have some fun",
+      "creator": "EpicVoyages",
+      "duration": 18470.0,
+      "views": 9311,
+      "published": "2027-01-01T23:06:13Z",
+      "rights": "unspecified",
+      "anchors": [
+        6460.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2975753348": {
+      "key": "twitch-vod:2975753348",
+      "url": "https://www.twitch.tv/videos/2975753348",
+      "platform": "twitch-vod",
+      "title": "⏱️GTA VI : le live de 12 heures⏱️!subgoal !holy !ig !altyk",
+      "creator": "Yann",
+      "duration": 6064,
+      "views": 6,
+      "published": "2027-01-02T10:45:26Z",
+      "rights": "unspecified",
+      "anchors": [
+        1503.0,
+        5218.0,
+        4238.0,
+        5944
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": true,
+      "recorded": ""
     }
   },
   "moments": [
+    {
+      "id": "ca0ea1a56ac63829c20e",
+      "span": {
+        "source": "twitch-vod:2975285812",
+        "start": 12052.0,
+        "end": 12072.75
+      },
+      "theme": "discovery",
+      "hook": "Lucia checks a door and enters a hallway inside the safehouse.",
+      "setup": "Lucia walks through the luxury safehouse corridors, commenting on the indoor tree and architecture.",
+      "payoff": "Lucia opens the door to the gym and finds characters exercising and sparring on mats.",
+      "evidence": "Lucia walks down the hallway past artwork and elevators, opens a glass door, and discovers an indoor gym with characters practicing martial arts.",
+      "score": 89.25,
+      "fingerprint": "d054515070707024.dc94ed7870cccecf.9a7d292ba32a27a7",
+      "gta_vi_evidence": "Lucia explores a high-end safehouse featuring contemporary architecture, a large indoor red tree atrium, and enters an attached gym where NPCs are sparring.",
+      "alternate_cuts": []
+    },
     {
       "id": "7dbbd3e9cc11ecc615d9",
       "span": {
@@ -1123,6 +1256,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "e3e3ef241f5107491e18",
+      "span": {
+        "source": "twitch-clip:CrepuscularSucculentNoodleWholeWheat-qsuGWiN_m46jFr52",
+        "start": 0.0,
+        "end": 16.0
+      },
+      "theme": "chase",
+      "hook": "The player rides a motorcycle through city streets before a sudden collision.",
+      "setup": "The player navigates traffic on a motorbike while commenting in French.",
+      "payoff": "The bike crashes into a truck, throwing the rider onto the sidewalk and triggering a red death screen.",
+      "evidence": "Motorcycle crashes into a truck, throwing rider onto sidewalk into a red death screen.",
+      "score": 82.0,
+      "fingerprint": "0c2626deff37d6cf.171730f6d71e777f.262f6fefe7170707",
+      "gta_vi_evidence": "MAIBATSU MANCHEZ DE LUCIA vehicle UI and Leonida road signs.",
+      "alternate_cuts": []
+    },
+    {
       "id": "dd38c8f8272fae81bcdf",
       "span": {
         "source": "twitch-clip:ClumsyHonestDuckRiPepperonis-GQJccl3rMv1naHTS",
@@ -1188,6 +1338,23 @@
       "score": 81.5,
       "fingerprint": "2021010802060600.b392636fe97d5950.7353576f5d5d5919",
       "gta_vi_evidence": "The pause menu shows the VI logo and Chapter 3 Safe Word.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "3e12ded4aedb476a565d",
+      "span": {
+        "source": "twitch-vod:2975337650",
+        "start": 6405.0,
+        "end": 6425.0
+      },
+      "theme": "driving",
+      "hook": "Jason and Lucia walk through the hotel walkway discussing their escape and options.",
+      "setup": "Jason and Lucia exit the building onto Washington Beach and head toward their motorcycle.",
+      "payoff": "They mount the Nagasaki SFB 1000 motorcycle together and prepare to drive away.",
+      "evidence": "Jason and Lucia walk down the pathway, open the gate onto Washington Beach, approach their parked motorcycle, and get on.",
+      "score": 80.5,
+      "fingerprint": "a501050603010110.09c9e1018303d3d3.e2052212810468e0",
+      "gta_vi_evidence": "Gameplay showing Jason and Lucia interacting in Washington Beach and mounting a Nagasaki SFB 1000 motorcycle.",
       "alternate_cuts": []
     },
     {
